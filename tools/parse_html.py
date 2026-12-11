@@ -373,7 +373,11 @@ def main():
     bases = args.only or sorted(p.name.split(".")[0] for p in (DATA / "html").glob("*.html.gz"))
     catalog = {}
     for base in bases:
-        act = parse_act(base)
+        try:
+            act = parse_act(base)
+        except Exception as exc:            # one odd page must not stop a corpus run
+            print("! failed to parse %s: %r" % (base, exc), file=sys.stderr)
+            continue
         if act is None:
             print("! no consolidated form in %s" % base, file=sys.stderr)
             continue
@@ -382,6 +386,18 @@ def main():
         catalog[base] = {"title": act["title"][:160], "tip": act["tip"], "nr": act["nr"], "year": act["year"],
                          "status": act["status"], "repealed_by": act["repealed_by"],
                          "articles": len(main_arts), "form": act["form"], "carries": act["carries"]}
+    # Repealed acts whose page was never fetched (see fetch_portal.py `full`): they exist
+    # only as citation targets, with no articles.
+    stubs_file = DATA / "stubs.json"
+    if stubs_file.exists() and not args.only:
+        tips = {"LEGE": "LEGE", "ORDONANȚĂ DE URGENȚĂ": "OUG", "ORDONANŢĂ DE URGENŢĂ": "OUG",
+                "ORDONANȚĂ": "OG", "ORDONANŢĂ": "OG"}
+        for doc_id, st in json.loads(stubs_file.read_text(encoding="utf-8")).items():
+            if doc_id not in catalog:
+                catalog[doc_id] = {"title": clean(st["title"])[:160], "tip": tips.get(st["tip"].upper(), st["tip"]),
+                                   "nr": st["nr"], "year": st["year"], "status": "repealed",
+                                   "repealed_by": st["repealed_by"], "articles": 0, "form": doc_id,
+                                   "carries": None, "stub": True}
     # One act can reach us under two base ids when it was republished: the portal keeps
     # the older republication as a document line of its own. The line with the newest
     # form is the act; the other is marked `alias_of` and never analysed on its own.
@@ -391,7 +407,8 @@ def main():
             groups.setdefault((c["tip"], c["nr"], c["year"]), []).append(base)
     for bases_ in groups.values():
         if len(bases_) > 1:
-            winner = max(bases_, key=lambda b: (catalog[b]["articles"] > 0, int(catalog[b]["form"] or b)))
+            winner = max(bases_, key=lambda b: (not catalog[b].get("stub"), catalog[b]["articles"] > 0,
+                                                int(catalog[b]["form"] or b)))
             for b in bases_:
                 if b != winner:
                     catalog[b]["alias_of"] = winner

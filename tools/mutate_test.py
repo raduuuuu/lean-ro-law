@@ -47,6 +47,8 @@ def main():
     faults = json.loads((ROOT / "results" / "faults.json").read_text(encoding="utf-8"))
     arts = {}
     for base in catalog:
+        if catalog[base].get("stub"):
+            continue
         act = json.loads((ROOT / "data" / "parsed" / (base + ".json")).read_text(encoding="utf-8"))
         for a in act["articles"]:
             if not a["part"] and a["num"]:
@@ -92,9 +94,9 @@ def main():
     other_kind = {"danglingRef": "refToInactive", "refToInactive": "danglingRef",
                   "duplicateNum": "numberingGap", "numberingGap": "duplicateNum"}
     for f in rng.sample(faults, min(PER_KIND, len(faults))):
-        mutants.append(("fault-wrong-kind", header([f["evidence"]["act"]]) +
+        mutants.append(("fault-wrong-kind", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) +
                         "example : Fault.ok %s = true := by decide\n" % fault_term(f, kind=other_kind[f["kind"]])))
-        mutants.append(("fault-wrong-act", header([f["evidence"]["act"]]) +
+        mutants.append(("fault-wrong-act", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) +
                         "example : Fault.ok %s = true := by decide\n" % fault_term(f, dst="0")))
     for b, n in rng.sample(live_arts, PER_KIND):
         mutants.append(("missing-art-exists", header([b]) +
@@ -109,7 +111,7 @@ def main():
     # control: an unmutated certificate must still compile, or "rejected" means nothing
     controls = [("control-ref", header([r[0], r[3]]) + "example : Ref.ok { src := %s, dst := %s } = true := by decide\n" % (
         ref_src(r), ref_src([r[3], r[4], r[5]]))) for r in rng.sample(refs, 3)]
-    controls += [("control-fault", header([f["evidence"]["act"]]) + "example : Fault.ok %s = true := by decide\n" % fault_term(f))
+    controls += [("control-fault", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) + "example : Fault.ok %s = true := by decide\n" % fault_term(f))
                  for f in rng.sample(faults, min(3, len(faults)))]
 
     results, bad = [], 0

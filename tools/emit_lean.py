@@ -54,6 +54,8 @@ def main():
     subs_of = {}     # (base, num) -> list of sub paths, for Loc indexes
     counts = {"acts": 0, "articles": 0}
     for base in sorted(catalog):
+        if catalog[base].get("stub"):
+            continue
         act = json.loads((DATA / "parsed" / (base + ".json")).read_text(encoding="utf-8"))
         lines = ["import RoLaw.Kernel.Basic", "import RoLaw.Kernel.Index", "",
                  "/-! %s -/" % act["title"].replace("-/", "- /"), "", "namespace RoLaw.Acts.A%s" % base, ""]
@@ -123,7 +125,7 @@ def main():
     for k in range(0, len(faults), FAULT_CHUNK):
         chunk = faults[k:k + FAULT_CHUNK]
         n = k // FAULT_CHUNK
-        imports = sorted({f["evidence"]["act"] for f in chunk})
+        imports = sorted({f["evidence"]["act"] for f in chunk if f["evidence"]["type"] != "repealedAct"})
         lines = ["import RoLaw.Kernel.Fault", "import RoLaw.Catalog"] + ["import RoLaw.Acts.A%s" % b for b in imports]
         lines += ["", "set_option maxRecDepth 8192", "", "namespace RoLaw.Faults.F%d" % n, "",
                   "def faults : List Fault := ["]

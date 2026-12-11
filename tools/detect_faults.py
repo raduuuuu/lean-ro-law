@@ -86,7 +86,10 @@ class Corpus:
         self.idmap = json.loads((DATA / "idmap.json").read_text(encoding="utf-8"))
         self.acts = {}
         self.index = {}
-        for base in self.catalog:
+        for base, c in self.catalog.items():
+            if c.get("stub"):
+                self.index[base] = {}
+                continue
             act = json.loads((DATA / "parsed" / (base + ".json")).read_text(encoding="utf-8"))
             self.acts[base] = act
             idx = {}

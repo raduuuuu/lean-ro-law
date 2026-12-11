@@ -15,6 +15,8 @@ Sub-commands:
   seeds                    fetch every act in tools/seeds.json
   closure --max N          fetch the acts most cited by the acts already fetched
   ops                      fetch the "acțiuni suferite" table of every fetched act
+  full [--from Y --to Y]   catalogue every law and ordinance, then fetch all with standing text
+                           (many hours; resumable; never run two copies)
 """
 import argparse
 import gzip
@@ -40,6 +42,7 @@ USER_AGENT = "lean-ro-law/0.1 (legislative consistency audit; one request at a t
 MIN_INTERVAL = 2.5  # seconds between requests; never run two copies at once
 
 _last_request = [0.0]
+_token = []
 
 
 def _request(url, data=None, headers=None, timeout=180):
@@ -166,7 +169,10 @@ def soap(action, body_xml):
 
 
 def search(numar=None, an=None, titlu=None, page=0, per_page=20):
-    token = re.search(r"<GetTokenResult>([^<]+)<", soap("GetToken", '<GetToken xmlns="http://tempuri.org/"/>')).group(1)
+    if not _token:
+        _token.append(re.search(r"<GetTokenResult>([^<]+)<",
+                                soap("GetToken", '<GetToken xmlns="http://tempuri.org/"/>')).group(1))
+    token = _token[0]
 
     def field(name, value):
         if value is None:
@@ -191,6 +197,113 @@ def search(numar=None, an=None, titlu=None, page=0, per_page=20):
                     "data_vigoare": get("DataVigoare"), "emitent": get("Emitent"),
                     "titlu": get("Titlu")[:160]})
     return out
+
+
+SEARCH_CATALOG = DATA / "search_catalog.json"
+STUBS = DATA / "stubs.json"
+QUERIES = ["LEGE nr.", "ORDONANȚĂ DE URGENȚĂ", "ORDONANȚĂ"]
+WANTED = re.compile(r"^(LEGE|ORDONAN[ȚŢT][ĂA]( DE URGEN[ȚŢT][ĂA])?)$", re.I)
+# Acts with no standing text of their own: they amend, approve, reject or ratify something
+# else, or are spent by nature (annual budgets, enabling laws). The detectors skip amending
+# articles anyway, so these pages are not worth a request each.
+NO_STANDING_TEXT = re.compile(
+    r"\b(?:pentru|privind)\s+(?:modificarea|completarea|aprobarea\s+Ordonan|respingerea|ratificarea|aderarea|"
+    r"acceptarea|abrogarea|prorogarea|suspendarea|rectificarea|abilitarea|denun[țţ]area|"
+    r"aprobarea\s+(?:contului|pl[ăa][țţ]ii|execu[țţ]iei)|declararea|[îi]nfiin[țţ]area\s+(?:comunei|unor\s+comune)|"
+    r"trecerea\s+unor|transmiterea\s+unor|instituirea\s+zilei|participarea|[îi]nvestirea)"
+    r"|bugetul(?:ui)?\s+(?:de\s+stat|asigur[ăa]rilor)", re.I)
+
+
+class Breaker:
+    """Stop hammering a portal that is not answering: pause after a run of failures."""
+
+    def __init__(self):
+        self.fails = 0
+
+    def ok(self):
+        self.fails = 0
+
+    def fail(self, what):
+        self.fails += 1
+        print("  ! failed: %s (%d in a row)" % (what, self.fails), flush=True)
+        if self.fails >= 30:
+            raise SystemExit("portal unreachable: 30 failures in a row, giving up (re-run to resume)")
+        if self.fails % 5 == 0:
+            time.sleep(600)
+
+
+def build_search_catalog(year_from, year_to):
+    """List every law, emergency ordinance and ordinance through the title search.
+
+    Resumable: finished (year, query) pairs are remembered in the catalog file."""
+    cat = json.loads(SEARCH_CATALOG.read_text(encoding="utf-8")) if SEARCH_CATALOG.exists() else {"done": [], "acts": {}}
+    breaker = Breaker()
+    for year in range(year_to, year_from - 1, -1):
+        for q in QUERIES:
+            mark = "%d|%s" % (year, q)
+            if mark in cat["done"]:
+                continue
+            page, n = 0, 0
+            while True:
+                try:
+                    rows = search(an=year, titlu=q, page=page)
+                    breaker.ok()
+                except (RuntimeError, AttributeError) as exc:
+                    _token.clear()
+                    breaker.fail("search %s page %d: %s" % (mark, page, exc))
+                    continue
+                for r in rows:
+                    if WANTED.match(r["tip"]) and r["id"].isdigit():
+                        cat["acts"][r["id"]] = {"tip": r["tip"], "numar": r["numar"], "year": year,
+                                                "titlu": r["titlu"]}
+                        n += 1
+                if len(rows) < 10 or page > 400:
+                    break
+                page += 1
+            cat["done"].append(mark)
+            SEARCH_CATALOG.write_text(json.dumps(cat, ensure_ascii=False), encoding="utf-8")
+            print("catalog %s: %d acts (total %d)" % (mark, n, len(cat["acts"])), flush=True)
+    return cat
+
+
+def fetch_full(idmap):
+    """For every catalogued act with standing text: its operations table first; the page
+    only if the act is not repealed (a repealed act is needed only as a citation target)."""
+    cat = json.loads(SEARCH_CATALOG.read_text(encoding="utf-8"))["acts"]
+    stubs = json.loads(STUBS.read_text(encoding="utf-8")) if STUBS.exists() else {}
+    todo = [(i, a) for i, a in sorted(cat.items(), key=lambda kv: -int(kv[0]))
+            if not NO_STANDING_TEXT.search(a["titlu"])]
+    print("full: %d of %d catalogued acts have standing text" % (len(todo), len(cat)), flush=True)
+    breaker = Breaker()
+    for n, (doc_id, a) in enumerate(todo):
+        if doc_id in stubs or (doc_id in idmap and idmap[doc_id] and (OPS_DIR / (idmap[doc_id] + ".json")).exists()
+                               and (HTML_DIR / (idmap[doc_id] + ".html.gz")).exists()):
+            continue
+        try:
+            fetch_ops(doc_id)
+            ops = json.loads((OPS_DIR / (doc_id + ".json")).read_text(encoding="utf-8"))["ops"]
+            repealed = next((o for o in ops if o["section"].lower() == "actul"
+                             and re.match(r"ABROGAT\s+DE", o["op"])), None)
+            if repealed:
+                stubs[doc_id] = {"tip": a["tip"], "nr": a["numar"], "year": str(a["year"]),
+                                 "title": a["titlu"], "repealed_by": repealed["by"]}
+                STUBS.write_text(json.dumps(stubs, ensure_ascii=False), encoding="utf-8")
+                idmap.setdefault(doc_id, doc_id)
+                save_idmap(idmap)
+            else:
+                base = fetch_act(doc_id, idmap, verbose=False)
+                if base is None:
+                    breaker.fail("page %s" % doc_id)
+                    continue
+                if base != doc_id:
+                    fetch_ops(base)
+            breaker.ok()
+        except (RuntimeError, ValueError) as exc:
+            breaker.fail("%s: %s" % (doc_id, exc))
+        if n % 50 == 0:
+            print("full: %d/%d  pages %d  repealed stubs %d" % (
+                n, len(todo), len(list(HTML_DIR.glob("*.html.gz"))), len(stubs)), flush=True)
+    print("full: done. pages %d, repealed stubs %d" % (len(list(HTML_DIR.glob("*.html.gz"))), len(stubs)), flush=True)
 
 
 def cited_ids(base):
@@ -218,6 +331,9 @@ def main():
     c.add_argument("--max", type=int, default=100, help="how many more acts to fetch at most")
     c.add_argument("--min-cites", type=int, default=3)
     sub.add_parser("ops")
+    f = sub.add_parser("full", help="catalogue all laws and ordinances, then fetch those with standing text")
+    f.add_argument("--from", dest="year_from", type=int, default=1990)
+    f.add_argument("--to", dest="year_to", type=int, default=time.localtime().tm_year)
     args = ap.parse_args()
     idmap = load_idmap()
 
@@ -248,6 +364,9 @@ def main():
                 save_idmap(idmap)
             if len(list(HTML_DIR.glob("*.html.gz"))) > before:
                 fetched += 1
+    elif args.cmd == "full":
+        build_search_catalog(args.year_from, args.year_to)
+        fetch_full(idmap)
     elif args.cmd == "ops":
         for p in sorted(HTML_DIR.glob("*.html.gz")):
             fetch_ops(p.name.split(".")[0])

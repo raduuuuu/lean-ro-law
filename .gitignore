@@ -5,3 +5,5 @@ data/parsed/
 __pycache__/
 .pytest_cache/
 *.pyc
+data/search_catalog.json
+data/full_crawl.log
