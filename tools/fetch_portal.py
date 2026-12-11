@@ -23,6 +23,7 @@ import gzip
 import html
 import json
 import re
+import signal
 import sys
 import time
 import urllib.error
@@ -45,6 +46,10 @@ _last_request = [0.0]
 _token = []
 
 
+def _on_alarm(signum, frame):
+    raise OSError("request exceeded its overall time limit")
+
+
 def _request(url, data=None, headers=None, timeout=180, tries=4):
     wait = MIN_INTERVAL - (time.time() - _last_request[0])
     if wait > 0:
@@ -55,8 +60,15 @@ def _request(url, data=None, headers=None, timeout=180, tries=4):
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, data=data, headers=hdrs)
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
-                body = resp.read()
+            # The socket timeout only bounds each read; a response that trickles in can
+            # hang for hours. The alarm bounds the whole request.
+            signal.signal(signal.SIGALRM, _on_alarm)
+            signal.alarm(timeout + 120)
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as resp:
+                    body = resp.read()
+            finally:
+                signal.alarm(0)
             _last_request[0] = time.time()
             return body
         except OSError as exc:   # URLError, socket.timeout and connection errors
@@ -275,6 +287,8 @@ def build_search_catalog(year_from, year_to):
                                                 "titlu": r["titlu"]}
                         hits += 1
                 n += hits
+                if page and page % 20 == 0:
+                    print("  .. %s page %d, %d hits so far" % (mark, page, n), flush=True)
                 # Results come best match first: after the acts whose own title matches, the
                 # service goes on with acts that merely mention the words. Stop there.
                 empty_pages = 0 if hits else empty_pages + 1
