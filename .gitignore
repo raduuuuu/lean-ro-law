@@ -1,0 +1,7 @@
+data/html/
+data/ops/
+data/parsed/
+.lake/
+__pycache__/
+.pytest_cache/
+*.pyc

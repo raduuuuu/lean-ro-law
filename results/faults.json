@@ -1,0 +1,1224 @@
+[
+ {
+  "kind": "danglingRef",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 402 alin. (12^1)",
+  "src_art": "402",
+  "src_path": "(12^1)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "Prevederile alin. (11) și (12) nu se aplică deplasărilor menționate la art. 401 alin. (2) lit. a) pct. 3 și 5.",
+  "detail": "Cites 'alin. (11) și (12)': art. 402 alin. (12) does not exist in Codul fiscal.",
+  "evidence": {
+   "type": "missingSub",
+   "act": "171282",
+   "num": "402",
+   "path": "(12)"
+  },
+  "src_amended": [
+   "2023-02-13"
+  ],
+  "key": "666b0ee6a63b",
+  "id": "F0001"
+ },
+ {
+  "kind": "danglingRef",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 464 alin. (2) lit. m)",
+  "src_art": "464",
+  "src_path": "(2)/m)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "suprafețele construite ale terenurilor aferente clădirilor clasate ca monumente istorice, de arhitectură sau arheologice, prevăzute la art. 456 alin. (2) lit. t), indiferent de titularul dreptului de proprietate sau de administrare, cu excepția terenurilor care sunt folosite pentru activități economice.",
+  "detail": "Cites 'art. 456 alin. (2) lit. t)': art. 456 alin. (2) lit. t) does not exist in Codul fiscal.",
+  "evidence": {
+   "type": "missingSub",
+   "act": "171282",
+   "num": "456",
+   "path": "(2)/t)"
+  },
+  "src_amended": [],
+  "key": "d75279957d35",
+  "id": "F0002"
+ },
+ {
+  "kind": "danglingRef",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 286 alin. (3)",
+  "src_art": "286",
+  "src_path": "(3)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "Prevederile alin. (2) lit. a) nu se aplică componentei variabile a remunerației personalului care expune instituția de credit unor riscuri semnificative, așa cum este identificat potrivit reglementărilor emise de Banca Națională a României în aplicarea prevederilor art. 24 alin. (22) din Ordonanța de urgență a Guvernului nr. 99/2006, aprobată cu modificări și completări prin Legea nr. 227/2007, cu",
+  "detail": "Cites 'art. 24 alin. (22) din Ordonanța de urgență a Guvernului nr. 99/2006': art. 24 alin. (22) does not exist in OUG nr. 99/2006.",
+  "evidence": {
+   "type": "missingSub",
+   "act": "78313",
+   "num": "24",
+   "path": "(22)"
+  },
+  "src_amended": [],
+  "key": "9d626a69c7ad",
+  "id": "F0003"
+ },
+ {
+  "kind": "danglingRef",
+  "act": "159286",
+  "act_label": "Legea nr. 85/2014",
+  "site": "Legea nr. 85/2014 art. 169 alin. (1) lit. e^1)",
+  "src_art": "169",
+  "src_path": "(1)/e^1)",
+  "dst_act": "304533",
+  "dst_label": "Legea nr. 31/1990",
+  "quote": "transferarea activelor sau a unei părți semnificative din întreprinderea debitorului aflat în dificultate financiară către o persoană strâns legată de debitor, cu nerespectarea obligațiilor prevăzute la art. 73 alin. (2^1) din Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, și cu intenția de a continua activitatea prin intermediul acestei noi entități și de a sustrage a",
+  "detail": "Cites 'art. 73 alin. (2^1) din Legea nr. 31/1990': art. 73 alin. (2^1) does not exist in Legea nr. 31/1990.",
+  "evidence": {
+   "type": "missingSub",
+   "act": "304533",
+   "num": "73",
+   "path": "(2^1)"
+  },
+  "src_amended": [
+   "2025-12-18"
+  ],
+  "key": "d68fa5832670",
+  "id": "F0004"
+ },
+ {
+  "kind": "duplicateNum",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 168 alin. (9^2)",
+  "src_art": "168",
+  "src_path": "(9^2)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "Abrogat.",
+  "detail": "Designation (9^2) occurs 2 times in article 168.",
+  "evidence": {
+   "type": "duplicateSub",
+   "act": "171282",
+   "num": "168",
+   "path": "(9^2)"
+  },
+  "key": "26bce53cbae6",
+  "id": "F0005"
+ },
+ {
+  "kind": "duplicateNum",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 342 alin. (1^3)",
+  "src_art": "342",
+  "src_path": "(1^3)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "În situația în care doi sau mai mulți mici producători independenți cooperează, iar producția lor cumulată realizată în ultimele 12 luni consecutive de funcționare nu depășește limitele cantitative pr",
+  "detail": "Designation (1^3) occurs 2 times in article 342.",
+  "evidence": {
+   "type": "duplicateSub",
+   "act": "171282",
+   "num": "342",
+   "path": "(1^3)"
+  },
+  "key": "675f7c2358f3",
+  "id": "F0006"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "170007",
+  "act_label": "Codul de procedură fiscală",
+  "site": "Codul de procedură fiscală art. 135 alin. (5)",
+  "src_art": "135",
+  "src_path": "(5)",
+  "dst_act": "170007",
+  "dst_label": "Codul de procedură fiscală",
+  "quote": "Prevederile art. 113 alin. (2) lit. a), b), e), f), g), h), j), k) și l), art. 118 alin. (8), art. 120, 124, 125 și 132 sunt aplicabile în mod corespunzător și în cazul controlului inopinat.",
+  "detail": "Cites 'art. 120': art. 120 of Codul de procedură fiscală is repealed (since 2026-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "170007",
+   "num": "120",
+   "path": ""
+  },
+  "src_amended": [
+   "2020-12-24"
+  ],
+  "dst_changed": [
+   "2026-01-01"
+  ],
+  "key": "88182203ab66",
+  "id": "F0007"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "120611",
+  "act_label": "Codul de procedură penală",
+  "site": "Codul de procedură penală art. 154 alin. (6)",
+  "src_art": "154",
+  "src_path": "(6)",
+  "dst_act": "120611",
+  "dst_label": "Codul de procedură penală",
+  "quote": "Dispozițiile art. 170 alin. (2^1)-(2^5), alin. (4) și (5) și ale art. 171 se aplică în mod corespunzător.",
+  "detail": "Cites 'alin. (4)': art. 170 alin. (4) of Codul de procedură penală is repealed (since 2016-05-23).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "120611",
+   "num": "170",
+   "path": "(4)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2016-05-23"
+  ],
+  "key": "5cf43298ea9c",
+  "id": "F0008"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 154 alin. (2)",
+  "src_art": "154",
+  "src_path": "(2)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "Persoanele fizice aflate în situațiile prevăzute la alin. (1) lit. d)-ș), dacă realizează venituri dintre cele prevăzute la art. 155 alin. (1), altele decât cele pentru care sunt exceptate, datorează contribuția de asigurări sociale de sănătate, conform regulilor specifice prezentului titlu.",
+  "detail": "Cites 'alin. (1) lit. d)-ș)': art. 154 alin. (1) lit. d) of Codul fiscal is repealed (since 2025-08-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "154",
+   "path": "(1)/d)"
+  },
+  "src_amended": [
+   "2022-09-15"
+  ],
+  "dst_changed": [
+   "2025-08-01"
+  ],
+  "key": "c229912ed779",
+  "id": "F0009"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 40^2 alin. (4)",
+  "src_art": "40^2",
+  "src_path": "(4)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "Costurile excedentare ale îndatorării rezultate din tranzacții/operațiuni care nu finanțează achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit art. 18^1 alin. (3) și (12), respectiv art. 18^3 alin. (2) și (9), și care sunt efectuate cu persoane afiliate, definite potrivit art. 7 pct. 26, se deduc, într-o perioadă fiscală, până la plafonul deductibil reprezentat de",
+  "detail": "Cites 'art. 18^3 alin. (2)': art. 18^3 of Codul fiscal is repealed (since 2025-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "18^3",
+   "path": ""
+  },
+  "src_amended": [
+   "2024-01-01"
+  ],
+  "dst_changed": [
+   "2025-01-01"
+  ],
+  "key": "a94bd3202c77",
+  "id": "F0010"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 40^2 alin. (7^1)",
+  "src_art": "40^2",
+  "src_path": "(7^1)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "Pentru aplicarea plafoanelor deductibile prevăzute la alin. (4), costurile totale excedentare ale îndatorării reportate se alocă tranzacțiilor/operațiunilor efectuate cu persoane afiliate care nu finanțează achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit art. 18^1 alin. (3) și (12) sau art. 18^3 alin. (2) și (9), respectiv cu persoane neafiliate/persoane afiliat",
+  "detail": "Cites 'art. 18^3 alin. (2)': art. 18^3 of Codul fiscal is repealed (since 2025-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "18^3",
+   "path": ""
+  },
+  "src_amended": [
+   "2024-12-05"
+  ],
+  "dst_changed": [
+   "2025-01-01"
+  ],
+  "key": "e83e754e0df9",
+  "id": "F0011"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 40^2 alin. (7^1) lit. a)",
+  "src_art": "40^2",
+  "src_path": "(7^1)/a)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "se determină ponderea costului excedentar nededus aferent tranzacțiilor/operațiunilor efectuate cu persoane afiliate care nu finanțează achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit art. 18^1 alin. (3) și (12), respectiv art. 18^3 alin. (2) și (9), în costurile totale excedentare ale îndatorării nededuse, înainte de aplicarea limitei de 30%, prevăzută la alin.",
+  "detail": "Cites 'art. 18^3 alin. (2)': art. 18^3 of Codul fiscal is repealed (since 2025-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "18^3",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2025-01-01"
+  ],
+  "key": "192a2a8119d9",
+  "id": "F0012"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 40^2 alin. (7^1) lit. b)",
+  "src_art": "40^2",
+  "src_path": "(7^1)/b)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "se determină ponderea costului excedentar nededus aferent tranzacțiilor/operațiunilor efectuate cu persoane neafiliate și/sau cu persoane afiliate care finanțează achiziția/ producția imobilizărilor în curs de execuție/activelor stabilite potrivit art. 18^1 alin. (3) și (12) sau art. 18^3 alin. (2) și (9), în costurile totale excedentare ale îndatorării nededuse, înainte de aplicarea limitei de 30",
+  "detail": "Cites 'art. 18^3 alin. (2)': art. 18^3 of Codul fiscal is repealed (since 2025-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "18^3",
+   "path": ""
+  },
+  "src_amended": [
+   "2024-12-05"
+  ],
+  "dst_changed": [
+   "2025-01-01"
+  ],
+  "key": "c1e891026e4d",
+  "id": "F0013"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "171282",
+  "act_label": "Codul fiscal",
+  "site": "Codul fiscal art. 56 alin. (2^3)",
+  "src_art": "56",
+  "src_path": "(2^3)",
+  "dst_act": "171282",
+  "dst_label": "Codul fiscal",
+  "quote": "În situația în care, ulterior depunerii formularului de redirecționare potrivit alin. (2^1), impozitul pe veniturile microîntreprinderilor datorat al anului pentru care s-a dispus redirecționarea se rectifică în sensul diminuării acestuia, iar contribuabilii au redirecționat o sumă mai mare decât suma care putea fi redirecționată, potrivit legii, aceștia datorează bugetului de stat diferența de im",
+  "detail": "Cites 'alin. (2^1)': art. 56 alin. (2^1) of Codul fiscal is repealed (since 2024-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "171282",
+   "num": "56",
+   "path": "(2^1)"
+  },
+  "src_amended": [
+   "2022-12-09"
+  ],
+  "dst_changed": [
+   "2024-01-01"
+  ],
+  "key": "311be1232d5a",
+  "id": "F0014"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "41627",
+  "act_label": "Codul muncii",
+  "site": "Codul muncii art. 265 alin. (3)",
+  "src_art": "265",
+  "src_path": "(3)",
+  "dst_act": "41627",
+  "dst_label": "Codul muncii",
+  "quote": "Dacă munca prestată de persoanele prevăzute la alin. (2) sau la art. 264 alin. (4) este de natură să le pună în pericol viața, integritatea sau sănătatea, pedeapsa este închisoarea de la 6 luni la 3 ani.",
+  "detail": "Cites 'art. 264 alin. (4)': art. 264 alin. (4) of Codul muncii is repealed (since 2017-08-07).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "41627",
+   "num": "264",
+   "path": "(4)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2017-08-07"
+  ],
+  "key": "7bd407332044",
+  "id": "F0015"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "41627",
+  "act_label": "Codul muncii",
+  "site": "Codul muncii art. 265 alin. (4)",
+  "src_art": "265",
+  "src_path": "(4)",
+  "dst_act": "41627",
+  "dst_label": "Codul muncii",
+  "quote": "În cazul săvârșirii uneia dintre infracțiunile prevăzute la alin. (2) și (3) și la art. 264 alin. (4), instanța de judecată poate dispune și aplicarea uneia sau mai multora dintre următoarele pedepse complementare:",
+  "detail": "Cites 'art. 264 alin. (4)': art. 264 alin. (4) of Codul muncii is repealed (since 2017-08-07).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "41627",
+   "num": "264",
+   "path": "(4)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2017-08-07"
+  ],
+  "key": "f029a815aedd",
+  "id": "F0016"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "41627",
+  "act_label": "Codul muncii",
+  "site": "Codul muncii art. 265 alin. (5)",
+  "src_art": "265",
+  "src_path": "(5)",
+  "dst_act": "41627",
+  "dst_label": "Codul muncii",
+  "quote": "În cazul săvârșirii uneia dintre infracțiunile prevăzute la alin. (2) și (3) și la art. 264 alin. (4), angajatorul va fi obligat să plătească sumele reprezentând:",
+  "detail": "Cites 'art. 264 alin. (4)': art. 264 alin. (4) of Codul muncii is repealed (since 2017-08-07).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "41627",
+   "num": "264",
+   "path": "(4)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2017-08-07"
+  ],
+  "key": "08fdbcef017b",
+  "id": "F0017"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "41627",
+  "act_label": "Codul muncii",
+  "site": "Codul muncii art. 265 alin. (6)",
+  "src_art": "265",
+  "src_path": "(6)",
+  "dst_act": "41627",
+  "dst_label": "Codul muncii",
+  "quote": "În cazul săvârșirii uneia dintre infracțiunile prevăzute la alin. (2) și (3) și la art. 264 alin. (4) de către un subcontractant, atât contractantul principal, cât și orice subcontractant intermediar, dacă au avut cunoștință de faptul că subcontractantul angajator angaja străini aflați în situație de ședere ilegală, pot fi obligați de către instanță, în solidar cu angajatorul sau în locul subcontr",
+  "detail": "Cites 'art. 264 alin. (4)': art. 264 alin. (4) of Codul muncii is repealed (since 2017-08-07).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "41627",
+   "num": "264",
+   "path": "(4)"
+  },
+  "src_amended": [
+   "2014-02-01"
+  ],
+  "dst_changed": [
+   "2017-08-07"
+  ],
+  "key": "bc62a7a25c8b",
+  "id": "F0018"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "109855",
+  "act_label": "Codul penal",
+  "site": "Codul penal art. 217",
+  "src_art": "217",
+  "src_path": "",
+  "dst_act": "109855",
+  "dst_label": "Codul penal",
+  "quote": "Sancționarea tentativei Tentativa la infracțiunile prevăzute în art. 209-211, art. 213 alin. (2), art. 216 și 216^1 se pedepsește.",
+  "detail": "Cites 'art. 213 alin. (2)': art. 213 alin. (2) of Codul penal is repealed (since 2024-11-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "109855",
+   "num": "213",
+   "path": "(2)"
+  },
+  "src_amended": [
+   "2016-05-23"
+  ],
+  "dst_changed": [
+   "2024-11-03"
+  ],
+  "key": "0715c17ef7cc",
+  "id": "F0019"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "304533",
+  "act_label": "Legea nr. 31/1990",
+  "site": "Legea nr. 31/1990 art. 49",
+  "src_art": "49",
+  "src_path": "",
+  "dst_act": "304533",
+  "dst_label": "Legea nr. 31/1990",
+  "quote": "Fondatorii, reprezentanții societății, precum și primii membri ai organelor de conducere, de administrare și de control ale societății răspund nelimitat și solidar pentru prejudiciul cauzat prin neregularitățile la care se referă art. 46-48.",
+  "detail": "Cites 'art. 46-48': art. 46 of Legea nr. 31/1990 is repealed (since 2022-11-26).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "304533",
+   "num": "46",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-11-26"
+  ],
+  "key": "8ae9f1034491",
+  "id": "F0020"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 137 lit. g)",
+  "src_art": "137",
+  "src_path": "g)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "entitatea din grup care furnizează sprijinul îndeplinește la data acordării sprijinului cerințele referitoare la capital și lichiditate prevăzute de Ordonanța de urgență a Guvernului nr. 99/2006, aprobată cu modificări și completări prin Legea nr. 227/2007, cu modificările și completările ulterioare, de Regulamentul (UE) nr. 575/2013 și de reglementările emise în aplicarea acestora, precum și ceri",
+  "detail": "Cites 'art. 226 alin. (4) din Ordonanța de urgență a Guvernului nr. 99/2006': art. 226 alin. (4) of OUG nr. 99/2006 is repealed (since 2022-01-02).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "226",
+   "path": "(4)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-02"
+  ],
+  "key": "3d590a0ed825",
+  "id": "F0021"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 2 alin. (1) pct. 26.",
+  "src_art": "2",
+  "src_path": "(1)/26.",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "acțiune de rezoluție - decizia de a supune o instituție sau o entitate la care se face referire la art. 1 alin. (1) lit. b), c) sau d) rezoluției în conformitate cu art. 180-182 sau art. 183-187, aplicarea unui instrument de rezoluție sau exercitarea uneia sau mai multor competențe de rezoluție;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "fe66c73512dc",
+  "id": "F0022"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 203",
+  "src_art": "203",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Obiectivul evaluării este acela de a determina valoarea activelor, datoriilor și capitalurilor proprii ale instituției de credit sau entității prevăzute la art. 1 alin. (1) lit. b), c) sau d) care îndeplinește condițiile de declanșare a procedurii de rezoluție prevăzute la art. 180-187.",
+  "detail": "Cites 'art. 180-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "0cd0695b7e6d",
+  "id": "F0023"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 441",
+  "src_art": "441",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Banca Națională a României se asigură că, la primirea unei comunicări din partea structurii care exercită funcția de supraveghere, în conformitate cu prevederile art. 439, structura care exercită funcția de rezoluție stabilește, în conformitate cu prevederile art. 180 alin. (1) și art. 183-187, măsura în care sunt îndeplinite condițiile de la articolul respectiv în legătură cu instituția de credit",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "790c93167d09",
+  "id": "F0024"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 473",
+  "src_art": "473",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Atunci când o autoritate de rezoluție decide că o instituție sau oricare dintre entitățile prevăzute la art. 1 alin. (1) lit. b), c) sau d) din Directiva 2014/59/UE care este filială într-un grup, pentru care Banca Națională a României este autoritate de rezoluție la nivel de grup, întrunește condițiile prevăzute la art. 180-182 sau la art. 183-187, Banca Națională a României, în calitate de autor",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "016abcf231dc",
+  "id": "F0025"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 473 lit. a)",
+  "src_art": "473",
+  "src_path": "a)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "decizia potrivit căreia instituția sau entitatea prevăzută la art. 1 alin. (1) lit. b), c) sau d) din Directiva 2014/59/UE întrunește condițiile prevăzute la art. 180-182 sau la art. 183-187;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "f236f110ad49",
+  "id": "F0026"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 475",
+  "src_art": "475",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Dacă, după consultarea celorlalți membri ai colegiului de rezoluție, Banca Națională a României, în calitate de autoritate de rezoluție la nivel de grup, estimează că acțiunile de rezoluție sau alte măsuri notificate în conformitate cu prevederile art. 473 lit. b) nu ar spori probabilitatea îndeplinirii condițiilor prevăzute la art. 180-182 sau la art. 183-187, în legătură cu o entitate din grup d",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "9535e1134e28",
+  "id": "F0027"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 476",
+  "src_art": "476",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Dacă, după consultarea celorlalți membri ai colegiului de rezoluție, Banca Națională a României, în calitate de autoritate de rezoluție la nivel de grup, estimează că acțiunile de rezoluție sau alte măsuri notificate în conformitate cu prevederile art. 473 lit. b) ar spori probabilitatea îndeplinirii condițiilor prevăzute la art. 180-182 sau la art. 183-187, în legătură cu o entitate din grup dint",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "1f78924fffde",
+  "id": "F0028"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 486",
+  "src_art": "486",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Atunci când Banca Națională a României, în calitate de autoritate de rezoluție la nivel individual, decide că o instituție de credit sau oricare dintre entitățile prevăzute la art. 1 alin. (1) lit. b), c) sau d) care este filială într-un grup întrunește condițiile prevăzute la art. 180-182 sau la art. 183-187, aceasta notifică fără întârziere autorității de rezoluție la nivel de grup, dacă este vo",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "85cea201f8a9",
+  "id": "F0029"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 486 lit. a)",
+  "src_art": "486",
+  "src_path": "a)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "decizia potrivit căreia instituția de credit sau entitatea prevăzută la art. 1 alin. (1) lit. b), c) sau d) întrunește condițiile prevăzute la art. 180-182 sau la art. 183-187;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "d6f90c7e830d",
+  "id": "F0030"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 487",
+  "src_art": "487",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "După ce autoritatea de rezoluție la nivel de grup evaluează impactul potențial al acțiunilor de rezoluție ori al altor măsuri notificate în conformitate cu prevederile art. 486 lit. b) asupra grupului și asupra entităților din grup din alte state membre, în special, probabilitatea ca acțiunile de rezoluție sau alte măsuri să conducă la îndeplinirea condițiilor de rezoluție în legătură cu o entitat",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "8550590ac306",
+  "id": "F0031"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 488",
+  "src_art": "488",
+  "src_path": "",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "Dacă, după consultarea celorlalți membri ai colegiului de rezoluție, autoritatea de rezoluție la nivel de grup estimează că acțiunile de rezoluție sau alte măsuri notificate în conformitate cu prevederile art. 486 lit. b) ar spori probabilitatea îndeplinirii condițiilor prevăzute la art. 180-182 sau la art. 183-187, în raport cu o entitate din grup dintr-un alt stat membru, autoritatea de rezoluți",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "40ffdd07feef",
+  "id": "F0032"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 498 alin. (2) lit. a)",
+  "src_art": "498",
+  "src_path": "(2)/a)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "acțiunile de rezoluție sau alte măsuri la nivelul întreprinderii-mamă, notificate în conformitate cu prevederile art. 473 lit. b), fac probabilă îndeplinirea condițiilor prevăzute la art. 180-182 sau la art. 183-187, în legătură cu o entitate din grup dintr-un alt stat membru;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "0756d20845d1",
+  "id": "F0033"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 498 alin. (2) lit. c)",
+  "src_art": "498",
+  "src_path": "(2)/c)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "una sau mai multe filiale îndeplinesc condițiile prevăzute la art. 180-182 sau la art. 183-187, conform concluziei autorităților de rezoluție responsabile pentru filialele respective;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "53b761b4e5c6",
+  "id": "F0034"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 505 lit. a)",
+  "src_art": "505",
+  "src_path": "a)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "acțiunile de rezoluție sau alte măsuri la nivelul întreprinderii-mamă, notificate în conformitate cu prevederile art. 486 lit. b), fac probabilă îndeplinirea condițiilor prevăzute la art. 180-182 sau la art. 183-187, în legătură cu o entitate din grup dintr-un alt stat membru;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "4af3f3baeb8b",
+  "id": "F0035"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 505 lit. c)",
+  "src_art": "505",
+  "src_path": "c)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "una sau mai multe filiale îndeplinesc condițiile prevăzute la art. 180-182 sau la art. 183-187, conform concluziei autorităților de rezoluție responsabile pentru filialele respective;",
+  "detail": "Cites 'art. 183-187': art. 187 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "187",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "a3f7fc74a765",
+  "id": "F0036"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 570 alin. (1) lit. i)",
+  "src_art": "570",
+  "src_path": "(1)/i)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "nerespectarea de către instituția de credit a cerinței de a demonstra că orice decizie a autorității de rezoluție de a reduce sau converti valoarea unei datorii reglementate de legislația unui stat terț putea fi aplicată, prevăzute la art. 299;",
+  "detail": "Cites 'art. 299': art. 299 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "299",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "76fc6f3d1354",
+  "id": "F0037"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. i)",
+  "src_art": "612",
+  "src_path": "(1)/i)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "nerespectarea de către firma de investiții a cerinței de a demonstra că orice decizie a autorității de rezoluție de a reduce sau converti valoarea unei datorii reglementate de legislația unui stat terț putea fi aplicată, prevăzute la art. 299;",
+  "detail": "Cites 'art. 299': art. 299 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "299",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "bedfc7236798",
+  "id": "F0038"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. j)",
+  "src_art": "612",
+  "src_path": "(1)/j)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "nerespectarea de către firma de investiții, respectiv de către întreprinderea-mamă din Uniunea Europeană, persoană juridică română, a cerințelor minime prevăzute la art. 301 alin. (1) și art. 302 alin. (1);",
+  "detail": "Cites 'art. 301 alin. (1)': art. 301 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "301",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "5f9f42a10805",
+  "id": "F0039"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "173857",
+  "act_label": "Legea nr. 312/2015",
+  "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. j)",
+  "src_art": "612",
+  "src_path": "(1)/j)",
+  "dst_act": "173857",
+  "dst_label": "Legea nr. 312/2015",
+  "quote": "nerespectarea de către firma de investiții, respectiv de către întreprinderea-mamă din Uniunea Europeană, persoană juridică română, a cerințelor minime prevăzute la art. 301 alin. (1) și art. 302 alin. (1);",
+  "detail": "Cites 'art. 302 alin. (1)': art. 302 of Legea nr. 312/2015 is repealed (since 2022-01-03).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "173857",
+   "num": "302",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2022-01-03"
+  ],
+  "key": "adeda5f1352a",
+  "id": "F0040"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "276927",
+  "act_label": "Legea nr. 360/2023",
+  "site": "Legea nr. 360/2023 art. 58 alin. (2)",
+  "src_art": "58",
+  "src_path": "(2)",
+  "dst_act": "124530",
+  "dst_label": "Legea nr. 263/2010",
+  "quote": "La stabilirea stagiului complet de cotizare contributiv, necesar acordării pensiei anticipate, nu se iau în considerare perioadele în care persoana a avut calitatea de asigurat în baza unui contract de asigurare încheiat, începând cu data de 1 ianuarie 2018, în baza prevederilor art. 6 alin. (2) din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulter",
+  "detail": "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
+  "evidence": {
+   "type": "repealedAct",
+   "act": "124530"
+  },
+  "src_amended": [],
+  "key": "ccc3b10e6842",
+  "id": "F0041"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "276927",
+  "act_label": "Legea nr. 360/2023",
+  "site": "Legea nr. 360/2023 art. 61 alin. (2)",
+  "src_art": "61",
+  "src_path": "(2)",
+  "dst_act": "124530",
+  "dst_label": "Legea nr. 263/2010",
+  "quote": "La stabilirea stagiului de cotizare contributiv realizat necesar acordării pensiei de invaliditate nu se iau în considerare perioadele în care persoana a avut calitatea de asigurat în baza unui contract de asigurare încheiat, începând cu data de 1 ianuarie 2018, în baza prevederilor art. 6 alin. (2) din Legea nr. 263/2010, cu modificările și completările ulterioare, ale Ordonanței de urgență a Guv",
+  "detail": "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
+  "evidence": {
+   "type": "repealedAct",
+   "act": "124530"
+  },
+  "src_amended": [],
+  "key": "1ba479d7688a",
+  "id": "F0042"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "57426",
+  "act_label": "Legea nr. 554/2004",
+  "site": "Legea nr. 554/2004 art. 20 alin. (2)",
+  "src_art": "20",
+  "src_path": "(2)",
+  "dst_act": "120650",
+  "dst_label": "Codul de procedură civilă",
+  "quote": "Procedura prevăzută la art. 493 din Codul de procedură civilă nu se aplică în materia contenciosului administrativ.",
+  "detail": "Cites 'art. 493 din Codul de procedură civilă': art. 493 of Codul de procedură civilă is repealed (since 2018-12-21).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "120650",
+   "num": "493",
+   "path": ""
+  },
+  "src_amended": [
+   "2018-08-02"
+  ],
+  "dst_changed": [
+   "2018-12-21"
+  ],
+  "key": "b187ede92646",
+  "id": "F0043"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "71139",
+  "act_label": "Legea nr. 95/2006",
+  "site": "Legea nr. 95/2006 art. 244 alin. (2)",
+  "src_art": "244",
+  "src_path": "(2)",
+  "dst_act": "71139",
+  "dst_label": "Legea nr. 95/2006",
+  "quote": "Valoarea medicamentelor prevăzute la art. 242 alin. (1), prescrise pentru tratamentul afecțiunilor persoanelor prevăzute în actele normative de la art. 224 alin. (1) lit. d) și e), se suportă din fond, la nivelul prețului de referință, în condițiile contractului-cadru și ale normelor sale de aplicare.",
+  "detail": "Cites 'art. 224 alin. (1) lit. d)': art. 224 alin. (1) lit. d) of Legea nr. 95/2006 is repealed (since 2025-08-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "71139",
+   "num": "224",
+   "path": "(1)/d)"
+  },
+  "src_amended": [
+   "2018-12-14"
+  ],
+  "dst_changed": [
+   "2025-08-01"
+  ],
+  "key": "0bf5896ae1ee",
+  "id": "F0044"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "71139",
+  "act_label": "Legea nr. 95/2006",
+  "site": "Legea nr. 95/2006 art. 376 alin. (2)",
+  "src_art": "376",
+  "src_path": "(2)",
+  "dst_act": "71139",
+  "dst_label": "Legea nr. 95/2006",
+  "quote": "Prin excepție de la prevederile art. 377 alin. (1), alin. (3) lit. e) și art. 378, medicii cetățeni ai unui stat terț pot exercita activitățile profesionale în România în scop didactic și ocazional cu avizul CMR.",
+  "detail": "Cites 'art. 378': art. 378 of Legea nr. 95/2006 is repealed (since 2016-09-02).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "71139",
+   "num": "378",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2016-09-02"
+  ],
+  "key": "b7dcccc09e09",
+  "id": "F0045"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "40872",
+  "act_label": "OUG nr. 193/2002",
+  "site": "OUG nr. 193/2002 art. 3 alin. (1) lit. j)",
+  "src_art": "3",
+  "src_path": "(1)/j)",
+  "dst_act": "40872",
+  "dst_label": "OUG nr. 193/2002",
+  "quote": "nerespectarea dispozițiilor art. 2^1 și 2^2.",
+  "detail": "Cites 'art. 2^1': art. 2^1 of OUG nr. 193/2002 is repealed (since 2026-01-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "40872",
+   "num": "2^1",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2026-01-01"
+  ],
+  "key": "c77027c127cc",
+  "id": "F0046"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "78313",
+  "act_label": "OUG nr. 99/2006",
+  "site": "OUG nr. 99/2006 art. 185^3 alin. (2)",
+  "src_art": "185^3",
+  "src_path": "(2)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "Decizia Băncii Naționale a României luată potrivit prevederilor alin. (1) trebuie să aibă în vedere importanța activității de supraveghere care urmează să fie planificată sau coordonată pentru aceste autorități și, în special, impactul potențial asupra stabilității financiare în statele membre, prevăzut la art. 172 alin. (2^1), precum și obligațiile prevăzute la art. 173^2.",
+  "detail": "Cites 'art. 172 alin. (2^1)': art. 172 alin. (2^1) of OUG nr. 99/2006 is repealed (since 2013-12-23).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "172",
+   "path": "(2^1)"
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2013-12-23"
+  ],
+  "key": "32b0cf98b211",
+  "id": "F0047"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "78313",
+  "act_label": "OUG nr. 99/2006",
+  "site": "OUG nr. 99/2006 art. 2 lit. b)",
+  "src_art": "2",
+  "src_path": "b)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "art. 54 - 58 se aplica instituțiilor financiare cu sediul în alte state membre, care îndeplinesc condițiile prevăzute la art. 54:",
+  "detail": "Cites 'art. 54 - 58': art. 58 of OUG nr. 99/2006 is repealed (since 2010-04-01).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "58",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2010-04-01"
+  ],
+  "key": "6ade020e0e2d",
+  "id": "F0048"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "78313",
+  "act_label": "OUG nr. 99/2006",
+  "site": "OUG nr. 99/2006 art. 226 alin. (6) lit. b)",
+  "src_art": "226",
+  "src_path": "(6)/b)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "cadrul de administrare, procesele și mecanismele instituției de credit, prevăzute la art. 24, art. 106-108^1, art. 152^1, art. 162, art. 165-166^6 din prezenta ordonanță de urgență, precum și în reglementările emise în aplicarea acesteia;",
+  "detail": "Cites 'art. 162': art. 162 of OUG nr. 99/2006 is repealed (since 2013-12-23).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "162",
+   "path": ""
+  },
+  "src_amended": [
+   "2015-12-14"
+  ],
+  "dst_changed": [
+   "2013-12-23"
+  ],
+  "key": "f69e7dacc364",
+  "id": "F0049"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "78313",
+  "act_label": "OUG nr. 99/2006",
+  "site": "OUG nr. 99/2006 art. 7 alin. (1) pct. 1^3.",
+  "src_art": "7",
+  "src_path": "(1)/1^3.",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "a achiziționa - în sensul prevederilor pct. 12, a dobândi prin orice modalitate o deținere calificată într-o instituție de credit;",
+  "detail": "Cites 'pct. 12': art. 7 alin. (1) pct. 12. of OUG nr. 99/2006 is repealed (since 2013-12-23).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "7",
+   "path": "(1)/12."
+  },
+  "src_amended": [
+   "2013-12-23"
+  ],
+  "dst_changed": [
+   "2013-12-23"
+  ],
+  "key": "a3688a2fe73e",
+  "id": "F0050"
+ },
+ {
+  "kind": "refToInactive",
+  "act": "78313",
+  "act_label": "OUG nr. 99/2006",
+  "site": "OUG nr. 99/2006 art. 89 alin. (4)",
+  "src_art": "89",
+  "src_path": "(4)",
+  "dst_act": "78313",
+  "dst_label": "OUG nr. 99/2006",
+  "quote": "Supravegherea instituției financiare-filiala se asigura de către Banca Națională a României în conformitate cu dispozițiile art. 23-31, 172-174, 214-223 și 225.",
+  "detail": "Cites 'art. 23-31': art. 23 of OUG nr. 99/2006 is repealed (since 2013-12-23).",
+  "evidence": {
+   "type": "inactiveSub",
+   "act": "78313",
+   "num": "23",
+   "path": ""
+  },
+  "src_amended": [],
+  "dst_changed": [
+   "2013-12-23"
+  ],
+  "key": "4201e1ecc365",
+  "id": "F0051"
+ }
+]

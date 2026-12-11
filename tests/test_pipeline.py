@@ -1,0 +1,93 @@
+"""Parser and detectors on a hand-built corpus in the portal's markup."""
+import tempfile
+
+from helpers import article, lgi, link, run_pipeline, span, unit
+
+REPEAL_NOTE = span("S_PAR", " (la 18-08-2022, Alineatul (2) din Articolul 2 a fost abrogat de ... ) ")
+
+LAW_A = ("LEGE nr. 10 din 5 mai 2010 privind testele", "".join([
+    article("1", unit("S_ALN", "(1)", "Text. Potrivit %s, se aplică %s." % (lgi("art. 2 alin. (1)"), lgi("art. 3"))) +
+            unit("S_ALN", "(2)", "Conform %s și %s." % (lgi("art. 2 alin. (2)"), lgi("art. 2 alin. (7)")))),
+    article("2", unit("S_ALN", "(1)", "Primul alineat:" + unit("S_LIT", "a)", "litera a;") + unit("S_LIT", "b)", "litera b.")) +
+            unit("S_ALN", "(2)", "Abrogat." + REPEAL_NOTE) +
+            unit("S_ALN", "(3)", "Vezi %s, %s și %s." % (lgi("alin. (1) lit. b)"), lgi("alin. (1) lit. z)"), lgi("art. 99")))),
+    article("3", span("S_PAR", "Un singur paragraf. Vezi %s și %s." % (
+        link("200", "art. 1 din Legea nr. 20/2011"), link("300", "art. 4 alin. (2) din Legea nr. 30/2012")))),
+    article("5", span("S_PAR", "Sare peste patru. Vezi %s." % link("200", "art. 8 din Legea nr. 20/2011"))),
+    article("5", span("S_PAR", "Număr dublat.")),
+    article("6", span("S_PAR", "Articolul 2 se modifică și va avea următorul cuprins: %s %s" % (
+        span("S_CIT", article("2", span("S_PAR", "Text nou cu %s." % lgi("art. 77")))), lgi("art. 88")))),
+    article("7", span("S_PAR", "Prevederile %s rămân aplicabile; la data intrării în vigoare se abrogă %s." % (
+        lgi("art. 2 alin. (2)"), lgi("art. 98")))),
+]), [])
+LAW_B = ("LEGE nr. 20 din 6 iunie 2011 privind altceva", "".join([
+    article("1", span("S_PAR", "Text.")), article("2", span("S_PAR", "Text.")),
+]), [])
+LAW_C = ("LEGE nr. 30 din 7 iulie 2012 abrogată", article("4", unit("S_ALN", "(1)", "x") + unit("S_ALN", "(2)", "y")),
+         [{"section": "Actul", "op": "ABROGAT  DE", "by_id": "999", "by": "LEGE 1 01/01/2020"}])
+
+
+def run():
+    with tempfile.TemporaryDirectory() as tmp:
+        return run_pipeline(tmp, {"100": LAW_A, "200": LAW_B, "300": LAW_C})
+
+
+def by_evidence(faults):
+    return sorted((f["evidence"]["type"], f["src_art"], f["evidence"].get("num", ""), f["evidence"].get("path", ""))
+                  for f in faults)
+
+
+def test_parser_structure():
+    parsed, _, _ = run()
+    a = parsed["100"]
+    assert (a["tip"], a["nr"], a["year"], a["status"]) == ("LEGE", "10", "2010", "inForce")
+    assert parsed["300"]["status"] == "repealed"
+    arts = [x["num"] for x in a["articles"]]
+    assert arts == ["1", "2", "3", "5", "5", "6", "7"]          # the quoted art. 2 inside S_CIT is not an article
+    art2 = a["articles"][1]
+    assert [(u["path"], u["status"]) for u in art2["units"]] == [
+        ("", "inForce"), ("(1)", "inForce"), ("(1)/a)", "inForce"), ("(1)/b)", "inForce"),
+        ("(2)", "repealed"), ("(3)", "inForce")]
+    assert art2["units"][4]["amended"] == ["2022-08-18"]
+    assert "a fost abrogat" not in art2["units"][4]["text"]      # the portal's note is not law text
+    art6 = a["articles"][5]
+    assert "Text nou" not in art6["units"][0]["text"] and "[...]" in art6["units"][0]["text"]
+    assert [c["text"] for c in art6["units"][0]["cites"]] == ["art. 88"]
+
+
+def test_detector_findings():
+    _, faults, _ = run()
+    assert by_evidence(faults) == sorted([
+        ("inactiveSub", "1", "2", "(2)"),        # art. 1 (2) cites repealed art. 2 alin. (2)
+        ("missingSub", "1", "2", "(7)"),         # ... and art. 2 alin. (7), which does not exist
+        ("missingSub", "2", "2", "(1)/z)"),      # relative: alin. (1) lit. z) of the same article
+        ("missingArt", "2", "99", ""),           # art. 99 does not exist
+        ("repealedAct", "3", "", ""),            # Legea 30/2012 is repealed in full
+        ("missingArt", "5", "8", ""),            # external: Legea 20/2011 has no art. 8
+        ("duplicateArt", "5", "5", ""),
+        ("gapArt", "5", "", ""),                 # 3 -> 5
+    ])
+    kinds = {f["evidence"]["type"]: f["kind"] for f in faults}
+    assert kinds["missingArt"] == "danglingRef" and kinds["repealedAct"] == "refToInactive"
+    assert kinds["duplicateArt"] == "duplicateNum" and kinds["gapArt"] == "numberingGap"
+
+
+def test_skips_amending_articles_and_old_law_sentences():
+    _, faults, _ = run()
+    assert not [f for f in faults if f["src_art"] in ("6", "7")]
+
+
+def test_sound_refs():
+    _, _, refs = run()
+    assert ["100", "1", "(1)", "100", "2", "(1)"] in refs
+    assert ["100", "1", "(1)", "100", "3", ""] in refs
+    assert ["100", "2", "(3)", "100", "2", "(1)/b)"] in refs
+    assert ["100", "3", "", "200", "1", ""] in refs
+    assert not [r for r in refs if r[3] == "300"]              # nothing sound points into a repealed act
+
+
+def test_review_keys_are_stable_and_unique():
+    _, f1, _ = run()
+    _, f2, _ = run()
+    assert [f["key"] for f in f1] == [f["key"] for f in f2]
+    assert len({f["key"] for f in f1}) == len(f1)

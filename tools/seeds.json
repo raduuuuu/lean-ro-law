@@ -1,0 +1,22 @@
+{
+  "note": "Pilot corpus. `id` is any portal document id of the act; the fetcher resolves it to the act's base form.",
+  "acts": [
+    {"id": "109884", "name": "Codul civil"},
+    {"id": "109854", "name": "Codul penal (Legea 286/2009)"},
+    {"id": "120644", "name": "Codul de procedură civilă (Legea 134/2010)"},
+    {"id": "120609", "name": "Codul de procedură penală (Legea 135/2010)"},
+    {"id": "171280", "name": "Codul fiscal (Legea 227/2015)"},
+    {"id": "170005", "name": "Codul de procedură fiscală (Legea 207/2015)"},
+    {"id": "41625", "name": "Codul muncii (Legea 53/2003)"},
+    {"id": "798", "name": "Legea societăților 31/1990"},
+    {"id": "21698", "name": "Legea 24/2000 (tehnica legislativă)"},
+    {"id": "159286", "name": "Legea 85/2014 (insolvență)"},
+    {"id": "178667", "name": "Legea 98/2016 (achiziții publice)"},
+    {"id": "57426", "name": "Legea 554/2004 (contencios administrativ)"},
+    {"id": "124530", "name": "Legea 263/2010 (pensii, abrogată)"},
+    {"id": "276927", "name": "Legea 360/2023 (pensii)"},
+    {"id": "71139", "name": "Legea 95/2006 (sănătate)"},
+    {"id": "1515", "name": "Legea 50/1991 (construcții)"},
+    {"id": "129268", "name": "Legea 71/2011 (punerea în aplicare a Codului civil)"}
+  ]
+}

@@ -1,0 +1,6 @@
+name = "RoLaw"
+version = "0.1.0"
+defaultTargets = ["RoLaw"]
+
+[[lean_lib]]
+name = "RoLaw"

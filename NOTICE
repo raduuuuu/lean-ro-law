@@ -1,0 +1,10 @@
+lean-ro-law
+Copyright 2026 the lean-ro-law authors
+
+This project applies the method of lean-ch-law (https://github.com/swissspidy/lean-ch-law,
+Apache License 2.0) to Romanian legislation. RoLaw/Kernel/Basic.lean is adapted from
+ChLaw/Kernel/Basic.lean of that project; the rest of the kernel follows its design.
+All tools under tools/ and all tests were written for this project.
+
+Statutory text and metadata come from the Portal Legislativ (https://legislatie.just.ro),
+published by the Romanian Ministry of Justice. Only the Monitorul Oficial is legally binding.

@@ -1,0 +1,32 @@
+{
+ "acts": 98,
+ "acts_in_force": 91,
+ "articles": 15419,
+ "refs_resolved": 17073,
+ "faults": 51,
+ "faults_by_kind": {
+  "danglingRef": 4,
+  "duplicateNum": 2,
+  "refToInactive": 45
+ },
+ "faults_by_evidence": {
+  "missingSub": 4,
+  "duplicateSub": 2,
+  "inactiveSub": 43,
+  "repealedAct": 2
+ },
+ "stats": {
+  "articles_skipped_amending": 764,
+  "citations_seen": 22708,
+  "citations_skipped_old_law_sentence": 890,
+  "targets_checked": 17626,
+  "citations_outside_corpus": 1152,
+  "citations_without_article": 3929,
+  "targets_not_decidable": 103,
+  "citations_skipped_other_act_unlinked": 192,
+  "citations_relative_without_context": 500,
+  "articles_skipped_transitional": 545,
+  "acts_skipped_not_in_force": 6,
+  "citations_to_superseded_republication": 49
+ }
+}

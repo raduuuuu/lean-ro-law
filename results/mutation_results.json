@@ -1,0 +1,250 @@
+{
+ "summary": {
+  "mutants": 42,
+  "killed": 42,
+  "controls": 6,
+  "controls_accepted": 6
+ },
+ "results": [
+  {
+   "mutant": "control-ref",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "control-ref",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "control-ref",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "control-fault",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "control-fault",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "control-fault",
+   "expected": "accepted",
+   "accepted": true
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-missing",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "ref-dst-repealed",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-kind",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "fault-wrong-act",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "missing-art-exists",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "inactive-is-live",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  },
+  {
+   "mutant": "repealed-act-active",
+   "expected": "rejected",
+   "accepted": false
+  }
+ ]
+}
