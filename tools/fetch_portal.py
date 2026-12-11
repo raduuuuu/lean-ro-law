@@ -45,14 +45,14 @@ _last_request = [0.0]
 _token = []
 
 
-def _request(url, data=None, headers=None, timeout=180):
+def _request(url, data=None, headers=None, timeout=180, tries=4):
     wait = MIN_INTERVAL - (time.time() - _last_request[0])
     if wait > 0:
         time.sleep(wait)
     hdrs = {"User-Agent": USER_AGENT}
     hdrs.update(headers or {})
     last = None
-    for attempt in range(4):
+    for attempt in range(tries):
         try:
             req = urllib.request.Request(url, data=data, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -62,7 +62,8 @@ def _request(url, data=None, headers=None, timeout=180):
         except OSError as exc:   # URLError, socket.timeout and connection errors
             last = exc
             _last_request[0] = time.time()
-            time.sleep(30 * (attempt + 1))   # back off: the portal throttles eager clients
+            if attempt + 1 < tries:
+                time.sleep(30 * (attempt + 1))   # back off: the portal throttles eager clients
     raise RuntimeError("failed to fetch %s: %s" % (url, last))
 
 
@@ -165,7 +166,7 @@ def soap(action, body_xml):
     return _request(SOAP_URL, data=envelope.encode("utf-8"), headers={
         "Content-Type": "text/xml; charset=utf-8",
         "SOAPAction": '"http://tempuri.org/IFreeWebService/%s"' % action,
-    }).decode("utf-8", errors="replace")
+    }, tries=1).decode("utf-8", errors="replace")
 
 
 def search(numar=None, an=None, titlu=None, page=0, per_page=20):
@@ -243,21 +244,41 @@ def build_search_catalog(year_from, year_to):
             mark = "%d|%s" % (year, q)
             if mark in cat["done"]:
                 continue
-            page, n = 0, 0
+            bad_pages, last_bad, empty_pages = 0, -5, 0
+            page, n, retried = 0, 0, 0
             while True:
                 try:
                     rows = search(an=year, titlu=q, page=page)
                     breaker.ok()
+                    retried = 0
                 except (RuntimeError, AttributeError) as exc:
                     _token.clear()
-                    breaker.fail("search %s page %d: %s" % (mark, page, exc))
+                    retried += 1
+                    if retried <= 2:
+                        time.sleep(20 * retried)
+                        continue
+                    # The service answers HTTP 500 for some pages, every time. Skip the
+                    # page, record the gap, and stop the query after three such pages in a row.
+                    cat.setdefault("gaps", []).append("%s|page %d" % (mark, page))
+                    print("  gap: %s page %d (%s)" % (mark, page, str(exc)[-60:]), flush=True)
+                    retried = 0
+                    bad_pages = bad_pages + 1 if page == last_bad + 1 else 1
+                    last_bad = page
+                    if bad_pages >= 3:
+                        break
+                    page += 1
                     continue
+                hits = 0
                 for r in rows:
                     if WANTED.match(r["tip"]) and r["id"].isdigit():
                         cat["acts"][r["id"]] = {"tip": r["tip"], "numar": r["numar"], "year": year,
                                                 "titlu": r["titlu"]}
-                        n += 1
-                if len(rows) < 10 or page > 400:
+                        hits += 1
+                n += hits
+                # Results come best match first: after the acts whose own title matches, the
+                # service goes on with acts that merely mention the words. Stop there.
+                empty_pages = 0 if hits else empty_pages + 1
+                if len(rows) < 10 or empty_pages >= 3 or page > 400:
                     break
                 page += 1
             cat["done"].append(mark)
