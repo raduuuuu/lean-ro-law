@@ -1,9 +1,9 @@
 import RoLaw.Kernel.Fault
 import RoLaw.Catalog
-import RoLaw.Acts.A134098
-import RoLaw.Acts.A209465
-import RoLaw.Acts.A47197
-import RoLaw.Acts.A83678
+import RoLaw.Acts.A15140
+import RoLaw.Acts.A16209
+import RoLaw.Acts.A16422
+import RoLaw.Acts.A18829
 
 set_option maxRecDepth 8192
 
@@ -11,95 +11,95 @@ namespace RoLaw.Faults.F35
 
 def faults : List Fault := [
   -- F1051
-  { kind := .refToInactive, act := "47197", dstAct := "47197", site := "OUG nr. 111/2003 art. 4", quote := "Sumele încasate și neutilizate până la data intrării în vigoare a prezentei ordonanțe de urgență vor fi folosite în conformitate cu destinatiile prevăzute la art. 1 și 2.", detail := "Cites 'art. 1': art. 1 of OUG nr. 111/2003 is repealed.",
-    evidence := .inactiveSub RoLaw.Acts.A47197.a_1 "" },
+  { kind := .refToInactive, act := "134121", dstAct := "83989", site := "OUG nr. 119/2011 art. 6", quote := "Pentru neachitarea creanţelor prevăzute la art. 1 alin. (1) se datorează dobânzi şi penalităţi de întârziere, potrivit Ordonanţei Guvernului nr. 92/2003, republicată, cu modificările şi completările u", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
+    evidence := .repealedAct "83989" RoLaw.catalog },
   -- F1052
-  { kind := .refToInactive, act := "77955", dstAct := "53036", site := "OUG nr. 111/2006 art. 4 alin. (1)", quote := "(1) Prin derogare de la art. 20 din Legea datoriei publice nr. 313/2004, în scopul asigurării finanţării proiectelor de investiţii, conform art. 3 alin. (3), Ministerul Finanţelor Publice poate utiliz", detail := "Cites Legea nr. 313/2004, which the portal records as repealed in full (by OUG 64 27/06/2007).",
-    evidence := .repealedAct "53036" RoLaw.catalog },
+  { kind := .refToInactive, act := "134121", dstAct := "78058", site := "OUG nr. 119/2011 art. 9 alin. (2)", quote := "(2) Utilizarea sumei aprobate conform prevederilor alin. (1) nu va parcurge procedurile în domeniul ajutorului de stat, în conformitate cu prevederile Ordonanţei de urgenţă a Guvernului nr. 117/2006", detail := "Cites OUG nr. 117/2006, which the portal records as repealed in full (by OUG 77 03/12/2014).",
+    evidence := .repealedAct "78058" RoLaw.catalog },
   -- F1053
-  { kind := .refToInactive, act := "124331", dstAct := "124530", site := "OUG nr. 111/2010 art. 29 alin. (3)", quote := "Pentru perioada cât o persoană dintre cele prevăzute la alin. (1) beneficiază de concediu pentru creșterea copilului, stabilirea drepturilor de pensie și a altor drepturi de asigurări sociale, acordat", detail := "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
-    evidence := .repealedAct "124530" RoLaw.catalog },
+  { kind := .refToInactive, act := "15140", dstAct := "15140", site := "OUG nr. 12/1998 art. 1 alin. (10) lit. h^1)", quote := "servicii publice de transport feroviar de călători - are înțelesul prevăzut la art. 2 lit. aa) din Regulamentul (CE) nr. 1.370/2007;", detail := "Cites 'art. 2': art. 2 of OUG nr. 12/1998 is repealed (since 2022-07-01).",
+    evidence := .inactiveSub RoLaw.Acts.A15140.a_2 "" },
   -- F1054
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 135 alin. (1)", quote := "Cu excepția măsurilor adoptate în temeiul prevederilor art. 13 alin. (4), art. 13^1 alin. (2), art. 20 alin. (1) și (3), art. 48, art. 97 alin. (6), art. 116 sau art. 117, ANCOM are obligația de a res", detail := "Cites 'art. 48': art. 48 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_48 "" },
+  { kind := .refToInactive, act := "15140", dstAct := "16209", site := "OUG nr. 12/1998 art. 29 alin. (3^3)", quote := "Pentru aplicarea prevederilor alin. (3^2) cu privire la executarea unor proiecte de interes public în domeniul infrastructurilor de transport ale autorităților publice locale, prin derogare de la prev", detail := "Cites 'art. 15 din ': art. 15 of Legea nr. 213/1998 is repealed (since 2019-07-05).",
+    evidence := .inactiveSub RoLaw.Acts.A16209.a_15 "" },
   -- F1055
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 141 alin. (2) lit. h)", quote := "în cazul nerespectării obligației privind informarea publicului în condițiile art. 47 alin. (4);", detail := "Cites 'art. 47 alin. (4)': art. 47 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_47 "" },
+  { kind := .refToInactive, act := "34086", dstAct := "16422", site := "OUG nr. 12/2002 art. 1", quote := "Prin derogare de la prevederile art. 8 alin. (1) lit. b) din Ordonanţa de urgenta a Guvernului nr. 51/1998 privind valorificarea unor active bancare, aprobată cu modificări şi completări prin Legea nr", detail := "Cites 'art. 8 alin. (1) lit. b) din ': art. 8 of OUG nr. 51/1998 is repealed (since 2004-04-23).",
+    evidence := .inactiveSub RoLaw.Acts.A16422.a_8 "" },
   -- F1056
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 141 alin. (2) lit. i)", quote := "în cazul nerespectării obligației de a se supune, pe cheltuiala proprie, unui audit de securitate realizat de un organism independent sau de o altă autoritate competentă și a obligației de a transmite", detail := "Cites 'art. 49 alin. (1) lit. b)': art. 49 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_49 "" },
+  { kind := .refToInactive, act := "103102", dstAct := "52345", site := "OUG nr. 12/2009 art. 1 alin. (1)", quote := "(1) Se aprobă declanşarea procedurilor de expropriere pentru cauză de utilitate publică a imobilelor proprietate privată situate pe amplasamentul lucrării de interes local \"Pasaj rutier denivelat supe", detail := "Cites Legea nr. 198/2004, which the portal records as repealed in full (by LEGE 255 14/12/2010).",
+    evidence := .repealedAct "52345" RoLaw.catalog },
   -- F1057
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 15.", quote := "încălcarea obligațiilor prevăzute la art. 46 alin. (1);", detail := "Cites 'art. 46 alin. (1)': art. 46 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_46 "" },
+  { kind := .refToInactive, act := "18629", dstAct := "16422", site := "OUG nr. 120/1999 art. 1 alin. (1)", quote := "Activele bancare supuse valorificării vor fi preluate în condițiile prevăzute la art. 8 și 12 din Ordonanța de urgenta a Guvernului nr. 51/1998 privind unele măsuri premergătoare privatizării băncilor", detail := "Cites 'art. 8': art. 8 of OUG nr. 51/1998 is repealed (since 2004-04-23).",
+    evidence := .inactiveSub RoLaw.Acts.A16422.a_8 "" },
   -- F1058
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16.", quote := "încălcarea obligației de notificare prevăzute la art. 47 alin. (1);", detail := "Cites 'art. 47 alin. (1)': art. 47 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_47 "" },
+  { kind := .refToInactive, act := "48058", dstAct := "28356", site := "OUG nr. 120/2003 art. 1 alin. (1)", quote := "(1) Prin derogare de la prevederile art. 12 din Ordonanţa de urgenţă a Guvernului nr. 60/2001 privind achiziţiile publice, aprobată cu modificări şi completări prin Legea nr. 212/2002, se aprobă demar", detail := "Cites OUG nr. 60/2001, which the portal records as repealed in full (by OUG 34 19/04/2006).",
+    evidence := .repealedAct "28356" RoLaw.catalog },
   -- F1059
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^1.", quote := "nerespectarea obligației de a informa utilizatorii potențial afectați de o amenințare specifică și semnificativă de securitate în conformitate cu art. 47 alin. (3);", detail := "Cites 'art. 47 alin. (3)': art. 47 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_47 "" },
+  { kind := .refToInactive, act := "64783", dstAct := "40769", site := "OUG nr. 120/2005 art. 2", quote := "Magistrații, indiferent de funcția pe care o dețin, detașați în funcții de conducere la Direcția generală anticorupție și la structurile subordonate acesteia, din Ministerul Afacerilor Interne, benefi", detail := "Cites OUG nr. 177/2002, which the portal records as repealed in full (by OUG 27 29/03/2006).",
+    evidence := .repealedAct "40769" RoLaw.catalog },
   -- F1060
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^2.", quote := "nerespectarea instrucțiunilor stabilite de ANCOM în conformitate cu prevederile art. 48 în scopul remedierii unui incident de securitate sau al împiedicării producerii acestuia;", detail := "Cites 'art. 48': art. 48 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_48 "" },
+  { kind := .refToInactive, act := "124899", dstAct := "33835", site := "OUG nr. 122/2010 art. 3 alin. (2)", quote := "Testele pe animale în scopul aplicării Regulamentului CLP se efectuează potrivit prevederilor Ordonanței Guvernului nr. 37/2002 pentru protecția animalelor utilizate în scopuri științifice sau în alte", detail := "Cites OG nr. 37/2002, which the portal records as repealed in full (by LEGE 43 11/04/2014).",
+    evidence := .repealedAct "33835" RoLaw.catalog },
   -- F1061
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^3.", quote := "nerespectarea modalităților de implementare a dispozițiilor art. 46 alin. (3), art. 47, art. 48 și art. 49 alin. (1) stabilite prin decizii emise de ANCOM în conformitate cu art. 49^1;", detail := "Cites 'art. 46 alin. (3)': art. 46 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_46 "" },
+  { kind := .refToInactive, act := "134169", dstAct := "48697", site := "OUG nr. 122/2011 art. 2 alin. (1)", quote := "(1) În cazul nerestituirii împrumutului prevăzut la art. 1, operatorii economici vor suporta, pentru primele 30 de zile, penalităţi de întârziere de 0,25% pe zi din valoarea produsului prevăzută în co", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
+    evidence := .repealedAct "48697" RoLaw.catalog },
   -- F1062
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^3.", quote := "nerespectarea modalităților de implementare a dispozițiilor art. 46 alin. (3), art. 47, art. 48 și art. 49 alin. (1) stabilite prin decizii emise de ANCOM în conformitate cu art. 49^1;", detail := "Cites 'art. 47': art. 47 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_47 "" },
+  { kind := .refToInactive, act := "86695", dstAct := "53074", site := "OUG nr. 123/2007 art. 2 alin. (1)", quote := "În sensul prezentului titlu, în conformitate cu Acțiunea comună din 22 aprilie 1996, adoptată de Consiliu în temeiul art. K. 3 din Tratatul privind Uniunea Europeană, privind crearea unui cadru pentru", detail := "Cites Legea nr. 303/2004, which the portal records as repealed in full (by LEGE 303 15/11/2022).",
+    evidence := .repealedAct "53074" RoLaw.catalog },
   -- F1063
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^3.", quote := "nerespectarea modalităților de implementare a dispozițiilor art. 46 alin. (3), art. 47, art. 48 și art. 49 alin. (1) stabilite prin decizii emise de ANCOM în conformitate cu art. 49^1;", detail := "Cites 'art. 48': art. 48 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_48 "" },
+  { kind := .refToInactive, act := "86695", dstAct := "53074", site := "OUG nr. 123/2007 art. 25 alin. (1)", quote := "Ministrul justiției poate constitui, prin ordin, rețele judiciare române în domeniul cooperării judiciare române în materie penală și civilă, formate din judecători și procurori și din personal de spe", detail := "Cites Legea nr. 303/2004, which the portal records as repealed in full (by LEGE 303 15/11/2022).",
+    evidence := .repealedAct "53074" RoLaw.catalog },
   -- F1064
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^3.", quote := "nerespectarea modalităților de implementare a dispozițiilor art. 46 alin. (3), art. 47, art. 48 și art. 49 alin. (1) stabilite prin decizii emise de ANCOM în conformitate cu art. 49^1;", detail := "Cites 'art. 49 alin. (1)': art. 49 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_49 "" },
+  { kind := .refToInactive, act := "86695", dstAct := "53074", site := "OUG nr. 123/2007 art. 5 alin. (3)", quote := "Dispozițiile art. 58 din Legea nr. 303/2004, republicată, cu modificările și completările ulterioare, nu se aplică în cazul magistraților de legătură trimiși în misiune permanentă în străinătate.", detail := "Cites Legea nr. 303/2004, which the portal records as repealed in full (by LEGE 303 15/11/2022).",
+    evidence := .repealedAct "53074" RoLaw.catalog },
   -- F1065
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^3.", quote := "nerespectarea modalităților de implementare a dispozițiilor art. 46 alin. (3), art. 47, art. 48 și art. 49 alin. (1) stabilite prin decizii emise de ANCOM în conformitate cu art. 49^1;", detail := "Cites 'art. 49^1': art. 49^1 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_49_i1 "" },
+  { kind := .refToInactive, act := "86695", dstAct := "53074", site := "OUG nr. 123/2007 art. 8 alin. (3)", quote := "Dispozițiile art. 58 din Legea nr. 303/2004, republicată, cu modificările și completările ulterioare, nu se aplică în cazul membrului național român al Eurojust.", detail := "Cites Legea nr. 303/2004, which the portal records as repealed in full (by LEGE 303 15/11/2022).",
+    evidence := .repealedAct "53074" RoLaw.catalog },
   -- F1066
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 142 pct. 16^4.", quote := "nerespectarea măsurilor impuse în temeiul art. 49 alin. (2);", detail := "Cites 'art. 49 alin. (2)': art. 49 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_49 "" },
+  { kind := .refToInactive, act := "65121", dstAct := "3924", site := "OUG nr. 125/2005 art. 1 alin. (3) lit. d)", quote := "d) arendaşii care exploatează teren cultivat cu viţă-de-vie din soiuri nobile conform prevederilor Legii arendării nr. 16/1994, cu modificările şi completările ulterioare, care au prevăzută în contrac", detail := "Cites Legea nr. 16/1994, which the portal records as repealed in full (by LEGE 71 03/06/2011).",
+    evidence := .repealedAct "3924" RoLaw.catalog },
   -- F1067
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 151 alin. (1) lit. b)", quote := "informarea publicului în condițiile art. 47 alin. (4), supunerea la auditul de securitate prevăzut la art. 49 alin. (1) lit. b) sau transmiterea rezultatelor auditului prevăzut la art. 49 alin. (1) li", detail := "Cites 'art. 47 alin. (4)': art. 47 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_47 "" },
+  { kind := .refToInactive, act := "86886", dstAct := "71663", site := "OUG nr. 127/2007 art. 2 alin. (2) lit. c)", quote := "c) întreprinderi publice în sensul prevederilor Ordonanţei de urgenţă a Guvernului nr. 34/2006 privind atribuirea contractelor de achiziţie publică, a contractelor de concesiune de lucrări publice şi ", detail := "Cites OUG nr. 34/2006, which the portal records as repealed in full (by LEGE 98 19/05/2016).",
+    evidence := .repealedAct "71663" RoLaw.catalog },
   -- F1068
-  { kind := .refToInactive, act := "134098", dstAct := "134098", site := "OUG nr. 111/2011 art. 151 alin. (1) lit. b)", quote := "informarea publicului în condițiile art. 47 alin. (4), supunerea la auditul de securitate prevăzut la art. 49 alin. (1) lit. b) sau transmiterea rezultatelor auditului prevăzut la art. 49 alin. (1) li", detail := "Cites 'art. 49 alin. (1) lit. b)': art. 49 of OUG nr. 111/2011 is repealed (since 2024-12-31).",
-    evidence := .inactiveSub RoLaw.Acts.A134098.a_49 "" },
+  { kind := .refToInactive, act := "78079", dstAct := "83989", site := "OUG nr. 128/2006 art. 1 alin. (6)", quote := "(6) Eventualele diferenţe din control, stabilite ca urmare a activităţii de inspecţie fiscală ulterior punerii în aplicare a măsurilor prevăzute la alin. (1)-(3), vor fi achitate conform Ordonanţei Gu", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
+    evidence := .repealedAct "83989" RoLaw.catalog },
   -- F1069
-  { kind := .refToInactive, act := "57083", dstAct := "64225", site := "OUG nr. 112/2004 art. 5", quote := "Măsurile de natura ajutorului de stat prevăzute de prezenta ordonanţă de urgenţă vor fi notificate conform Legii nr. 143/1999 privind ajutorul de stat, cu modificările şi completările ulterioare, şi s", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
-    evidence := .repealedAct "64225" RoLaw.catalog },
+  { kind := .refToInactive, act := "103010", dstAct := "77891", site := "OUG nr. 13/2009 art. 1 alin. (1)", quote := "(1) Suma de 8.197 mii lei, constituită ca disponibil în conformitate cu prevederile Legii nr. 399/2002 pentru asigurarea condiţiilor de finanţare a organizării şi funcţionării activităţilor legate de ", detail := "Cites OUG nr. 101/2006, which the portal records as rejected by Parliament (LEGE 308 30/12/2008).",
+    evidence := .repealedAct "77891" RoLaw.catalog },
   -- F1070
-  { kind := .refToInactive, act := "57022", dstAct := "44498", site := "OUG nr. 113/2004 art. 1", quote := "Împrumuturile externe contractate de stat şi subîmprumutate unităţilor administrativ-teritoriale pentru realizarea programului SAMTID nu intră sub incidenţa prevederilor art. 59 alin. (4) din Ordonanţ", detail := "Cites OUG nr. 45/2003, which the portal records as repealed in full (by LEGE 273 29/06/2006).",
-    evidence := .repealedAct "44498" RoLaw.catalog },
-  -- F1071
-  { kind := .refToInactive, act := "57022", dstAct := "53036", site := "OUG nr. 113/2004 art. 3", quote := "La cererea justificată şi în termen a ordonatorilor principali de credite ai bugetelor locale, aflaţi în imposibilitatea de a-şi constitui, parţial sau total, sumele necesare pentru plata serviciului ", detail := "Cites Legea nr. 313/2004, which the portal records as repealed in full (by OUG 64 27/06/2007).",
-    evidence := .repealedAct "53036" RoLaw.catalog },
-  -- F1072
-  { kind := .refToInactive, act := "47230", dstAct := "4041", site := "OUG nr. 114/2003 art. 3 alin. (1) lit. a)", quote := "totalul obligațiilor societății către Societatea Comercială de Distribuție și Furnizare a Energiei Electrice \"Electrica\" - S.A. - Filiala Electrica Oltenia, inclusiv majorările de tarif, cu excepția t", detail := "Cites OG nr. 29/1994, which the portal records as repealed in full (by OG 89 26/08/2004).",
-    evidence := .repealedAct "4041" RoLaw.catalog },
-  -- F1073
-  { kind := .refToInactive, act := "47230", dstAct := "4041", site := "OUG nr. 114/2003 art. 3 alin. (1) lit. c)", quote := "taxa de dezvoltare reglementată de Ordonanța Guvernului nr. 29/1994, aprobată prin Legea nr. 136/1994, cu modificările și completările ulterioare, aferentă obligațiilor prevăzute în prezentul alineat,", detail := "Cites OG nr. 29/1994, which the portal records as repealed in full (by OG 89 26/08/2004).",
-    evidence := .repealedAct "4041" RoLaw.catalog },
-  -- F1074
-  { kind := .refToInactive, act := "47230", dstAct := "64225", site := "OUG nr. 114/2003 art. 7", quote := "Prin derogare de la prevederile Legii nr. 143/1999 privind ajutorul de stat, cu modificările și completările ulterioare, APAPS este mandatata sa notifice Consiliului Concurentei, în numele ministerelo", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
-    evidence := .repealedAct "64225" RoLaw.catalog },
-  -- F1075
-  { kind := .refToInactive, act := "114955", dstAct := "21690", site := "OUG nr. 114/2009 art. IV", quote := "Prevederile art. 80 alin. (1) și (3) din Legea nr. 19/2000 privind sistemul public de pensii și alte drepturi de asigurări sociale, publicată în Monitorul Oficial al României, Partea I, nr. 140 din 1 ", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
+  { kind := .refToInactive, act := "116660", dstAct := "21690", site := "OUG nr. 13/2010 art. 5 alin. (4)", quote := "(4) Pentru stabilirea şi calculul drepturilor prevăzute de Legea nr. 19/2000 privind sistemul public de pensii şi alte drepturi de asigurări sociale, cu modificările şi completările ulterioare, se uti", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
+  -- F1071
+  { kind := .refToInactive, act := "39222", dstAct := "36971", site := "OUG nr. 132/2002 art. 1", quote := "Termenul de aplicare a Ordonanței de urgenta a Guvernului nr. 95/2002 privind industria de apărare, publicată în Monitorul Oficial al României, Partea I, nr. 463 din 28 iunie 2002, se prorogă până la ", detail := "Cites OUG nr. 95/2002, which the portal records as repealed in full (by ORD DE URGENTA 47 30/06/2017).",
+    evidence := .repealedAct "36971" RoLaw.catalog },
+  -- F1072
+  { kind := .refToInactive, act := "249345", dstAct := "215973", site := "OUG nr. 132/2021 art. 8 alin. (1)", quote := "Pentru perioada rămasă din sezonul rece 1 noiembrie 2021-31 martie 2022, majorările prevăzute de Ordonanța de urgență a Guvernului nr. 125/2021 pentru modificarea și completarea Legii nr. 127/2019 pri", detail := "Cites Legea nr. 127/2019, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
+    evidence := .repealedAct "215973" RoLaw.catalog },
+  -- F1073
+  { kind := .refToInactive, act := "249731", dstAct := "18637", site := "OUG nr. 133/2021 art. 30 alin. (2)", quote := "Prin derogare de la prevederile Ordonanței Guvernului nr. 119/1999 privind controlul intern/managerial și controlul financiar preventiv, republicată, cu modificările și completările ulterioare, contro", detail := "Cites OUG nr. 119/1999, which the portal records as repealed in full (by LEGE 95 14/04/2006).",
+    evidence := .repealedAct "18637" RoLaw.catalog },
+  -- F1074
+  { kind := .refToInactive, act := "24298", dstAct := "18829", site := "OUG nr. 136/2000 art. 1", quote := "Sumele reprezentând plăţile compensatorii prevăzute la art. 7, 8 şi 11 din Ordonanţa Guvernului nr. 7/1998, la art. 6 şi 7 din Ordonanţa de urgenta a Guvernului nr. 100/1999, precum şi ajutoarele prev", detail := "Cites 'art. 32 alin. (1) din ': art. 32 of Legea nr. 138/1999 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A18829.a_32 "" },
+  -- F1075
+  { kind := .refToInactive, act := "24298", dstAct := "19109", site := "OUG nr. 136/2000 art. 2", quote := "Baremul lunar de impozitare este cel prevăzut de Ordonanţa Guvernului nr. 73/1999 privind impozitul pe venit.", detail := "Cites OG nr. 73/1999, which the portal records as repealed in full (by LEGE 493 11/07/2002).",
+    evidence := .repealedAct "19109" RoLaw.catalog },
   -- F1076
-  { kind := .refToInactive, act := "114955", dstAct := "83678", site := "OUG nr. 114/2009 art. VII", quote := "Prevederile art. 47 din Legea nr. 223/2007 privind Statutul personalului aeronautic civil navigant profesionist din aviația civilă din România, publicată în Monitorul Oficial al României, Partea I, nr", detail := "Cites 'art. 47 din ': art. 47 of Legea nr. 223/2007 is repealed (since 2010-12-23).",
-    evidence := .inactiveSub RoLaw.Acts.A83678.a_47 "" },
+  { kind := .refToInactive, act := "39345", dstAct := "46244", site := "OUG nr. 136/2002 art. 2 alin. (2)", quote := "(2) Prin derogare de la prevederile art. 16 alin. (2) din Legea nr. 345/2002*) privind taxa pe valoarea adăugată, pentru livrarea imobilelor prevăzute la art. 1 exigibilitatea taxei pe valoarea adăuga", detail := "Cites Legea nr. 345/2002, which the portal records as repealed in full (by LEGE 571 22/12/2003).",
+    evidence := .repealedAct "46244" RoLaw.catalog },
   -- F1077
-  { kind := .refToInactive, act := "114955", dstAct := "64951", site := "OUG nr. 114/2009 art. X", quote := "Termenul prevăzut la art. 136 din Legea nr. 304/2004 privind organizarea judiciară, republicată în Monitorul Oficial al României, Partea I, nr. 827 din 13 septembrie 2005, cu modificările și completăr", detail := "Cites Legea nr. 304/2004, which the portal records as repealed in full (by LEGE 304 15/11/2022).",
-    evidence := .repealedAct "64951" RoLaw.catalog },
+  { kind := .refToInactive, act := "87424", dstAct := "48697", site := "OUG nr. 136/2007 art. 2 alin. (1)", quote := "(1) În cazul nerestituirii împrumutului prevăzut la art. 1, societăţile comerciale vor suporta, pentru primele 30 de zile, penalităţi de întârziere de 1% din valoarea produsului prevăzută în contractu", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
+    evidence := .repealedAct "48697" RoLaw.catalog },
   -- F1078
-  { kind := .refToInactive, act := "114955", dstAct := "64951", site := "OUG nr. 114/2009 art. XI", quote := "Termenul prevăzut la art. III din titlul XVI al Legii nr. 247/2005 privind reforma în domeniile proprietății și justiției, precum și unele măsuri adiacente, cu modificările și completările ulterioare,", detail := "Cites Legea nr. 304/2004, which the portal records as repealed in full (by LEGE 304 15/11/2022).",
-    evidence := .repealedAct "64951" RoLaw.catalog },
+  { kind := .refToInactive, act := "31926", dstAct := "21438", site := "OUG nr. 139/2001 art. 1", quote := "Prin derogare de la prevederile Ordonanţei de urgenta a Guvernului nr. 17/2000 privind taxa pe valoarea adăugată, cu modificările ulterioare, obligaţiile datorate bugetului de stat, înregistrate la da", detail := "Cites OUG nr. 17/2000, which the portal records as repealed in full (by LEGE 345 01/06/2002).",
+    evidence := .repealedAct "21438" RoLaw.catalog },
   -- F1079
-  { kind := .refToInactive, act := "209465", dstAct := "209465", site := "OUG nr. 114/2018 art. 40 alin. (1) lit. c)", quote := "drepturile prevăzute de Legea nr. 44/1994 privind veteranii de război, precum și unele drepturi ale invalizilor și văduvelor de război, republicată, cu modificările și completările ulterioare, cu exce", detail := "Cites 'art. 11': art. 11 of OUG nr. 114/2018 is repealed (since 2020-01-09).",
-    evidence := .inactiveSub RoLaw.Acts.A209465.a_11 "" },
+  { kind := .refToInactive, act := "89887", dstAct := "41969", site := "OUG nr. 14/2008 art. 1 alin. (1)", quote := "(1) Se constituie Fondul social pentru acordarea unui ajutor suplimentar familiilor şi persoanelor singure care utilizează gaze naturale pentru încălzirea locuinţei şi sunt beneficiare ale ajutorului ", detail := "Cites OUG nr. 5/2003, which the portal records as repealed in full (by OUG 70 31/08/2011).",
+    evidence := .repealedAct "41969" RoLaw.catalog },
   -- F1080
-  { kind := .refToInactive, act := "209465", dstAct := "209465", site := "OUG nr. 114/2018 art. 91", quote := "I, art. 66 pct. 12 și 20, art. 68, 69 și 81 se realizează cu respectarea prevederilor în domeniul ajutorului de stat.", detail := "Cites 'art. 68': art. 68 of OUG nr. 114/2018 is repealed (since 2023-10-30).",
-    evidence := .inactiveSub RoLaw.Acts.A209465.a_68 "" }
+  { kind := .refToInactive, act := "89887", dstAct := "48697", site := "OUG nr. 14/2008 art. 2 alin. (3)", quote := "(3) Sumele prevăzute la alin. (1) sunt cheltuieli cu deductibilitate limitată pentru respectivele societăţi, prin derogare de la prevederile art. 21 alin. (4) lit. p) din Legea nr. 571/2003 privind Co", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
+    evidence := .repealedAct "48697" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

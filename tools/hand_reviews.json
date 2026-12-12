@@ -1,5 +1,5 @@
 {
- "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. The substantive findings were then checked against the text of the repealing or amending act as the portal reproduces it, with its Monitorul Oficial number and date (the Monitorul Oficial's own site could not be read automatically); each such note ends with what was read. That check lowered three findings to minor: the Fiscal Code redirects references to Legea nr. 571/2003, and the same kind of clause was added to the notes on OG nr. 92/2003 and Legea nr. 29/1990. Single review: no independent re-check, and no issue of the Monitorul Oficial itself was read. A second, independent reading was started: six reviewers (AI subagents) who could not see the first review each judged 40 of 240 findings (every substantive, lowered, not-an-error and false-positive finding, and a random sample of 62 minor or typo-level ones). They gave the same verdict and significance for 191 (80%) and the same verdict for 211 (88%). The 49 disagreements were settled by the first reviewer: 24 reviews changed (19 lowered from substantive to minor, 3 to false positive, 1 to not an error, 1 to confirmed), and each changed note says why; tools/second_reading.json keeps both readings. Of the rest, 23 turn on whether a spent one-off provision that cites the law of its day is 'not an error' or 'confirmed, minor'; that line is a convention and was left where the first review drew it. The other 1,481 findings were then read a second time by 38 more reviewers: same verdict and significance for 1,264 (85 percent). Settling the 217 disagreements changed 266 reviews. The largest group are findings in acts that the portal lists as in force although they were rejected by Parliament, struck down in full or repealed (false positives; where the portal's own record shows the rejection it was applied to every finding in the act, otherwise the note says it rests on the second reviewer's reading); next, provisions about rights or events under the old law, now 'not an error'. In this batch the second reviewer's verdict was taken as given unless the note says otherwise; the settled verdicts were not read a third time.",
+ "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. The substantive findings were then checked against the text of the repealing or amending act as the portal reproduces it, with its Monitorul Oficial number and date (the Monitorul Oficial's own site could not be read automatically); each such note ends with what was read. That check lowered three findings to minor: the Fiscal Code redirects references to Legea nr. 571/2003, and the same kind of clause was added to the notes on OG nr. 92/2003 and Legea nr. 29/1990. Single review: no independent re-check, and no issue of the Monitorul Oficial itself was read. A second, independent reading was started: six reviewers (AI subagents) who could not see the first review each judged 40 of 240 findings (every substantive, lowered, not-an-error and false-positive finding, and a random sample of 62 minor or typo-level ones). They gave the same verdict and significance for 191 (80%) and the same verdict for 211 (88%). The 49 disagreements were settled by the first reviewer: 24 reviews changed (19 lowered from substantive to minor, 3 to false positive, 1 to not an error, 1 to confirmed), and each changed note says why; tools/second_reading.json keeps both readings. Of the rest, 23 turn on whether a spent one-off provision that cites the law of its day is 'not an error' or 'confirmed, minor'; that line is a convention and was left where the first review drew it. The other 1,481 findings were then read a second time by 38 more reviewers: same verdict and significance for 1,264 (85 percent). Settling the 217 disagreements changed 266 reviews. The largest group are findings in acts that the portal lists as in force although they were rejected by Parliament, struck down in full or repealed (false positives; where the portal's own record shows the rejection it was applied to every finding in the act, otherwise the note says it rests on the second reviewer's reading); next, provisions about rights or events under the old law, now 'not an error'. In this batch the second reviewer's verdict was taken as given unless the note says otherwise; the settled verdicts were not read a third time. After the second reading the corpus was cleaned: ordinances the portal's record shows as rejected by Parliament now count as ended, and twelve acts whose status on the portal is wrong are corrected in data/status_overrides.json. That removed 128 findings (all of them already marked false positive) and added 18 citations of the acts so removed; those 18 have one review and no second reading.",
  "reviews": {
   "666b0ee6a63b": {
    "verdict": "confirmed",
@@ -479,10 +479,6 @@
    "significance": "typo",
    "note": "'art. 26 alin. (5)-(53)' of OG 42/2004: the article has alin. (5), (5^1), (5^2), (5^3); the superscript of (5^3) was lost."
   },
-  "3e53459ce3f0": {
-   "verdict": "false_positive",
-   "note": "Art. 136 of Legea 31/1990 has alin. (1), (1^1), (2); alin. (3) does not exist. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 581 22/12/2003), yet lists it as in force."
-  },
   "cc1c7b49ca53": {
    "verdict": "confirmed",
    "significance": "substantive",
@@ -937,14 +933,6 @@
    "significance": "minor",
    "note": "Art. 273^2 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
   },
-  "aaa73bec3874": {
-   "verdict": "false_positive",
-   "note": "Art. 30 of Legea nr. 303/2004 (since 2018-10-18) was repealed by Punctul 41, Articolul I din LEGEA nr. 242 din 12 octombrie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 303/2004, was repealed by Legea nr. 303/2022, yet the portal lists this form as in force."
-  },
-  "5db0eec17b4d": {
-   "verdict": "false_positive",
-   "note": "Art. 48 alin. (6^1) of Legea nr. 303/2004 (since 2019-02-20) was repealed by Punctul 5, Articolul 13 din ORDONANȚA DE URGENȚĂ nr. 7 din 19 februarie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 303/2004, was repealed by Legea nr. 303/2022, yet the portal lists this form as in force."
-  },
   "428a0e0db36e": {
    "verdict": "confirmed",
    "significance": "minor",
@@ -986,82 +974,6 @@
    "verdict": "confirmed",
    "significance": "minor",
    "note": "Art. 9 alin. (1^1) of Legea nr. 360/2002 (since 2024-06-28) was repealed by Punctul 1. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
-  },
-  "67d511f58dff": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "07df85218728": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "54ac8a4a6c35": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "cbf09bdea47e": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "1acaeec482ab": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "a39c1e9f7dce": {
-   "verdict": "false_positive",
-   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "31693fa7785b": {
-   "verdict": "false_positive",
-   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "fc7524900b3c": {
-   "verdict": "false_positive",
-   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "8f85f5030936": {
-   "verdict": "false_positive",
-   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "45c01a9b6541": {
-   "verdict": "false_positive",
-   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "854bb4ca4fe0": {
-   "verdict": "false_positive",
-   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "800f2d6366d3": {
-   "verdict": "false_positive",
-   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "3faf8432639c": {
-   "verdict": "false_positive",
-   "note": "Art. 16 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "b1dd539ce392": {
-   "verdict": "false_positive",
-   "note": "Art. 41 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "c0a3a24068b8": {
-   "verdict": "false_positive",
-   "note": "Art. 8 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "d1c1b6689007": {
-   "verdict": "false_positive",
-   "note": "Art. 35 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "dd199337a633": {
-   "verdict": "false_positive",
-   "note": "Art. 35 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "0f8c25ded7bc": {
-   "verdict": "false_positive",
-   "note": "Art. 42 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
-  },
-  "cf8ced2fa86d": {
-   "verdict": "false_positive",
-   "note": "Art. 42 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 362/2018, was repealed by OUG nr. 155/2024 art. 66 alin. (1) lit. a) (only measures already adopted under its chapters IV and V survive), yet the portal lists it as in force."
   },
   "9a233702d07d": {
    "verdict": "confirmed",
@@ -1264,10 +1176,6 @@
    "significance": "minor",
    "note": "Art. 37 of Legea nr. 535/2004 (since 2019-04-13) was repealed by Punctul 43, Articolul I din LEGEA nr. 58 din 8 aprilie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
   },
-  "810617eb4ffd": {
-   "verdict": "false_positive",
-   "note": "Art. 7 of OUG nr. 72/1997 (since 2000-11-20) was repealed by Punctul 2, Articolul UNIC din ORDONANȚA DE URGENȚĂ nr. 196 din 9 noiembrie 2000; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 638 07/12/2002), yet lists it as in force."
-  },
   "9a90bb9099cb": {
    "verdict": "false_positive",
    "note": "Art. 3 alin. (1) of OG nr. 18/2009 (since 2025-08-03) was repealed by Alineatul (1) , Articolul 34 , Capitolul IV , Anexa nr. 1 din ORDINUL nr. 1.066 din 3 aprilie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive. Same portal error: art. 34 alin. (1) of Annex 1 to Ordinul 1.066/3.769/2025 merely cites art. 3 alin. (1) of OG 18/2009 and does not repeal it; OUG 84/2025 itself cited art. 3 alin. (1) in December 2025 as a live provision. The 'Abrogat' status is a consolidation mistake."
@@ -1389,10 +1297,6 @@
    "verdict": "confirmed",
    "significance": "minor",
    "note": "Art. 29 alin. (1) of OG nr. 64/2006 (since 2010-01-01) was repealed by pct. 27 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
-  },
-  "0c7275384282": {
-   "verdict": "false_positive",
-   "note": "Art. 6 of OG nr. 69/1997 (since 2002-04-04) was repealed by Articolul 2 din ORDONANȚA DE URGENȚĂ ORDONANȚA DE URGENȚĂ nr. 25 din 13 martie 2002; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OG nr. 69/1997, was repealed by OUG nr. 27/2002 art. 89, yet the portal lists it as in force."
   },
   "9d932821896e": {
    "verdict": "false_positive",
@@ -1813,10 +1717,6 @@
    "significance": "minor",
    "note": "Art. 9 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
   },
-  "08a913bdd255": {
-   "verdict": "false_positive",
-   "note": "Art. 8^1 of Legea nr. 78/2000 (since 2014-02-01) was repealed by pct. 5 al art. 79 din LEGEA nr. 187 din 24 octombrie 2012 publicată în MONITORUL OFICIAL nr. 757 din 12 noiemb; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
-  },
   "0a2215b10f2b": {
    "verdict": "confirmed",
    "significance": "minor",
@@ -1841,14 +1741,6 @@
    "verdict": "confirmed",
    "significance": "minor",
    "note": "Art. 11 of OUG nr. 51/1998 (since 2010-01-27) was repealed by litera a) a art. 14 din ORDONANȚA DE URGENȚĂ nr. 1 din 25 ianuarie 2010; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
-  },
-  "b26e0065aec8": {
-   "verdict": "false_positive",
-   "note": "Art. 50 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed (minor) to false positive. The citing act, OUG nr. 56/2004, was itself repealed by OUG nr. 92/2008 art. 42 alin. (3) with a few excepted articles (art. 10 is not among them, by the second reviewer's reading), but the portal still lists it as in force."
-  },
-  "357764fc3f88": {
-   "verdict": "false_positive",
-   "note": "Art. 84 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 56/2004, was repealed by OUG nr. 92/2008 art. 42 alin. (3) with a few excepted articles (this one is not among them, by the second reviewer's reading), yet the portal lists it as in force."
   },
   "c4a8c0076150": {
    "verdict": "confirmed",
@@ -2033,10 +1925,6 @@
    "significance": "minor",
    "note": "Art. 6 alin. (2) of OUG nr. 158/2005 (since 2017-12-19) was repealed by Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 99 din 14 decembrie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
   },
-  "8d0b301c28a7": {
-   "verdict": "false_positive",
-   "note": "Art. 2 of OG nr. 39/1996 was repealed by art. 130 din LEGEA nr. 311 din 4 decembrie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
   "8629440de24a": {
    "verdict": "confirmed",
    "significance": "minor",
@@ -2151,10 +2039,6 @@
    "verdict": "confirmed",
    "significance": "typo",
    "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
-  },
-  "cf978503b9c2": {
-   "verdict": "false_positive",
-   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 269 28/05/2001), yet lists it as in force."
   },
   "aa430bff7b39": {
    "verdict": "confirmed",
@@ -2363,26 +2247,10 @@
    "significance": "typo",
    "note": "The portal's consolidated text goes from art. 4 to art. 6 with no art. 5 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
   },
-  "57edc5f0e234": {
-   "verdict": "false_positive",
-   "note": "The portal's consolidated text goes from art. 1 to art. 3 with no art. 2 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 121 30/06/2010), yet lists it as in force."
-  },
   "780ce9e31a65": {
    "verdict": "confirmed",
    "significance": "typo",
    "note": "The portal's consolidated text goes from art. 32 to art. 34 with no art. 33 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
-  },
-  "b40cdc339ea0": {
-   "verdict": "false_positive",
-   "note": "The portal's consolidated text goes from art. 6 to art. 10 with no art. 7 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
-  },
-  "1faef348eb35": {
-   "verdict": "false_positive",
-   "note": "The portal's consolidated text goes from art. 16 to art. 18 with no art. 17 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
-  },
-  "5b5847b468ea": {
-   "verdict": "false_positive",
-   "note": "The portal's consolidated text goes from art. 25 to art. 27 with no art. 26 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
   },
   "3d696d763baf": {
    "verdict": "confirmed",
@@ -2519,10 +2387,6 @@
    "verdict": "not_an_error",
    "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
   },
-  "8db5e7f3192e": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 373/2004 was repealed in full by LEGE 35 13/03/2008. A one-off measure for the elections of 2007; spent. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 251 30/06/2009), yet lists it as in force."
-  },
   "449c0cb72221": {
    "verdict": "confirmed",
    "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The rule on how local council decisions are made public now sits in the Administrative Code.",
@@ -2608,26 +2472,6 @@
    "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
-  "0ea71d8b9ba3": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 298/2008, was declared unconstitutional as a whole (Constitutional Court Decision 1258/2009), yet the portal lists it as in force."
-  },
-  "2bea73f82aad": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 298/2008, was declared unconstitutional as a whole (Constitutional Court Decision 1258/2009), yet the portal lists it as in force."
-  },
-  "4bc2eb6270d3": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 298/2008, was declared unconstitutional as a whole (Constitutional Court Decision 1258/2009), yet the portal lists it as in force."
-  },
-  "819c742e193b": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 298/2008, was declared unconstitutional as a whole (Constitutional Court Decision 1258/2009), yet the portal lists it as in force."
-  },
-  "7ec5ebd9ecb0": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 15/1968 was repealed in full by LEGE 187 24/10/2012. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 298/2008, was declared unconstitutional as a whole (Constitutional Court Decision 1258/2009), yet the portal lists it as in force."
-  },
   "88e779232f41": {
    "verdict": "confirmed",
    "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
@@ -2667,30 +2511,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The clause only names the law under which the authority's staff act.",
    "significance": "minor"
-  },
-  "344c14b136bf": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "b52531b532df": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "7f3c97797a0e": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "9d24dedf18cb": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "f24b18d6a0a8": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "574c41ee8197": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force. Legea nr. 237/2015 art. 181 redirects references to its rules on insurers and reinsurers ('trimiterea se consideră a fi făcută la prezenta lege'), and Legea nr. 236/2018 art. 38 alin. (3) those on intermediaries. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
   },
   "1f69436ff0d9": {
    "verdict": "confirmed",
@@ -2747,10 +2567,6 @@
    "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The pension contribution rules point to the pension law of 2000, replaced twice since.",
    "significance": "minor"
   },
-  "6fbe51788596": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 98/1994 was repealed in full by LEGE 254 14/12/2010. A transitional rule on when the old sanctions law does not apply. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, Legea nr. 458/2002, was repealed by OG nr. 7/2023 art. 24 alin. (1) lit. a), yet the portal lists it as in force."
-  },
   "5fad7a2a3e17": {
    "verdict": "confirmed",
    "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The data-protection law was replaced by the GDPR and Legea nr. 190/2018.",
@@ -2775,14 +2591,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 48/1992 was repealed in full by LEGE 504 11/07/2002. The audiovisual law of 1992 was replaced by Legea nr. 504/2002.",
    "significance": "minor"
-  },
-  "def16f72769d": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 73/1995 was repealed in full by LEGE 477 12/11/2003. A reference to the defence-preparation law of 1995, since replaced. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 525 09/10/2001), yet lists it as in force."
-  },
-  "8a720c37cb59": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. A list of offences for the prosecutor's competence that still names the old customs code. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
   },
   "17f6a72546f9": {
    "verdict": "confirmed",
@@ -2974,10 +2782,6 @@
    "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
    "significance": "minor"
   },
-  "e518426b21d9": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, Legea nr. 75/1995, was repealed by Legea nr. 266/2002 art. 49 (except part of art. 28), yet the portal lists it as in force."
-  },
   "4d2204e7f0f3": {
    "verdict": "confirmed",
    "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
@@ -3018,10 +2822,6 @@
    "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
    "significance": "minor"
   },
-  "49172f459ece": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 618 13/11/2002), yet lists it as in force."
-  },
   "11c5b855ddb6": {
    "verdict": "confirmed",
    "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
@@ -3047,10 +2847,6 @@
    "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
    "significance": "minor"
   },
-  "98b9fddfe326": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 114 14/03/2002), yet lists it as in force."
-  },
   "122e5d5404cb": {
    "verdict": "confirmed",
    "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
@@ -3066,14 +2862,6 @@
    "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
    "significance": "minor"
   },
-  "5cebf9c17679": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OG nr. 69/1997, was repealed by OUG nr. 27/2002 art. 89, yet the portal lists it as in force."
-  },
-  "5a263a5ddf08": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 146/1997 was repealed in full by OUG 80 26/06/2013. OUG nr. 80/2013 art. 54 says that references to Legea nr. 146/1997 count as references to it. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 302 17/05/2002), yet lists it as in force."
-  },
   "bfa5bb96054a": {
    "verdict": "confirmed",
    "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
@@ -3083,10 +2871,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 105/1992 was repealed in full by LEGE 76 24/05/2012. Legea nr. 76/2012 art. 2 says that references to provisions repealed by it count as references to the new Code of Civil Procedure. A stale reference that the law itself redirects.",
    "significance": "minor"
-  },
-  "34ba23063bb4": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 600 31/10/2001), yet lists it as in force."
   },
   "0c03a7b016e4": {
    "verdict": "confirmed",
@@ -3102,10 +2886,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
    "significance": "minor"
-  },
-  "0da4682ae365": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 525 09/10/2001), yet lists it as in force."
   },
   "9a1819c7f871": {
    "verdict": "confirmed",
@@ -4403,10 +4183,6 @@
    "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
-  "7def798beaa0": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of Legea nr. 102/2005 (text as of 2005); the current text no longer has this reference."
-  },
   "ffe10aaa6f5d": {
    "verdict": "confirmed",
    "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
@@ -4841,10 +4617,6 @@
    "note": "Legea nr. 293/2004 was repealed in full by LEGE 145 22/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
-  "267cd7dce6ba": {
-   "verdict": "false_positive",
-   "note": "OG nr. 7/2006 was repealed in full by OUG 28 10/04/2013. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 92 08/04/2008), yet lists it as in force."
-  },
   "978f7f87ab8f": {
    "verdict": "confirmed",
    "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
@@ -4869,10 +4641,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 103/1996 was repealed in full by LEGE 407 09/11/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
-  },
-  "e79353148c70": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 139 18/07/2012), yet lists it as in force."
   },
   "2eca4b934dfd": {
    "verdict": "confirmed",
@@ -5125,14 +4893,6 @@
    "verdict": "confirmed",
    "note": "OUG nr. 96/2002 was repealed in full by ORDONANTA 13 18/08/2017. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
    "significance": "minor"
-  },
-  "866b58dfeee9": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 26/1996 was repealed in full by LEGE 46 19/03/2008. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 35 13/03/2009), yet lists it as in force."
-  },
-  "db437b3a81bc": {
-   "verdict": "false_positive",
-   "note": "OG nr. 96/1998 was repealed in full by LEGE 46 19/03/2008. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 35 13/03/2009), yet lists it as in force."
   },
   "59b28a3444cf": {
    "verdict": "confirmed",
@@ -5393,14 +5153,6 @@
    "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
-  "90b569f6f4a7": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 141 21/05/2007), yet lists it as in force."
-  },
-  "334ddcea3030": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 141 21/05/2007), yet lists it as in force."
-  },
   "5ac548aa99e4": {
    "verdict": "confirmed",
    "note": "OG nr. 67/2004 was repealed in full by ORD DE URGENTA 26 09/04/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
@@ -5521,54 +5273,10 @@
    "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
-  "af25d3163353": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 15 02/03/2010), yet lists it as in force."
-  },
-  "225bfb448a30": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 15 02/03/2010), yet lists it as in force."
-  },
   "2201623876da": {
    "verdict": "confirmed",
    "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
-  },
-  "3f8558e1cbe5": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "f9a6caa9575f": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "e7e3ac46a24d": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "53eb1c2b3a9a": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "51628409b3d8": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "39f55425c658": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "9930f42bbf9f": {
-   "verdict": "false_positive",
-   "note": "OG nr. 32/1998 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 130 16/07/2012), yet lists it as in force."
-  },
-  "93549e2ede3e": {
-   "verdict": "false_positive",
-   "note": "OG nr. 32/1998 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 130 16/07/2012), yet lists it as in force."
-  },
-  "aef52aeb2acb": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 477/2004 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 130 16/07/2012), yet lists it as in force."
   },
   "14ecd570e8a4": {
    "verdict": "confirmed",
@@ -5783,14 +5491,6 @@
    "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
-  "e7febbaca2f8": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 303/2004, was repealed by Legea nr. 303/2022, yet the portal lists this form as in force."
-  },
-  "48e6f1c76a4e": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 187/1999 was repealed in full by OUG 24 05/03/2008. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, Legea nr. 303/2004, was repealed by Legea nr. 303/2022, yet the portal lists this form as in force."
-  },
   "f1239fe27fba": {
    "verdict": "confirmed",
    "note": "Legea nr. 130/1996 was repealed in full by LEGE 62 10/05/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
@@ -5914,10 +5614,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 42/1990 was repealed in full by LEGE 341 12/07/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
-  },
-  "6685bc98870c": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.' Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, Legea nr. 119/1997, was repealed by OUG nr. 105/2003 art. 42 alin. (2) (except art. 6), yet the portal lists it as in force."
   },
   "61fd3161f0c5": {
    "verdict": "confirmed",
@@ -6373,30 +6069,10 @@
    "note": "OUG nr. 9/1997 was repealed in full by OUG 98 24/06/1999. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "d35876957b3b": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 483 25/09/2001), yet lists it as in force."
-  },
-  "0860bfd1203f": {
-   "verdict": "false_positive",
-   "note": "OG nr. 105/1998 was repealed in full by OG 5 29/01/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 483 25/09/2001), yet lists it as in force."
-  },
-  "c1f1a742549b": {
-   "verdict": "false_positive",
-   "note": "OG nr. 105/1998 was repealed in full by OG 5 29/01/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 483 25/09/2001), yet lists it as in force."
-  },
   "8e0e8c9e6d92": {
    "verdict": "confirmed",
    "note": "OUG nr. 9/1997 was repealed in full by OUG 98 24/06/1999. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "b333a14d60eb": {
-   "verdict": "false_positive",
-   "note": "OG nr. 12/1993 was repealed in full by OUG 60 25/04/2001. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 551 17/10/2001), yet lists it as in force."
-  },
-  "1a78358679bb": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 151/1998 was repealed in full by LEGE 315 28/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 551 17/10/2001), yet lists it as in force."
   },
   "6d10c1be72df": {
    "verdict": "confirmed",
@@ -6448,14 +6124,6 @@
    "note": "OG nr. 66/1994 was repealed in full by OUG 146 31/10/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "be3325254687": {
-   "verdict": "false_positive",
-   "note": "OG nr. 23/1995 was repealed in full by LEGE 571 22/12/2003. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 618 13/11/2002), yet lists it as in force."
-  },
-  "514cd42b1c76": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 618 13/11/2002), yet lists it as in force."
-  },
   "568613c6751c": {
    "verdict": "confirmed",
    "note": "Legea nr. 81/1999 was repealed in full by LEGE 313 28/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -6475,18 +6143,6 @@
    "verdict": "confirmed",
    "note": "OG nr. 12/1995 was repealed in full by LEGE 90 28/04/1998. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "c8fd04ca8fb3": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 581 22/12/2003), yet lists it as in force."
-  },
-  "3115f7acb7bf": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 581 22/12/2003), yet lists it as in force."
-  },
-  "e87cb6548e6e": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 581 22/12/2003), yet lists it as in force."
   },
   "0465723e2953": {
    "verdict": "confirmed",
@@ -6581,10 +6237,6 @@
    "note": "Legea nr. 145/1997 was repealed in full by OUG 150 31/10/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "bf844904eedc": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 154/1998 was repealed in full by LEGE 330 05/11/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 488 25/09/2001), yet lists it as in force."
-  },
   "382032d14939": {
    "verdict": "confirmed",
    "note": "Legea nr. 142/1998 was repealed in full by LEGE 165 10/07/2018. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -6599,18 +6251,10 @@
    "verdict": "not_an_error",
    "note": "OG nr. 62/1994 was repealed in full by OG 63 28/08/1997. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed (minor) to not an error. OG 63/1997 is itself the act that repealed OG 62/1994; art. 6 is a transitional clause preserving facilities already granted under the old ordinance until their terms expire, i.e. a deliberate reference to rights that arose under the old law."
   },
-  "863d868d4310": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 265 13/06/2003), yet lists it as in force."
-  },
   "70c4dbeedaa2": {
    "verdict": "confirmed",
    "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
-  },
-  "88ef10dc6a10": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OG nr. 69/1997, was repealed by OUG nr. 27/2002 art. 89, yet the portal lists it as in force."
   },
   "b409c018a0af": {
    "verdict": "confirmed",
@@ -6626,10 +6270,6 @@
    "verdict": "confirmed",
    "note": "OG nr. 32/1995 was repealed in full by OUG 80 26/06/2013. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "56010a0b4068": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 487 25/09/2001), yet lists it as in force."
   },
   "cde06b7729a2": {
    "verdict": "false_positive",
@@ -6679,10 +6319,6 @@
    "note": "Legea nr. 54/2003 was repealed in full by LEGE 62 10/05/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "dd5241500b48": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 94 13/04/2005), yet lists it as in force."
-  },
   "8a4dd0c62468": {
    "verdict": "confirmed",
    "note": "OUG nr. 168/2001 was repealed in full by LEGE 281 24/12/2010. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -6702,18 +6338,10 @@
    "verdict": "not_an_error",
    "note": "Legea nr. 165/1998 was repealed in full by OUG 40 08/03/2001. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed (minor) to not an error. OUG 106/2001 art. 3 settles interest and subsidies on credits granted under Legea 165/1998 before OUG 40/2001 repealed it (alin. (1) says so expressly); it deliberately refers to amounts that arose under the old law."
   },
-  "f38f9139dba1": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 142 17/05/2005), yet lists it as in force."
-  },
   "63b953c7e616": {
    "verdict": "confirmed",
    "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
-  },
-  "a398122536e7": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 99 03/05/2005), yet lists it as in force."
   },
   "06a252c3406c": {
    "verdict": "confirmed",
@@ -6777,10 +6405,6 @@
    "verdict": "confirmed",
    "note": "OG nr. 73/1999 was repealed in full by LEGE 493 11/07/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "f9b53d261be4": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 722 04/12/2001), yet lists it as in force."
   },
   "4b5234b68b90": {
    "verdict": "confirmed",
@@ -6853,14 +6477,6 @@
    "note": "Legea nr. 78/1995 was repealed in full by OUG 118 20/09/2001. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "8921fdd2eef5": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 133/1999 was repealed in full by LEGE 346 14/07/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 525 09/10/2001), yet lists it as in force."
-  },
-  "05618dc08875": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 133/1999 was repealed in full by LEGE 346 14/07/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 525 09/10/2001), yet lists it as in force."
-  },
   "127da4bb7903": {
    "verdict": "confirmed",
    "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -6902,14 +6518,6 @@
   "55e33cfe8430": {
    "verdict": "not_an_error",
    "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed (minor) to not an error. Same wording as OUG 207/2002: Legea 19/2000 is named only as part of the title of HG 403/2001, the source of an 8.29% increase already included in the multiplier; a historical statement, not a live norm of reference."
-  },
-  "4379e11cdbbe": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 42/1990 was repealed in full by LEGE 341 12/07/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 175 11/04/2001), yet lists it as in force."
-  },
-  "6f3feb3b040c": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 26/1999 was repealed in full by OUG 17 14/03/2000. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 175 11/04/2001), yet lists it as in force."
   },
   "cb69f89e22de": {
    "verdict": "not_an_error",
@@ -6955,10 +6563,6 @@
    "note": "OUG nr. 191/2002 was repealed in full by LEGE 330 05/11/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "2e2be7633b18": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 67/1995 was repealed in full by LEGE 416 18/07/2001. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 710 03/12/2001), yet lists it as in force."
-  },
   "8f4af118f96b": {
    "verdict": "confirmed",
    "note": "Legea nr. 134/1995 was repealed in full by LEGE 238 07/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -7003,30 +6607,6 @@
    "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "14e4e9f46f01": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 9/1997 was repealed in full by OUG 98 24/06/1999. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
-  "6a7f8adf3b91": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 9/1997 was repealed in full by OUG 98 24/06/1999. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
-  "c82e0c73e38a": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 9/1997 was repealed in full by OUG 98 24/06/1999. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
-  "b91214b44346": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 1/1991 was repealed in full by LEGE 76 16/01/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
-  "a6f505748fca": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 1/1991 was repealed in full by LEGE 76 16/01/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
-  "2aeaf96ac7ad": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 1/1991 was repealed in full by LEGE 76 16/01/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: by the second reviewer's reading the citing act, OUG nr. 36/1998, was repealed by OUG nr. 98/1999 (annex 1 lit. B pct. 3), yet the portal lists it as in force."
-  },
   "45f9ff7a4af8": {
    "verdict": "confirmed",
    "note": "OG nr. 25/1995 was repealed in full by OG 57 16/08/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
@@ -7046,10 +6626,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 67/1995 was repealed in full by LEGE 416 18/07/2001. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "74091a42cd63": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 177/2002 was repealed in full by OUG 27 29/03/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the page read is a superseded consolidated form of OUG nr. 43/2002 (text as of 2005); the finding does not rest on the law in force."
   },
   "b1ad6c6accfc": {
    "verdict": "confirmed",
@@ -7084,10 +6660,6 @@
    "note": "Legea nr. 81/1999 was repealed in full by LEGE 313 28/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "5454f6623c08": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 154/1998 was repealed in full by LEGE 330 05/11/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 17 10/01/2002), yet lists it as in force."
-  },
   "ab4c70b151f7": {
    "verdict": "confirmed",
    "note": "OG nr. 11/1996 was repealed in full by OG 61 29/08/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -7097,10 +6669,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 106/1996 was repealed in full by LEGE 481 08/11/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "dc45ab4a8aba": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 118/1996 was repealed in full by OG 3 09/01/2003. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 291 05/06/2001), yet lists it as in force."
   },
   "e6613e73ab8d": {
    "verdict": "confirmed",
@@ -7135,18 +6703,6 @@
    "note": "Legea nr. 42/1990 was repealed in full by LEGE 341 12/07/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "0bdc682c2cd1": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 258 22/05/2001), yet lists it as in force."
-  },
-  "980ef26d7de1": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 258 22/05/2001), yet lists it as in force."
-  },
-  "4ecd0f835d79": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 258 22/05/2001), yet lists it as in force."
-  },
   "4248687b5360": {
    "verdict": "confirmed",
    "note": "OUG nr. 123/2003 was repealed in full by LEGE 330 05/11/2009. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -7167,14 +6723,6 @@
    "note": "Legea nr. 231/2005 was repealed in full by OG 14 29/01/2010. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
-  "eeaadeeeb646": {
-   "verdict": "false_positive",
-   "note": "OG nr. 20/1998 was repealed in full by LEGE 297 28/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 116 07/07/2000), yet lists it as in force."
-  },
-  "b21c2c228e9b": {
-   "verdict": "false_positive",
-   "note": "OG nr. 24/1993 was repealed in full by LEGE 297 28/06/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 116 07/07/2000), yet lists it as in force."
-  },
   "bfcb94620e92": {
    "verdict": "confirmed",
    "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
@@ -7194,10 +6742,6 @@
    "verdict": "confirmed",
    "note": "OG nr. 11/1996 was repealed in full by OG 61 29/08/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "097f7dcb1bbf": {
-   "verdict": "false_positive",
-   "note": "OG nr. 11/1996 was repealed in full by OG 61 29/08/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 388 13/06/2002), yet lists it as in force."
   },
   "3eb559ec278e": {
    "verdict": "confirmed",
@@ -7548,22 +7092,6 @@
    "verdict": "not_an_error",
    "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed (minor) to not an error. The clause postpones ('se prorogă'/'se amână') a deadline fixed by the named law, i.e. it is a time-limited amending clause acting on Legea 304/2004 (or on Legea 247/2005, naming art. 13 of Legea 304/2004 only to identify the deadline) as it stood then; the reference is deliberate and the postponed date has long passed."
   },
-  "eb1210353abe": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.' Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 147 01/06/2007), yet lists it as in force."
-  },
-  "eefd8d8dbf62": {
-   "verdict": "false_positive",
-   "note": "OG nr. 15/2008 was repealed in full by LEGE 330 05/11/2009. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 57 01/04/2009), yet lists it as in force."
-  },
-  "11a355366659": {
-   "verdict": "false_positive",
-   "note": "OG nr. 15/2008 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 57 01/04/2009), yet lists it as in force."
-  },
-  "31e93de0dc48": {
-   "verdict": "false_positive",
-   "note": "OG nr. 15/2008 was repealed in full by LEGE 330 05/11/2009. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 57 01/04/2009), yet lists it as in force."
-  },
   "5416c02e97c8": {
    "verdict": "confirmed",
    "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
@@ -7755,10 +7283,6 @@
    "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
-  "0a430ee18c57": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 84 01/04/2009), yet lists it as in force."
-  },
   "fbf25dd9a454": {
    "verdict": "confirmed",
    "note": "Legea nr. 231/2005 was repealed in full by OG 14 29/01/2010. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
@@ -7788,10 +7312,6 @@
    "verdict": "confirmed",
    "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
-  },
-  "df47192039d6": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 54/2006 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 145 30/04/2013), yet lists it as in force."
   },
   "84f89a0ede7d": {
    "verdict": "confirmed",
@@ -7826,18 +7346,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
    "significance": "minor"
-  },
-  "ab305978367c": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "d365ddd08f99": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
-  },
-  "9f88e0070743": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 304/2004 was repealed in full by LEGE 304 15/11/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed to false positive: the citing act, OUG nr. 91/2013, was declared unconstitutional in full (Constitutional Court Decision 447/2013) and rejected by Legea nr. 1/2015, yet the portal lists it as in force."
   },
   "2b4484be7853": {
    "verdict": "confirmed",
@@ -7918,18 +7426,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 8/1994 was repealed in full by LEGE 392 30/10/2006. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
-  },
-  "5d5737adc430": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 154/1998 was repealed in full by LEGE 330 05/11/2009. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the page read is an old consolidated form of Legea nr. 340/2004, which OUG nr. 57/2019 art. 597 alin. (2) lit. a) repealed; the portal lists this form as in force."
-  },
-  "21aca3bd9764": {
-   "verdict": "false_positive",
-   "note": "OG nr. 9/2005 was repealed in full by LEGE 330 05/11/2009. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the page read is an old consolidated form of Legea nr. 340/2004, which OUG nr. 57/2019 art. 597 alin. (2) lit. a) repealed; the portal lists this form as in force."
-  },
-  "6b607f7c3721": {
-   "verdict": "false_positive",
-   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Second reading: changed from confirmed to false positive: the page read is an old consolidated form of Legea nr. 340/2004, which OUG nr. 57/2019 art. 597 alin. (2) lit. a) repealed; the portal lists this form as in force."
   },
   "15819b2a3edc": {
    "verdict": "confirmed",
@@ -8021,10 +7517,6 @@
    "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
    "significance": "minor"
   },
-  "c628ba786e0e": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 84/1995 was repealed in full by LEGE 1 05/01/2011. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 346 06/07/2001), yet lists it as in force."
-  },
   "8e048fc108a5": {
    "verdict": "confirmed",
    "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
@@ -8088,10 +7580,6 @@
    "verdict": "confirmed",
    "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
    "significance": "minor"
-  },
-  "d26b8d0d4386": {
-   "verdict": "false_positive",
-   "note": "Legea nr. 27/1994 was repealed in full by OG 36 30/01/2002. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Second reading: changed from confirmed to false positive: the portal's own record shows the citing ordinance as rejected by Parliament (RESPINS DE LEGE 66 12/05/2014), yet lists it as in force."
   },
   "2e26ad2d2c8c": {
    "verdict": "not_an_error",
@@ -8283,6 +7771,90 @@
   "c321d16a084e": {
    "verdict": "confirmed",
    "note": "OUG nr. 38/2000 was repealed in full by OUG 111 24/10/2003. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "1cbdd019e514": {
+   "verdict": "false_positive",
+   "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review."
+  },
+  "c3b16c13db88": {
+   "verdict": "false_positive",
+   "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review."
+  },
+  "4c045feb3958": {
+   "verdict": "false_positive",
+   "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review."
+  },
+  "ad823f44707e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "ce2840510144": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "b03d5cbc0503": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "fb1f691afc4b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "88a15415bb6c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "8eb90e11ce86": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "d49437435ee7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "7a56f2eef566": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "960e08ba8615": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "daab49a978f1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "04255f8a19f8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "343cd8c89e5c": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with persons who had rights under art. 79 alin. (4) of Legea nr. 303/2004 until 31 December 2005; a deliberate reference to rights under the old law. Found after the corpus was cleaned; one review."
+  },
+  "743c7cfe848b": {
+   "verdict": "not_an_error",
+   "note": "A clause of 2007 listing the acts to be amended, as they stood then. Found after the corpus was cleaned; one review."
+  },
+  "3a86854ac293": {
+   "verdict": "not_an_error",
+   "note": "A one-off budget measure of 2009 that identifies sums by the acts under which they were set aside. Found after the corpus was cleaned; one review."
+  },
+  "7ce4ff8242cf": {
+   "verdict": "confirmed",
+   "note": "A rule for the year 2000 that names the annexes of OUG nr. 58/2000, an ordinance Parliament later rejected (Legea nr. 17/2002); spent. Found after the corpus was cleaned; one review.",
    "significance": "minor"
   }
  }

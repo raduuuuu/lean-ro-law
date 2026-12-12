@@ -373,13 +373,26 @@ def parse_title(den_text, page_title):
     return tip, nr, year
 
 
+def _overrides():
+    f = DATA / "status_overrides.json"
+    return json.loads(f.read_text(encoding="utf-8"))["acts"] if f.exists() else {}
+
+
+# Acts whose status on the portal is wrong, found in review: see data/status_overrides.json.
+STATUS_OVERRIDES = _overrides()
+
+
 def act_repeal(ops):
-    """The act-level repeal that stands, or None. A repeal followed by a later
-    reinstatement ("REPUS IN VIGOARE") does not count."""
+    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE") or,
+    for an ordinance, its rejection by Parliament ("RESPINS DE"). A repeal followed by
+    a later reinstatement ("REPUS IN VIGOARE") does not count."""
     def when(op):
         m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
         return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
     act = [o for o in ops if o["section"].lower() == "actul"]
+    rej = [o for o in act if re.match(r"RESPINS\s+DE", o["op"])]
+    if rej:
+        return max(rej, key=when)
     rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
     if not rep:
         return None
@@ -388,6 +401,11 @@ def act_repeal(ops):
     if back and max(when(o) for o in back) >= when(last):
         return None
     return last
+
+
+def ended_by(op):
+    """How the catalogue names what ended the act."""
+    return op["by"] + (" (rejection law)" if op["op"].startswith("RESPINS") else "")
 
 def parse_act(base):
     with gzip.open(DATA / "html" / (base + ".html.gz"), "rt", encoding="utf-8") as fh:
@@ -420,7 +438,10 @@ def parse_act(base):
     else:
         rep = act_repeal(ops)
         if rep:
-            status, repealed_by = "repealed", rep["by"]
+            status, repealed_by = "repealed", ended_by(rep)
+    over = STATUS_OVERRIDES.get(base)
+    if over:
+        status, repealed_by = over["status"], over.get("repealed_by")
     ap.preamble["text"] = clean(ap.preamble["text"])
     carries = None
     if not ap.articles and ap.refs:

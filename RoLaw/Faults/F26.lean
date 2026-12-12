@@ -1,6 +1,9 @@
 import RoLaw.Kernel.Fault
 import RoLaw.Catalog
-import RoLaw.Acts.A110922
+import RoLaw.Acts.A125150
+import RoLaw.Acts.A1459
+import RoLaw.Acts.A49472
+import RoLaw.Acts.A73527
 
 set_option maxRecDepth 8192
 
@@ -8,95 +11,95 @@ namespace RoLaw.Faults.F26
 
 def faults : List Fault := [
   -- F0781
-  { kind := .refToInactive, act := "24104", dstAct := "4041", site := "OG nr. 126/2000 art. 2 lit. e)", quote := "e) Fondul special pentru dezvoltarea sistemului energetic, constituit în baza Ordonanţei Guvernului nr. 29/1994 pentru constituirea şi utilizarea Fondului pentru dezvoltarea sistemului energetic, apro", detail := "Cites OG nr. 29/1994, which the portal records as repealed in full (by OG 89 26/08/2004).",
-    evidence := .repealedAct "4041" RoLaw.catalog },
+  { kind := .refToInactive, act := "68341", dstAct := "48697", site := "OG nr. 20/2006 art. 3 alin. (2)", quote := "(2) Ferma familiala cu caracter comercial se poate organiza în oricare dintre formele asociative prevăzute de legislatia în vigoare şi este scutita de la plata impozitului pe venit, în conformitate cu", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
+    evidence := .repealedAct "48697" RoLaw.catalog },
   -- F0782
-  { kind := .refToInactive, act := "24104", dstAct := "4284", site := "OG nr. 126/2000 art. 6 alin. (1)", quote := "(1) Prin derogare de la prevederile Ordonanţei Guvernului nr. 70/1994 privind impozitul pe profit, republicată, cu modificările şi completările ulterioare, Societatea Naţionala \"Nuclearelectrica\" - S.", detail := "Cites OG nr. 70/1994, which the portal records as repealed in full (by LEGE 414 26/06/2002).",
-    evidence := .repealedAct "4284" RoLaw.catalog },
+  { kind := .refToInactive, act := "68341", dstAct := "63097", site := "OG nr. 20/2006 art. 4 lit. c)", quote := "c) proiectele de investitii respecta condiţiile de eligibilitate, tehnice şi economice prevăzute de ordinul ministrului agriculturii, pădurilor şi dezvoltării rurale emis în baza art. 13 şi 14 din ane", detail := "Cites Legea nr. 231/2005, which the portal records as repealed in full (by OG 14 29/01/2010).",
+    evidence := .repealedAct "63097" RoLaw.catalog },
   -- F0783
-  { kind := .refToInactive, act := "24104", dstAct := "4284", site := "OG nr. 126/2000 art. 8", quote := "Prin derogare de la prevederile Ordonanţei Guvernului nr. 83/1998 privind impunerea unor venituri realizate din România de persoane fizice şi juridice nerezidente, ale Ordonanţei Guvernului nr. 70/199", detail := "Cites OG nr. 70/1994, which the portal records as repealed in full (by LEGE 414 26/06/2002).",
-    evidence := .repealedAct "4284" RoLaw.catalog },
+  { kind := .refToInactive, act := "68341", dstAct := "20657", site := "OG nr. 20/2006 art. 5 alin. (1) lit. b)", quote := "b) în termenul prevăzut la lit. a), prin derogare de la prevederile alin. (4) al art. 13 din Ordonanţa Guvernului nr. 10/2000 privind desfăşurarea activităţii de realizare şi de verificare a lucrărilo", detail := "Cites OG nr. 10/2000, which the portal records as repealed in full (by LEGE 150 18/06/2015).",
+    evidence := .repealedAct "20657" RoLaw.catalog },
   -- F0784
-  { kind := .refToInactive, act := "24104", dstAct := "15495", site := "OG nr. 126/2000 art. 8", quote := "Prin derogare de la prevederile Ordonanţei Guvernului nr. 83/1998 privind impunerea unor venituri realizate din România de persoane fizice şi juridice nerezidente, ale Ordonanţei Guvernului nr. 70/199", detail := "Cites OG nr. 83/1998, which the portal records as repealed in full (by LEGE 571 22/12/2003).",
-    evidence := .repealedAct "15495" RoLaw.catalog },
+  { kind := .refToInactive, act := "11073", dstAct := "3035", site := "OG nr. 21/1997 art. 5", quote := "Tipărirea cupoanelor pentru agricultori, editarea listelor și distribuirea cupoanelor vor fi exceptate de la procedura prevăzută în Ordonanța Guvernului nr. 12/1993 (aprobată și modificată prin Legea ", detail := "Cites OG nr. 12/1993, which the portal records as repealed in full (by OUG 60 25/04/2001).",
+    evidence := .repealedAct "3035" RoLaw.catalog },
   -- F0785
-  { kind := .refToInactive, act := "24104", dstAct := "19181", site := "OG nr. 126/2000 art. 9", quote := "Prin derogare de la prevederile art. 71 şi 72 din Ordonanţa Guvernului nr. 118/1999 privind achiziţiile publice, se aproba ca agenţii economici care elaborează documentaţia tehnica de proiectare de ba", detail := "Cites OG nr. 118/1999, which the portal records as repealed in full (by OUG 60 25/04/2001).",
-    evidence := .repealedAct "19181" RoLaw.catalog },
-  -- F0786
-  { kind := .refToInactive, act := "7907", dstAct := "4284", site := "OG nr. 13/1996 art. 2", quote := "- majorările de întârziere și dobinzile pentru care s-au acordat aminari sau eșalonări la plata ori au fost cuprinse în acorduri scrise, încheiate în baza prevederilor Ordonanței Guvernului nr. 70/199", detail := "Cites OG nr. 70/1994, which the portal records as repealed in full (by LEGE 414 26/06/2002).",
-    evidence := .repealedAct "4284" RoLaw.catalog },
-  -- F0787
-  { kind := .refToInactive, act := "24090", dstAct := "11728", site := "OG nr. 138/2000 art. 2 alin. (1)", quote := "(1) Personalul didactic şi didactic auxiliar din învăţământul particular beneficiază de drepturile şi îndatoririle ce decurg din exerciţiul funcţiei, prevăzute în Legea nr. 128/1997 privind Statutul p", detail := "Cites Legea nr. 128/1997, which the portal records as repealed in full (by LEGE 1 05/01/2011).",
-    evidence := .repealedAct "11728" RoLaw.catalog },
-  -- F0788
-  { kind := .refToInactive, act := "24090", dstAct := "11728", site := "OG nr. 138/2000 art. 2 alin. (2)", quote := "(2) Posturile didactice în învăţământul particular se ocupa prin concurs, detaşare sau prin transferul cadrelor didactice titulare care intră în reducere de activitate, conform prevederilor Legii nr. ", detail := "Cites Legea nr. 128/1997, which the portal records as repealed in full (by LEGE 1 05/01/2011).",
-    evidence := .repealedAct "11728" RoLaw.catalog },
-  -- F0789
-  { kind := .refToInactive, act := "24090", dstAct := "11728", site := "OG nr. 138/2000 art. 2 alin. (3)", quote := "(3) Personalul didactic din învăţământul particular, încadrat potrivit prevederilor Legii nr. 128/1997, beneficiază de vechime neîntreruptă în munca şi se bucura de toate drepturile prevăzute de lege ", detail := "Cites Legea nr. 128/1997, which the portal records as repealed in full (by LEGE 1 05/01/2011).",
-    evidence := .repealedAct "11728" RoLaw.catalog },
-  -- F0790
-  { kind := .refToInactive, act := "3045", dstAct := "201", site := "OG nr. 15/1993 art. 19", quote := "Contravenţiilor prevăzute la art. 18 le sunt aplicabile dispoziţiile Legii nr. 32/1968 privind stabilirea şi sancţionarea contravenţiilor.", detail := "Cites Legea nr. 32/1968, which the portal records as repealed in full (by OG 2 12/07/2001).",
-    evidence := .repealedAct "201" RoLaw.catalog },
-  -- F0791
-  { kind := .refToInactive, act := "10997", dstAct := "1529", site := "OG nr. 15/1997 art. 1 alin. (1)", quote := "(1) În cazul societăţilor comerciale cu datorii, pentru care Fondul Proprietăţii de Stat a dispus dizolvarea şi declanşarea procedurii de lichidare în conformitate cu dispoziţiile art. 25 alin. 2 lit.", detail := "Cites Legea nr. 58/1991, which the portal records as repealed in full (by OUG 88 23/12/1997).",
-    evidence := .repealedAct "1529" RoLaw.catalog },
-  -- F0792
-  { kind := .refToInactive, act := "14044", dstAct := "14714", site := "OG nr. 15/1998 art. 8 alin. (2)", quote := "Sunt reprezentative la nivel național organizațiile patronale și sindicale care îndeplinesc condițiile prevăzute de Legea nr. 130/1996 privind contractul colectiv de muncă, republicată, cu completăril", detail := "Cites Legea nr. 130/1996, which the portal records as repealed in full (by LEGE 62 10/05/2011).",
-    evidence := .repealedAct "14714" RoLaw.catalog },
-  -- F0793
-  { kind := .refToInactive, act := "11011", dstAct := "6091", site := "OG nr. 16/1997 art. 2 lit. d)", quote := "d) persoanele din familiile care beneficiază de ajutor social acordat potrivit Legii nr. 67/1995 privind ajutorul social şi cele care sunt cuprinse în unităţi de asistenţă socială;", detail := "Cites Legea nr. 67/1995, which the portal records as repealed in full (by LEGE 416 18/07/2001).",
-    evidence := .repealedAct "6091" RoLaw.catalog },
-  -- F0794
-  { kind := .refToInactive, act := "2159", dstAct := "466", site := "OG nr. 17/1992 art. 7", quote := "Prevederile din prezenta ordonanţă modifica în mod corespunzător art. 5 din Legea nr. 28 din 26 decembrie 1978. PRIM-MINISTRU THEODOR STOLOJAN Contrasemnează: Ministrul învăţămîntului şi ştiinţei, Mih", detail := "Cites Legea nr. 28/1978, which the portal records as repealed in full (by LEGE 84 24/07/1995).",
-    evidence := .repealedAct "466" RoLaw.catalog },
-  -- F0795
-  { kind := .refToInactive, act := "11022", dstAct := "10914", site := "OG nr. 17/1997 art. unic", quote := "Beneficiază de plati compensatorii, în condiţiile şi cu procedura prevăzută de Ordonanţa de urgenta a Guvernului nr. 9/1997, publicată în Monitorul Oficial al României, Partea I, nr. 64 din 15 aprilie", detail := "Cites OUG nr. 9/1997, which the portal records as repealed in full (by OUG 98 24/06/1999).",
-    evidence := .repealedAct "10914" RoLaw.catalog },
-  -- F0796
-  { kind := .refToInactive, act := "20720", dstAct := "20215", site := "OG nr. 17/2000 art. 7 lit. b)", quote := "b) studiile doctorale ale cetăţenilor români se finanţează în condiţiile Legii învăţământului nr. 84/1995, republicată, iar studiile doctorale ale cetăţenilor străini se acoperă din taxe, conform legi", detail := "Cites Legea nr. 84/1995, which the portal records as repealed in full (by LEGE 1 05/01/2011).",
-    evidence := .repealedAct "20215" RoLaw.catalog },
-  -- F0797
-  { kind := .refToInactive, act := "20720", dstAct := "15532", site := "OG nr. 17/2000 art. 9 alin. (1)", quote := "(1) Pentru a facilita achiziţionarea pentru uz personal de echipament de cercetare, expertiza şi tehnica de calcul, absolvenţii instituţiilor de învăţământ superior din ţara sau cu diploma echivalenta", detail := "Cites OG nr. 105/1998, which the portal records as repealed in full (by OG 5 29/01/2009).",
-    evidence := .repealedAct "15532" RoLaw.catalog },
-  -- F0798
-  { kind := .refToInactive, act := "20720", dstAct := "15532", site := "OG nr. 17/2000 art. 9 alin. (2)", quote := "(2) Rambursarea creditului prevăzut la alin. (1) se face cu respectarea prevederilor art. 6 alin. (1), (2) şi (4) din Ordonanţa Guvernului nr. 105/1998.", detail := "Cites OG nr. 105/1998, which the portal records as repealed in full (by OG 5 29/01/2009).",
-    evidence := .repealedAct "15532" RoLaw.catalog },
-  -- F0799
-  { kind := .refToInactive, act := "140816", dstAct := "33058", site := "OG nr. 17/2012 art. 1", quote := "Profitul aferent anului 2011 al Companiei Naţionale \"Loteria Română\" - S.A., repartizat în condiţiile art. 1 alin. (1) lit. g) din Ordonanţa de urgenţă a Guvernului nr. 195/2001 privind repartizarea p", detail := "Cites OUG nr. 195/2001, which the portal records as repealed in full (by OG 17 23/08/2012).",
-    evidence := .repealedAct "33058" RoLaw.catalog },
-  -- F0800
-  { kind := .refToInactive, act := "140816", dstAct := "33058", site := "OG nr. 17/2012 art. 2", quote := "Prin derogare de la prevederile art. 1 alin. (1) lit. g) din Ordonanţa de urgenţă a Guvernului nr. 195/2001, aprobată prin Legea nr. 195/2002, cu modificările ulterioare, profitul aferent anului 2012,", detail := "Cites OUG nr. 195/2001, which the portal records as repealed in full (by OG 17 23/08/2012).",
-    evidence := .repealedAct "33058" RoLaw.catalog },
-  -- F0801
-  { kind := .refToInactive, act := "140816", dstAct := "83989", site := "OG nr. 17/2012 art. 5 alin. (1) lit. b)", quote := "b) achită în termenul de plată prevăzut la art. 111 alin. (2) din Ordonanţa Guvernului nr. 92/2003 privind Codul de procedură fiscală, republicată, cu modificările şi completările ulterioare, dobânzil", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
-    evidence := .repealedAct "83989" RoLaw.catalog },
-  -- F0802
-  { kind := .refToInactive, act := "11036", dstAct := "10914", site := "OG nr. 18/1997 art. 1", quote := "Plățile compensatorii acordate în condițiile Ordonanței de urgenta a Guvernului nr. 9/1997, aprobată și modificată prin Legea nr. 108/1997, se stabilesc ca suma neimpozabilă, al carei cuantum lunar es", detail := "Cites OUG nr. 9/1997, which the portal records as repealed in full (by OUG 98 24/06/1999).",
-    evidence := .repealedAct "10914" RoLaw.catalog },
-  -- F0803
-  { kind := .refToInactive, act := "16822", dstAct := "3035", site := "OG nr. 18/1999 art. 1", quote := "Prin derogare de la dispoziţiile art. 18 lit. c) din Ordonanţa Guvernului nr. 12/1993 privind achiziţiile publice, republicată, în scopul accelerarii procedurilor de utilizare a creditelor externe pen", detail := "Cites OG nr. 12/1993, which the portal records as repealed in full (by OUG 60 25/04/2001).",
-    evidence := .repealedAct "3035" RoLaw.catalog },
-  -- F0804
-  { kind := .refToInactive, act := "20721", dstAct := "3035", site := "OG nr. 18/2000 art. 1 alin. (2)", quote := "(2) Realizarea obiectivelor programului special prevăzut la alin. (1) constituie circumstanţă pentru utilizarea achiziţiei dintr-o singura sursa, potrivit art. 16 lit. j) din Ordonanţa Guvernului nr. ", detail := "Cites OG nr. 12/1993, which the portal records as repealed in full (by OUG 60 25/04/2001).",
-    evidence := .repealedAct "3035" RoLaw.catalog },
-  -- F0805
-  { kind := .refToInactive, act := "20721", dstAct := "15220", site := "OG nr. 18/2000 art. 5 lit. b)", quote := "b) sume din Fondul naţional de dezvoltare regionala, în condiţiile Legii nr. 151/1998 privind dezvoltarea regionala în România;", detail := "Cites Legea nr. 151/1998, which the portal records as repealed in full (by LEGE 315 28/06/2004).",
-    evidence := .repealedAct "15220" RoLaw.catalog },
-  -- F0806
-  { kind := .refToInactive, act := "110922", dstAct := "110922", site := "OG nr. 18/2009 art. 16 alin. (2^2)", quote := "În urma susținerii concursului național de admitere în rezidențiat, candidații vor alege locurile și posturile disponibile din listele publicate în ordinea descrescătoare a punctajului obținut conform", detail := "Cites 'art. 3 alin. (1)': art. 3 alin. (1) of OG nr. 18/2009 is repealed (since 2025-08-03).",
-    evidence := .inactiveSub RoLaw.Acts.A110922.a_3 "(1)" },
-  -- F0807
-  { kind := .refToInactive, act := "110922", dstAct := "110922", site := "OG nr. 18/2009 art. 3 alin. (2)", quote := "Concursul național prevăzut la alin. (1) se poate desfășura și la nivelul centrelor universitare pe baza acordului dintre Ministerul Sănătății și instituțiile de învățământ superior de medicină și far", detail := "Cites 'alin. (1)': art. 3 alin. (1) of OG nr. 18/2009 is repealed (since 2025-08-03).",
-    evidence := .inactiveSub RoLaw.Acts.A110922.a_3 "(1)" },
-  -- F0808
-  { kind := .refToInactive, act := "181227", dstAct := "29453", site := "OG nr. 18/2016 art. 1 alin. (3)", quote := "Prezenta ordonanță nu se aplică activităților de amenajare a teritoriului și de urbanism, așa cum sunt reglementate de Legea nr. 350/2001 privind amenajarea teritoriului și urbanismul, cu modificările", detail := "Cites Legea nr. 350/2001, which the portal records as repealed in full (by COD 05/08/2026).",
-    evidence := .repealedAct "29453" RoLaw.catalog },
-  -- F0809
-  { kind := .refToInactive, act := "3956", dstAct := "79638", site := "OG nr. 19/1994 art. 9", quote := "Autorităţile publice locale, în cadrul competentelor conferite de prevederile Legii administraţiei publice locale nr. 215/2001 , pot aproba ca locuintele prevăzute la alin. 1 să se constituie ca fond ", detail := "Cites Legea nr. 215/2001, which the portal records as repealed in full (by ORD DE URGENTA 57 03/07/2019).",
+  { kind := .refToInactive, act := "33828", dstAct := "79638", site := "OG nr. 21/2002 art. 24", quote := "Consiliile locale și consiliile județene vor stabili, prin hotărâri adoptate în condițiile Legii administrației publice locale nr. 215/2001 și ale Ordonanței Guvernului nr. 2/2001 privind regimul juri", detail := "Cites Legea nr. 215/2001, which the portal records as repealed in full (by ORD DE URGENTA 57 03/07/2019).",
     evidence := .repealedAct "79638" RoLaw.catalog },
+  -- F0786
+  { kind := .refToInactive, act := "58922", dstAct := "40769", site := "OG nr. 23/2005 art. 1 alin. (1)", quote := "(1) Valoarea de referinţă sectorială prevăzută în anexa nr. 1 la Ordonanţa de urgenţă a Guvernului nr. 177/2002 privind salarizarea şi alte drepturi ale magistraţilor, publicată în Monitorul Oficial a", detail := "Cites OUG nr. 177/2002, which the portal records as repealed in full (by OUG 27 29/03/2006).",
+    evidence := .repealedAct "40769" RoLaw.catalog },
+  -- F0787
+  { kind := .refToInactive, act := "58922", dstAct := "19957", site := "OG nr. 23/2005 art. 2 alin. (1)", quote := "(1) Valoarea de referinţă sectorială prevăzută în anexele nr. 2, 4, 5 şi 6 la Legea nr. 50/1996", detail := "Cites Legea nr. 50/1996, which the portal records as repealed in full (by OG 8 24/01/2007).",
+    evidence := .repealedAct "19957" RoLaw.catalog },
+  -- F0788
+  { kind := .refToInactive, act := "110927", dstAct := "93666", site := "OG nr. 23/2009 art. 11", quote := "În calitate de coordonator al infrastructurii calităţii conform prevederilor Legii nr. 608/2001 privind evaluarea conformităţii produselor, republicată, Ministerul Economiei, Comerţului şi Mediului de", detail := "Cites Legea nr. 608/2001, which the portal records as repealed in full (by OG 20 18/08/2010).",
+    evidence := .repealedAct "93666" RoLaw.catalog },
+  -- F0789
+  { kind := .refToInactive, act := "131161", dstAct := "83989", site := "OG nr. 23/2011 art. 2 alin. (3)", quote := "(3) Pentru neplata la termenul prevăzut la alin. (2) a sumelor colectate în perioada 1 noiembrie 2010-21 decembrie 2010 se datorează dobânzi şi penalităţi de întârziere potrivit Ordonanţei Guvernului ", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
+    evidence := .repealedAct "83989" RoLaw.catalog },
+  -- F0790
+  { kind := .refToInactive, act := "2187", dstAct := "83989", site := "OG nr. 24/1992 art. 5 alin. (3)", quote := "(3) Restituirea taxelor prevăzute în anexă se realizează în conformitate cu prevederile art. 117 din Ordonanţa Guvernului nr. 92/2003", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
+    evidence := .repealedAct "83989" RoLaw.catalog },
+  -- F0791
+  { kind := .refToInactive, act := "41563", dstAct := "65252", site := "OG nr. 24/2003 art. 2", quote := "În termen de 60 de zile de la publicarea prezentei ordonanțe în Monitorul Oficial al României, Partea I, Ministerul Finanțelor Publice și Ministerul de Interne vor supune spre aprobare Guvernului modi", detail := "Cites OG nr. 128/1998, which the portal records as repealed in full (by OG 14 31/01/2007).",
+    evidence := .repealedAct "65252" RoLaw.catalog },
+  -- F0792
+  { kind := .refToInactive, act := "79158", dstAct := "78137", site := "OG nr. 24/2007 art. 3 alin. (1)", quote := "(1) Începând cu data de 1 aprilie 2007 se finanţează postul de inspector general de stat şi două posturi de inspectori generali adjuncţi, care vor organiza demararea activităţii Inspecţiei Sociale con", detail := "Cites OUG nr. 130/2006, which the portal records as repealed in full (by OUG 113 21/12/2011).",
+    evidence := .repealedAct "78137" RoLaw.catalog },
+  -- F0793
+  { kind := .refToInactive, act := "79158", dstAct := "78137", site := "OG nr. 24/2007 art. 3 alin. (2)", quote := "(2) În vederea asigurării în anul 2007 a fondurilor necesare organizării şi funcţionării Inspecţiei Sociale în baza Ordonanţei de urgenţă a Guvernului nr. 130/2006, se autorizează Ministerul Muncii, S", detail := "Cites OUG nr. 130/2006, which the portal records as repealed in full (by OUG 113 21/12/2011).",
+    evidence := .repealedAct "78137" RoLaw.catalog },
+  -- F0794
+  { kind := .refToInactive, act := "110923", dstAct := "73527", site := "OG nr. 24/2009 art. 10 alin. (6)", quote := "(6) Avansul acordat promotorilor de proiecte prevăzuţi la art. 6 alin. (1) lit. c) rămas neutilizat la finele exerciţiului bugetar se reflectă în excedentul bugetului local şi, respectiv, în fondul de", detail := "Cites 'art. 58 alin. (3) din ': art. 58 alin. (3) of Legea nr. 273/2006 is repealed (since 2010-07-02).",
+    evidence := .inactiveSub RoLaw.Acts.A73527.a_58 "(3)" },
+  -- F0795
+  { kind := .refToInactive, act := "110923", dstAct := "45952", site := "OG nr. 24/2009 art. 16 alin. (2)", quote := "(2) În scopul realizării activităţii de constatare, respectiv de recuperare a creanţelor bugetare rezultate din nereguli, Oficiul de Plăţi şi Contractare PHARE aplică prevederile Ordonanţei Guvernului", detail := "Cites OG nr. 79/2003, which the portal records as repealed in full (by OUG 66 29/06/2011).",
+    evidence := .repealedAct "45952" RoLaw.catalog },
+  -- F0796
+  { kind := .refToInactive, act := "110923", dstAct := "45952", site := "OG nr. 24/2009 art. 2 alin. (2)", quote := "(2) Termenii \"neregulă\", \"creanţe bugetare rezultate din nereguli\", \"autorităţi cu competenţe în gestionarea fondurilor comunitare\" au înţelesurile prevăzute în Ordonanţa Guvernului nr. 79/2003 privin", detail := "Cites OG nr. 79/2003, which the portal records as repealed in full (by OUG 66 29/06/2011).",
+    evidence := .repealedAct "45952" RoLaw.catalog },
+  -- F0797
+  { kind := .refToInactive, act := "110923", dstAct := "45952", site := "OG nr. 24/2009 art. 4 alin. (8)", quote := "(8) Sumele aferente derulării proiectelor finanţate prin Mecanismul financiar SEE, existente în contul de disponibilităţi al promotorilor de proiecte menţionat la alin. (5), nu sunt supuse executării ", detail := "Cites OG nr. 79/2003, which the portal records as repealed in full (by OUG 66 29/06/2011).",
+    evidence := .repealedAct "45952" RoLaw.catalog },
+  -- F0798
+  { kind := .refToInactive, act := "121840", dstAct := "45952", site := "OG nr. 24/2010 art. 7 alin. (2)", quote := "Recuperarea financiară a sumelor utilizate necorespunzător, ca urmare a controalelor efectuate conform Regulamentului, se realizează conform Ordonanței Guvernului nr. 79/2003 privind controlul și recu", detail := "Cites OG nr. 79/2003, which the portal records as repealed in full (by OUG 66 29/06/2011).",
+    evidence := .repealedAct "45952" RoLaw.catalog },
+  -- F0799
+  { kind := .refToInactive, act := "16850", dstAct := "6118", site := "OG nr. 25/1999 art. 3 alin. (2)", quote := "(2) Agenţii economici a căror activitate este reglementată prin prevederile Legii nr. 73/1995 privind pregătirea economiei naţionale şi a teritoriului pentru apărare şi, respectiv, ale Legii nr. 78/19", detail := "Cites Legea nr. 73/1995, which the portal records as repealed in full (by LEGE 477 12/11/2003).",
+    evidence := .repealedAct "6118" RoLaw.catalog },
+  -- F0800
+  { kind := .refToInactive, act := "16850", dstAct := "6142", site := "OG nr. 25/1999 art. 3 alin. (2)", quote := "(2) Agenţii economici a căror activitate este reglementată prin prevederile Legii nr. 73/1995 privind pregătirea economiei naţionale şi a teritoriului pentru apărare şi, respectiv, ale Legii nr. 78/19", detail := "Cites Legea nr. 78/1995, which the portal records as repealed in full (by OUG 118 20/09/2001).",
+    evidence := .repealedAct "6142" RoLaw.catalog },
+  -- F0801
+  { kind := .refToInactive, act := "151042", dstAct := "21754", site := "OG nr. 26/2013 art. 2 lit. b)", quote := "societăților de asigurare reglementate de Legea nr. 32/2000 privind activitatea de asigurare și supravegherea asigurărilor, cu modificările și completările ulterioare;", detail := "Cites Legea nr. 32/2000, which the portal records as repealed in full (by LEGE 236 05/10/2018).",
+    evidence := .repealedAct "21754" RoLaw.catalog },
+  -- F0802
+  { kind := .refToInactive, act := "2197", dstAct := "201", site := "OG nr. 27/1992 art. 14", quote := "Contravențiilor stabilite prin prezenta ordonanță le sînt aplicabile prevederile Legii nr. 32/1968 privind stabilirea și sancționarea contravențiilor.", detail := "Cites Legea nr. 32/1968, which the portal records as repealed in full (by OG 2 12/07/2001).",
+    evidence := .repealedAct "201" RoLaw.catalog },
+  -- F0803
+  { kind := .refToInactive, act := "2197", dstAct := "1515", site := "OG nr. 27/1992 art. 6 lit. a)", quote := "avizează executarea lucrărilor la monumente, ansambluri și situri istorice, inclusiv pentru lucrările prevăzute la art. 8 lit. a)-j) din Legea nr. 50/1991;", detail := "Cites Legea nr. 50/1991, which the portal records as repealed in full (by COD 05/08/2026).",
+    evidence := .repealedAct "1515" RoLaw.catalog },
+  -- F0804
+  { kind := .refToInactive, act := "8079", dstAct := "15275", site := "OG nr. 27/1996 art. 7 alin. (1)", quote := "Persoanele fizice care au domiciliul și care locuiesc efectiv în localitățile prevăzute în Hotărârea Guvernului nr. 323/1996 și în Hotărârea Guvernului nr. 395/1996 beneficiază de reducerea cu 50% a i", detail := "Cites Legea nr. 27/1994, which the portal records as repealed in full (by OG 36 30/01/2002).",
+    evidence := .repealedAct "15275" RoLaw.catalog },
+  -- F0805
+  { kind := .refToInactive, act := "16852", dstAct := "94623", site := "OG nr. 27/1999 art. 1 alin. (1)", quote := "Disponibilitățile în lei provenite din alocațiile bugetare pentru învățământ, prevăzute în bugetele de venituri și cheltuieli ale unităților și instituțiilor de învățământ de stat, păstrate în conturi", detail := "Cites OG nr. 66/1994, which the portal records as repealed in full (by OUG 146 31/10/2002).",
+    evidence := .repealedAct "94623" RoLaw.catalog },
+  -- F0806
+  { kind := .refToInactive, act := "16852", dstAct := "8400", site := "OG nr. 27/1999 art. 1 alin. (2)", quote := "Prin derogare de la prevederile art. 82 din Legea nr. 72/1996 privind finanțele publice, veniturile proprii ale unităților și instituțiilor de învățământ de stat, realizate din contracte de cercetare ", detail := "Cites Legea nr. 72/1996, which the portal records as repealed in full (by LEGE 500 11/07/2002).",
+    evidence := .repealedAct "8400" RoLaw.catalog },
+  -- F0807
+  { kind := .refToInactive, act := "131203", dstAct := "125150", site := "OG nr. 27/2011 art. 41 alin. (5)", quote := "Transportul rutier în trafic județean/interjudețean al elevilor prevăzuți la art. 84 alin. (1)-(3) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare, se efectuează c", detail := "Cites 'art. 84 alin. (1)-(3) din ': art. 84 of Legea nr. 1/2011 is repealed (since 2023-09-03).",
+    evidence := .inactiveSub RoLaw.Acts.A125150.a_84 "" },
+  -- F0808
+  { kind := .refToInactive, act := "8088", dstAct := "1459", site := "OG nr. 28/1996 art. 1", quote := "Se scuteşte de la plata taxelor prevăzute la art. 71 alin. 3 din Legea fondului funciar nr. 18/1991 terenul în suprafaţa de 16 ha aferent construcţiilor şi amenajărilor Pieţei centrale de gros din Buc", detail := "Cites 'art. 71 alin. 3 din ': art. 71 of Legea nr. 18/1991 is repealed (since 1998-06-02).",
+    evidence := .inactiveSub RoLaw.Acts.A1459.a_71 "" },
+  -- F0809
+  { kind := .refToInactive, act := "68410", dstAct := "49472", site := "OG nr. 28/2006 art. 78", quote := "Prevederile alin. (8) al art. IV din Ordonanţa Guvernului nr. 29/2004 pentru reglementarea unor măsuri financiare, aprobată cu modificări şi completări prin Legea nr. 116/2004, se aplică şi personalul", detail := "Cites 'art. IV din ': art. IV of OG nr. 29/2004 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A49472.a_IV "" },
   -- F0810
-  { kind := .refToInactive, act := "5825", dstAct := "3035", site := "OG nr. 19/1995 art. 2", quote := "Ordonanţa Guvernului nr. 12/1993, aprobată şi modificată prin Legea nr. 83/1994, cu modificările aduse prin prezenta ordonanţă, se republică în Monitorul Oficial al României.", detail := "Cites OG nr. 12/1993, which the portal records as repealed in full (by OUG 60 25/04/2001).",
-    evidence := .repealedAct "3035" RoLaw.catalog }
+  { kind := .refToInactive, act := "160947", dstAct := "170524", site := "OG nr. 28/2014 art. 5 alin. (2)", quote := "(2) Scoaterea definitivă din circuitul agricol şi, respectiv, din fondul forestier naţional sau scoaterea temporară din circuitul agricol ori ocuparea temporară a terenurilor forestiere, după caz, pen", detail := "Cites Legea nr. 46/2008, which the portal records as repealed in full (by COD SILVIC 20/12/2024).",
+    evidence := .repealedAct "170524" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

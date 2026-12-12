@@ -313,8 +313,11 @@ def main():
                         dcat = corpus.catalog[dst_base]
                         if dcat["status"] == "repealed":
                             add_fault("refToInactive", base, art, u["path"], dst_base, sentence,
-                                      "Cites %s, which the portal records as repealed in full (by %s)." % (
-                                          corpus.labels[dst_base], dcat["repealed_by"]),
+                                      ("Cites %s, which the portal records as rejected by Parliament (%s)."
+                                       if "(rejection law)" in (dcat["repealed_by"] or "") else
+                                       "Cites %s, which the portal records as repealed in full (by %s).") % (
+                                          corpus.labels[dst_base],
+                                          (dcat["repealed_by"] or "").replace(" (rejection law)", "")),
                                       {"type": "repealedAct", "act": dst_base},
                                       {"src_amended": u["amended"]})
                             ctx.update(act=None, own=False)

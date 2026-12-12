@@ -358,12 +358,16 @@ def build_search_catalog(year_from, year_to):
 
 
 def act_repeal(ops):
-    """The act-level repeal that stands, or None. A repeal followed by a later
-    reinstatement ("REPUS IN VIGOARE") does not count."""
+    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE") or,
+    for an ordinance, its rejection by Parliament ("RESPINS DE"). A repeal followed by
+    a later reinstatement ("REPUS IN VIGOARE") does not count."""
     def when(op):
         m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
         return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
     act = [o for o in ops if o["section"].lower() == "actul"]
+    rej = [o for o in act if re.match(r"RESPINS\s+DE", o["op"])]
+    if rej:
+        return max(rej, key=when)
     rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
     if not rep:
         return None
@@ -372,6 +376,11 @@ def act_repeal(ops):
     if back and max(when(o) for o in back) >= when(last):
         return None
     return last
+
+
+def ended_by(op):
+    """How the catalogue names what ended the act."""
+    return op["by"] + (" (rejection law)" if op["op"].startswith("RESPINS") else "")
 
 def fetch_full(idmap):
     """For every catalogued act with standing text: its operations table first; the page
@@ -392,7 +401,7 @@ def fetch_full(idmap):
             repealed = act_repeal(ops)
             if repealed:
                 stubs[doc_id] = {"tip": a["tip"], "nr": a["numar"], "year": str(a["year"]),
-                                 "title": a["titlu"], "repealed_by": repealed["by"]}
+                                 "title": a["titlu"], "repealed_by": ended_by(repealed)}
                 STUBS.write_text(json.dumps(stubs, ensure_ascii=False), encoding="utf-8")
                 idmap.setdefault(doc_id, doc_id)
                 save_idmap(idmap)

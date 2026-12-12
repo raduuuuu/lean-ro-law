@@ -1,0 +1,57 @@
+{
+ "note": "Acts whose status on the portal is wrong, found in the second reading of the findings (December 2026). 'repealed': the act ended as a whole. 'unknown': the act is left out as a source of findings because it was repealed with a few excepted articles, or because the page the crawler holds is a superseded consolidated form; citations of it are not flagged.",
+ "acts": {
+  "209670": {
+   "status": "repealed",
+   "repealed_by": "ORD DE URGENTA 155 30/12/2024",
+   "why": "Legea 362/2018: OUG 155/2024 art. 66 alin. (1) lit. a) repeals it; only measures already adopted under chapters IV and V survive."
+  },
+  "99410": {
+   "status": "repealed",
+   "repealed_by": "DECIZIE 1258 08/10/2009",
+   "why": "Legea 298/2008: declared unconstitutional as a whole by Constitutional Court Decision 1258/2009."
+  },
+  "53074": {
+   "status": "repealed",
+   "repealed_by": "LEGE 303 15/11/2022",
+   "why": "Legea 303/2004: repealed by Legea 303/2022."
+  },
+  "53708": {
+   "status": "repealed",
+   "repealed_by": "ORD DE URGENTA 57 03/07/2019",
+   "why": "Legea 340/2004: this page is an old form; OUG 57/2019 art. 597 alin. (2) lit. a) repealed the law."
+  },
+  "53147": {
+   "status": "unknown",
+   "why": "OUG 56/2004: repealed by OUG 92/2008 art. 42 alin. (3) with a few excepted articles."
+  },
+  "16145": {
+   "status": "unknown",
+   "why": "OUG 36/1998: by the second reviewer's reading repealed by OUG 98/1999 annex 1 lit. B pct. 3, payments in progress excepted."
+  },
+  "11441": {
+   "status": "unknown",
+   "why": "OG 69/1997: by the second reviewer's reading repealed by OUG 27/2002 art. 89."
+  },
+  "6128": {
+   "status": "unknown",
+   "why": "Legea 75/1995: by the second reviewer's reading repealed by Legea 266/2002 art. 49, part of art. 28 excepted."
+  },
+  "11691": {
+   "status": "unknown",
+   "why": "Legea 119/1997: by the second reviewer's reading repealed by OUG 105/2003 art. 42 alin. (2), art. 6 excepted."
+  },
+  "37723": {
+   "status": "unknown",
+   "why": "Legea 458/2002: by the second reviewer's reading repealed by OG 7/2023 art. 24 alin. (1) lit. a)."
+  },
+  "31690": {
+   "status": "unknown",
+   "why": "OUG 43/2002: the page held is a consolidated form of 2005, not the current text."
+  },
+  "81172": {
+   "status": "unknown",
+   "why": "Legea 102/2005: the page held is a consolidated form of 2005, not the current text."
+  }
+ }
+}

@@ -1,8 +1,12 @@
 import RoLaw.Kernel.Fault
 import RoLaw.Catalog
+import RoLaw.Acts.A157893
 import RoLaw.Acts.A20173
-import RoLaw.Acts.A33919
-import RoLaw.Acts.A47197
+import RoLaw.Acts.A2330
+import RoLaw.Acts.A40872
+import RoLaw.Acts.A41005
+import RoLaw.Acts.A51504
+import RoLaw.Acts.A89265
 
 set_option maxRecDepth 8192
 
@@ -10,95 +14,95 @@ namespace RoLaw.Faults.F39
 
 def faults : List Fault := [
   -- F1171
-  { kind := .refToInactive, act := "51052", dstAct := "7875", site := "OUG nr. 15/2004 art. 1 alin. (3)", quote := "(3) Se aprobă scutirea de plată a majorărilor calculate în baza prevederilor art. 83 din Ordonanţa Guvernului nr. 11/1996 privind executarea creanţelor bugetare, aprobată şi modificată prin Legea nr. ", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
-    evidence := .repealedAct "7875" RoLaw.catalog },
-  -- F1172
-  { kind := .refToInactive, act := "51052", dstAct := "64225", site := "OUG nr. 15/2004 art. 5", quote := "Prin derogare de la prevederile Legii nr. 143/1999 privind ajutorul de stat, cu modificările şi completările ulterioare, Ministerul Economiei şi Comerţului este mandatat să notifice Consiliului Concur", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
-    evidence := .repealedAct "64225" RoLaw.catalog },
-  -- F1173
-  { kind := .refToInactive, act := "19562", dstAct := "7875", site := "OUG nr. 151/1999 art. 4", quote := "Organele fiscale teritoriale în a căror rază societatea şi companiile naţionale menţionate la art. 1 îşi au sediul, precum şi sucursalele acestora stabilesc obligaţiile de plată către bugetul de stat,", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
-    evidence := .repealedAct "7875" RoLaw.catalog },
-  -- F1174
-  { kind := .refToInactive, act := "32355", dstAct := "4181", site := "OUG nr. 151/2001 art. 1", quote := "În baza prevederilor Legii nr. 52/1994 privind valorile mobiliare și bursele de valori, cu modificările și completările ulterioare, Comisia Naționala a Valorilor Mobiliare va lua unele măsuri de reorg", detail := "Cites Legea nr. 52/1994, which the portal records as repealed in full (by OUG 28 13/03/2002).",
-    evidence := .repealedAct "4181" RoLaw.catalog },
-  -- F1175
-  { kind := .refToInactive, act := "32355", dstAct := "7875", site := "OUG nr. 151/2001 art. 4 alin. (5)", quote := "În cazul nerambursarii sumelor acordate și a dobânzilor aferente, în condițiile și la termenul stabilit în prezenta ordonanță de urgență, Ministerul Finanțelor Publice va recupera sumele potrivit prev", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
-    evidence := .repealedAct "7875" RoLaw.catalog },
-  -- F1176
-  { kind := .refToInactive, act := "39883", dstAct := "15249", site := "OUG nr. 153/2002 art. 3 alin. (2)", quote := "Salarizarea directorului general se face potrivit poziției nr. 5 din anexa nr. II/2 la Legea nr. 154/1998 privind sistemul de stabilire a salariilor de baza în sectorul bugetar și a indemnizațiilor pe", detail := "Cites Legea nr. 154/1998, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
+  { kind := .refToInactive, act := "42798", dstAct := "15249", site := "OUG nr. 19/2003 art. 3 alin. (1)", quote := "(1) Salariul de bază al consilierilor pentru afaceri europene aflaţi în funcţie la data intrării în vigoare a prezentei ordonanţe de urgenţă este de 3.232 lei, aşa cum a fost stabilit potrivit art. 30", detail := "Cites Legea nr. 154/1998, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
     evidence := .repealedAct "15249" RoLaw.catalog },
-  -- F1177
-  { kind := .refToInactive, act := "39883", dstAct := "21704", site := "OUG nr. 153/2002 art. 6", quote := "II din anexa nr. I, anexei nr. V/2 și anexei nr. VI la Ordonanța de urgenta a Guvernului nr. 24/2000 privind sistemul de stabilire a salariilor de baza pentru personalul contractual din sectorul buget", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
+  -- F1172
+  { kind := .refToInactive, act := "42798", dstAct := "21704", site := "OUG nr. 19/2003 art. 3 alin. (1)", quote := "(1) Salariul de bază al consilierilor pentru afaceri europene aflaţi în funcţie la data intrării în vigoare a prezentei ordonanţe de urgenţă este de 3.232 lei, aşa cum a fost stabilit potrivit art. 30", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
     evidence := .repealedAct "21704" RoLaw.catalog },
+  -- F1173
+  { kind := .refToInactive, act := "42798", dstAct := "89265", site := "OUG nr. 19/2003 art. 3 alin. (3)", quote := "(3) Stabilirea salariilor de bază individuale ale consilierilor pentru afaceri europene între limitele prevăzute la art. 30 alin. (1) din Ordonanţa Guvernului nr. 10/2008", detail := "Cites 'art. 30 alin. (1) din ': art. 30 of OG nr. 10/2008 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A89265.a_30 "" },
+  -- F1174
+  { kind := .refToInactive, act := "42798", dstAct := "89265", site := "OUG nr. 19/2003 art. 3^1 alin. (1)", quote := "(1) Salariul de bază al consilierilor pentru afaceri europene aflaţi în funcţie la data intrării în vigoare a prezentei ordonanţe de urgenţă este de 3.232 lei, aşa cum a fost stabilit potrivit art. 30", detail := "Cites 'art. 30 din ': art. 30 of OG nr. 10/2008 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A89265.a_30 "" },
+  -- F1175
+  { kind := .refToInactive, act := "42798", dstAct := "15249", site := "OUG nr. 19/2003 art. 3^1 alin. (1)", quote := "(1) Salariul de bază al consilierilor pentru afaceri europene aflaţi în funcţie la data intrării în vigoare a prezentei ordonanţe de urgenţă este de 3.232 lei, aşa cum a fost stabilit potrivit art. 30", detail := "Cites Legea nr. 154/1998, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
+    evidence := .repealedAct "15249" RoLaw.catalog },
+  -- F1176
+  { kind := .refToInactive, act := "42798", dstAct := "21704", site := "OUG nr. 19/2003 art. 3^1 alin. (1)", quote := "(1) Salariul de bază al consilierilor pentru afaceri europene aflaţi în funcţie la data intrării în vigoare a prezentei ordonanţe de urgenţă este de 3.232 lei, aşa cum a fost stabilit potrivit art. 30", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
+    evidence := .repealedAct "21704" RoLaw.catalog },
+  -- F1177
+  { kind := .refToInactive, act := "41037", dstAct := "20173", site := "OUG nr. 192/2002 art. 3", quote := "Monitorizarea şi controlul aplicării prevederilor legale privind salarizarea funcţionarilor publici se realizează de către Ministerul Administraţiei Publice prin Agenţia Naţionala a Funcţionarilor Pub", detail := "Cites 'art. 101 din ': art. 101 of Legea nr. 188/1999 is repealed (since 2019-07-05).",
+    evidence := .inactiveSub RoLaw.Acts.A20173.a_101 "" },
   -- F1178
-  { kind := .refToInactive, act := "24635", dstAct := "16279", site := "OUG nr. 158/2000 art. 2 lit. l)", quote := "l) persoanele fizice sau juridice care au primit în concesiune terenuri agricole, proprietate privată sau publică a statului sau a unităţilor administrativ-teritoriale, după caz, în baza unor hotărâri", detail := "Cites Legea nr. 219/1998, which the portal records as repealed in full (by OUG 34 19/04/2006).",
-    evidence := .repealedAct "16279" RoLaw.catalog },
+  { kind := .refToInactive, act := "40872", dstAct := "40872", site := "OUG nr. 193/2002 art. 3 alin. (1) lit. j)", quote := "nerespectarea dispozițiilor art. 2^1 și 2^2.", detail := "Cites 'art. 2^1': art. 2^1 of OUG nr. 193/2002 is repealed (since 2026-01-01).",
+    evidence := .inactiveSub RoLaw.Acts.A40872.a_2_i1 "" },
   -- F1179
-  { kind := .refToInactive, act := "40040", dstAct := "28356", site := "OUG nr. 158/2002 art. 4 alin. (2)", quote := "(2) Contractarea achiziţiei de îngrăşăminte chimice se realizează în condiţiile art. 12 din Ordonanţa de urgenta a Guvernului nr. 60/2001 privind achiziţiile publice, aprobată cu modificări şi complet", detail := "Cites OUG nr. 60/2001, which the portal records as repealed in full (by OUG 34 19/04/2006).",
-    evidence := .repealedAct "28356" RoLaw.catalog },
+  { kind := .refToInactive, act := "25000", dstAct := "41995", site := "OUG nr. 194/2000 art. unic", quote := "În scopul extinderii domeniului schiabil al staţiunii Predeal, se exceptează de la plata taxei pentru ocuparea definitivă de terenuri forestiere, prevăzută la art. 92 alin. (4) din Legea fondului func", detail := "Cites OG nr. 96/1998, which the portal records as repealed in full (by LEGE 46 19/03/2008).",
+    evidence := .repealedAct "41995" RoLaw.catalog },
   -- F1180
-  { kind := .refToInactive, act := "24636", dstAct := "19096", site := "OUG nr. 159/2000 art. 1", quote := "Se aprobă finantarea lucrărilor de imbunatatire a capacităţii portante a drumurilor forestiere Varatec-Agapia în lungime de 5,8 km şi Sihastria-Sihla în lungime de 7,5 km, situate în judeţul Neamt, af", detail := "Cites OG nr. 70/1999, which the portal records as repealed in full (by OG 82 19/08/2004).",
-    evidence := .repealedAct "19096" RoLaw.catalog },
+  { kind := .refToInactive, act := "41005", dstAct := "41005", site := "OUG nr. 194/2002 art. 49 alin. (2)", quote := "Străinilor din categoriile prevăzute la alin. (1) lit. a)-f) și g) le poate fi acordată viza dacă:", detail := "Cites 'alin. (1) lit. a)-f)': art. 49 alin. (1) lit. a) of OUG nr. 194/2002 is repealed (since 2011-07-31).",
+    evidence := .inactiveSub RoLaw.Acts.A41005.a_49 "(1)/a)" },
   -- F1181
-  { kind := .refToInactive, act := "17096", dstAct := "15275", site := "OUG nr. 16/1999 art. 1", quote := "Taxele de reclama şi publicitate datorate, conform prevederilor Legii nr. 27/1994 privind impozitele şi taxele locale, republicată, cu modificările ulterioare, de către societăţile de presa, de radio ", detail := "Cites Legea nr. 27/1994, which the portal records as repealed in full (by OG 36 30/01/2002).",
-    evidence := .repealedAct "15275" RoLaw.catalog },
+  { kind := .refToInactive, act := "41005", dstAct := "73695", site := "OUG nr. 194/2002 art. 80^1 alin. (6)", quote := "Străinii titulari ai dreptului de ședere temporară în scop de detașare în calitate de lucrători ICT beneficiază de tratamentul aplicat salariaților detașați pe teritoriul României în cadrul prestării ", detail := "Cites Legea nr. 344/2006, which the portal records as repealed in full (by LEGE 16 17/03/2017).",
+    evidence := .repealedAct "73695" RoLaw.catalog },
   -- F1182
-  { kind := .refToInactive, act := "34245", dstAct := "33950", site := "OUG nr. 16/2002 art. II", quote := "Începând cu data intrării în vigoare a Legii nr. 73/2002 și până la data de 31 decembrie 2002 se suspenda art. 17 alin. (3) și art. 19-23 din Legea nr. 73/2002 privind organizarea și funcționarea pieț", detail := "Cites Legea nr. 73/2002, which the portal records as repealed in full (by OG 45 04/08/2005).",
-    evidence := .repealedAct "33950" RoLaw.catalog },
+  { kind := .refToInactive, act := "41005", dstAct := "41005", site := "OUG nr. 194/2002 art. 81 alin. (3)", quote := "Străinilor aflați în oricare dintre situațiile prevăzute la alin. (2) lit. a)-e) și care beneficiază de un drept de ședere pe teritoriul unui alt stat membru li se solicită, în scris, de către Inspect", detail := "Cites 'alin. (2) lit. a)-e)': art. 81 alin. (2) lit. e) of OUG nr. 194/2002 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A41005.a_81 "(2)/e)" },
   -- F1183
-  { kind := .refToInactive, act := "51219", dstAct := "64225", site := "OUG nr. 16/2004 art. 14", quote := "Prin derogare de la prevederile Legii nr. 143/1999 privind ajutorul de stat, APAPS va face notificarea către Consiliul Concurenţei în numele tuturor furnizorilor de ajutor de stat, într-un singur form", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
-    evidence := .repealedAct "64225" RoLaw.catalog },
-  -- F1184
-  { kind := .refToInactive, act := "51219", dstAct := "33919", site := "OUG nr. 16/2004 art. 3 alin. (1) lit. a)", quote := "Prin derogare de la dispoziţiile art. 280 din Legea nr. 53/2003 - Codul muncii, ale art. 112 din Legea nr. 76/2002 privind sistemul asigurărilor pentru şomaj şi stimularea ocupării forţei de muncă şi ", detail := "Cites 'art. 112 din ': art. 112 of Legea nr. 76/2002 is repealed (since 2014-02-01).",
-    evidence := .inactiveSub RoLaw.Acts.A33919.a_112 "" },
-  -- F1185
-  { kind := .refToInactive, act := "51219", dstAct := "21690", site := "OUG nr. 16/2004 art. 3 alin. (1) lit. a)", quote := "Prin derogare de la dispoziţiile art. 280 din Legea nr. 53/2003 - Codul muncii, ale art. 112 din Legea nr. 76/2002 privind sistemul asigurărilor pentru şomaj şi stimularea ocupării forţei de muncă şi ", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
+  { kind := .refToInactive, act := "41054", dstAct := "21690", site := "OUG nr. 196/2002 art. 3 alin. (3)", quote := "(3) În valoarea coeficientului de multiplicare 1,000, care începând cu această dată este unica pentru toate anexele la prezenta ordonanţă de urgenţă, este inclusă şi majorarea de până la 8,29% acordat", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
+  -- F1184
+  { kind := .refToInactive, act := "67529", dstAct := "785", site := "OUG nr. 196/2005 art. 12 alin. (4^1)", quote := "Prin derogare de la prevederile art. 11 alin. (1) din Legea nr. 26/1990 privind registrul comerțului, republicată, cu modificările și completările ulterioare, informațiile și/sau copiile simple/certif", detail := "Cites Legea nr. 26/1990, which the portal records as repealed in full (by LEGE 265 22/07/2022).",
+    evidence := .repealedAct "785" RoLaw.catalog },
+  -- F1185
+  { kind := .refToInactive, act := "67626", dstAct := "64225", site := "OUG nr. 199/2005 art. 4", quote := "Măsurile de natura ajutorului de stat se notifică Consiliului Concurenței de către Ministerul Finanțelor Publice și Autoritatea pentru Valorificarea Activelor Statului în vederea autorizării lor în co", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
+    evidence := .repealedAct "64225" RoLaw.catalog },
   -- F1186
-  { kind := .refToInactive, act := "51219", dstAct := "4041", site := "OUG nr. 16/2004 art. 4 alin. (1) lit. a)", quote := "a) totalul creanţelor furnizorului de energie electrică asupra societăţii, inclusiv majorările de tarif, cu excepţia taxei pe valoarea adăugată nerecuperate de aceasta, a taxei de dezvoltare reglement", detail := "Cites OG nr. 29/1994, which the portal records as repealed in full (by OG 89 26/08/2004).",
-    evidence := .repealedAct "4041" RoLaw.catalog },
+  { kind := .refToInactive, act := "126483", dstAct := "51504", site := "OUG nr. 20/2011 art. 1 alin. (1)", quote := "(1) Prin derogare de la prevederile art. 42 din Legea îmbunătăţirilor funciare nr. 138/2004, republicată, cu modificările şi completările ulterioare, finanţarea activităţilor reglementate prin Legea n", detail := "Cites 'art. 42 din ': art. 42 of Legea nr. 138/2004 is repealed (since 2011-09-30).",
+    evidence := .inactiveSub RoLaw.Acts.A51504.a_42 "" },
   -- F1187
-  { kind := .refToInactive, act := "51219", dstAct := "4041", site := "OUG nr. 16/2004 art. 4 alin. (1) lit. c)", quote := "c) taxa de dezvoltare reglementată de Ordonanţa Guvernului nr. 29/1994, cu modificările şi completările ulterioare, aferentă creanţelor prevăzute în prezentul alineat, se anulează la data conversiei î", detail := "Cites OG nr. 29/1994, which the portal records as repealed in full (by OG 89 26/08/2004).",
-    evidence := .repealedAct "4041" RoLaw.catalog },
+  { kind := .refToInactive, act := "146617", dstAct := "27685", site := "OUG nr. 20/2013 art. 1 alin. (6^2)", quote := "Secretarul general al Oficiului îndeplinește atribuțiile și responsabilitățile prevăzute în art. 49 alin. (2) din Legea nr. 90/2001 privind organizarea și funcționarea Guvernului României și a ministe", detail := "Cites Legea nr. 90/2001, which the portal records as repealed in full (by ORD DE URGENTA 57 03/07/2019).",
+    evidence := .repealedAct "27685" RoLaw.catalog },
   -- F1188
-  { kind := .refToInactive, act := "51219", dstAct := "47197", site := "OUG nr. 16/2004 art. 4 alin. (6)", quote := "(6) Diferenţa dintre valoarea nominală a pachetului de acţiuni rezultat în urma conversiei şi suma încasată din valorificarea acestuia va fi înregistrată la furnizorul de energie electrică, urmând ca ", detail := "Cites 'art. 1 din ': art. 1 of OUG nr. 111/2003 is repealed.",
-    evidence := .inactiveSub RoLaw.Acts.A47197.a_1 "" },
+  { kind := .refToInactive, act := "157893", dstAct := "157893", site := "OUG nr. 20/2014 art. 11 alin. (2)", quote := "Asigurarea finanțării cheltuielilor legate de îndeplinirea atribuțiilor prevăzute la art. 3 și 4 se realizează prin bugetul de venituri și cheltuieli aferent activității de privatizare al Ministerului", detail := "Cites 'art. 3': art. 3 of OUG nr. 20/2014 is repealed (since 2019-07-31).",
+    evidence := .inactiveSub RoLaw.Acts.A157893.a_3 "" },
   -- F1189
-  { kind := .refToInactive, act := "51219", dstAct := "47197", site := "OUG nr. 16/2004 art. 5 alin. (6)", quote := "(6) Diferenţa dintre valoarea nominală a pachetului de acţiuni rezultat în urma conversiei şi suma încasată din valorificarea acestuia va fi înregistrată la furnizorul de gaze naturale, urmând ca ulte", detail := "Cites 'art. 1 din ': art. 1 of OUG nr. 111/2003 is repealed.",
-    evidence := .inactiveSub RoLaw.Acts.A47197.a_1 "" },
+  { kind := .refToInactive, act := "157893", dstAct := "157893", site := "OUG nr. 20/2014 art. 13 alin. (2)", quote := "La data intrării în vigoare a hotărârii prevăzute la art. 3 alin. (5) se autorizează Ministerul Economiei să repartizeze creditele bugetare aprobate pentru funcționarea O.P.S.P.I.", detail := "Cites 'art. 3 alin. (5)': art. 3 of OUG nr. 20/2014 is repealed (since 2019-07-31).",
+    evidence := .inactiveSub RoLaw.Acts.A157893.a_3 "" },
   -- F1190
-  { kind := .refToInactive, act := "51219", dstAct := "47197", site := "OUG nr. 16/2004 art. 6 alin. (6)", quote := "(6) Diferenţa dintre valoarea nominală a pachetului de acţiuni rezultat în urma conversiei şi suma încasată din valorificarea acestuia va fi înregistrată la furnizori, urmând ca ulterior această difer", detail := "Cites 'art. 1 din ': art. 1 of OUG nr. 111/2003 is repealed.",
-    evidence := .inactiveSub RoLaw.Acts.A47197.a_1 "" },
+  { kind := .refToInactive, act := "20402", dstAct := "2330", site := "OUG nr. 205/1999 art. 1 alin. (2)", quote := "Bacau, prin exceptare de la prevederile art. 5 alin. (2) din Legea nr. 82/1992 privind rezervele de stat, republicată, cu modificările ulterioare.", detail := "Cites 'art. 5 alin. (2) din ': art. 5 alin. (2) of Legea nr. 82/1992 is repealed.",
+    evidence := .inactiveSub RoLaw.Acts.A2330.a_5 "(2)" },
   -- F1191
-  { kind := .refToInactive, act := "51219", dstAct := "47197", site := "OUG nr. 16/2004 art. 7 alin. (6)", quote := "(6) Diferenţa dintre valoarea nominală a pachetului de acţiuni rezultat în urma conversiei şi suma încasată din valorificarea acestuia va fi înregistrată la furnizorul de utilităţi, urmând ca ulterior", detail := "Cites 'art. 1 din ': art. 1 of OUG nr. 111/2003 is repealed.",
-    evidence := .inactiveSub RoLaw.Acts.A47197.a_1 "" },
+  { kind := .refToInactive, act := "41023", dstAct := "15519", site := "OUG nr. 207/2002 art. 2 alin. (1)", quote := "(1) În aplicarea prevederilor art. 1 limita minima şi limita maxima a salariilor de baza prevăzute în anexele nr. 1 şi 4 la Ordonanţa Guvernului nr. 65/1998, cu modificările şi completările prevăzute ", detail := "Cites OG nr. 65/1998, which the portal records as repealed in full (by LEGE 495 12/11/2004).",
+    evidence := .repealedAct "15519" RoLaw.catalog },
   -- F1192
-  { kind := .refToInactive, act := "80339", dstAct := "20173", site := "OUG nr. 16/2007 art. 2 alin. (1)", quote := "(1) Prin derogare de la prevederile art. 57 alin. (4) din Legea nr. 188/1999", detail := "Cites 'art. 57 alin. (4) din ': art. 57 of Legea nr. 188/1999 is repealed (since 2019-07-05).",
-    evidence := .inactiveSub RoLaw.Acts.A20173.a_57 "" },
+  { kind := .refToInactive, act := "41023", dstAct := "21690", site := "OUG nr. 207/2002 art. 3 alin. (2)", quote := "(2) În salariile de baza corespunzătoare limitei maxime, precum şi în cele corespunzătoare unui singur nivel, prevăzute în anexele la prezenta ordonanţă de urgenţă, este inclusă şi majorarea de până l", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
+    evidence := .repealedAct "21690" RoLaw.catalog },
   -- F1193
-  { kind := .refToInactive, act := "126393", dstAct := "140973", site := "OUG nr. 16/2011 art. unic alin. (1)", quote := "(1) Prin derogare de la prevederile art. 27 alin. (2) din Legea nr. 317/2004 privind Consiliul Superior al Magistraturii, republicată, cu modificările şi completările ulterioare, lucrările Plenului Co", detail := "Cites Legea nr. 317/2004, which the portal records as repealed in full (by LEGE 305 15/11/2022).",
-    evidence := .repealedAct "140973" RoLaw.catalog },
+  { kind := .refToInactive, act := "34371", dstAct := "21438", site := "OUG nr. 21/2002 art. 2 alin. (1)", quote := "(1) Prin derogare de la prevederile cap. III şi VI din Ordonanţa de urgenta a Guvernului nr. 17/2000 privind taxa pe valoarea adăugată, aprobată cu modificări prin Legea nr. 547/2001, cu modificările ", detail := "Cites OUG nr. 17/2000, which the portal records as repealed in full (by LEGE 345 01/06/2002).",
+    evidence := .repealedAct "21438" RoLaw.catalog },
   -- F1194
-  { kind := .refToInactive, act := "40209", dstAct := "8400", site := "OUG nr. 162/2002 art. 1", quote := "Prin derogare de la prevederile art. 40 alin. (2) şi (3) din Legea nr. 72/1996 privind finanţele publice, cu modificările ulterioare, se autorizeaza Ministerul de Interne sa acorde suma de 72,6 miliar", detail := "Cites Legea nr. 72/1996, which the portal records as repealed in full (by LEGE 500 11/07/2002).",
-    evidence := .repealedAct "8400" RoLaw.catalog },
+  { kind := .refToInactive, act := "34371", dstAct := "21438", site := "OUG nr. 21/2002 art. 2 alin. (2)", quote := "(2) Prin derogare de la prevederile cap. VI din Ordonanţa de urgenta a Guvernului nr. 17/2000, aprobată cu modificări prin Legea nr. 547/2001, cu modificările şi completările ulterioare, dreptul de de", detail := "Cites OUG nr. 17/2000, which the portal records as repealed in full (by LEGE 345 01/06/2002).",
+    evidence := .repealedAct "21438" RoLaw.catalog },
   -- F1195
-  { kind := .refToInactive, act := "32783", dstAct := "18606", site := "OUG nr. 163/2001 art. 2 alin. (1)", quote := "(1) Cota de 3% prevăzută la art. 53 alin. (1) lit. a) din Ordonanţa de urgenta a Guvernului nr. 102/1999 privind protecţia specială şi încadrarea în munca a persoanelor cu handicap, cu modificările şi", detail := "Cites OUG nr. 102/1999, which the portal records as repealed in full (by LEGE 448 06/12/2006).",
-    evidence := .repealedAct "18606" RoLaw.catalog },
+  { kind := .refToInactive, act := "279730", dstAct := "224709", site := "OUG nr. 21/2024 art. 20 alin. (1)", quote := "La alegerile din data de 9 iunie 2024, prevederile art. 1 - 3, 5 și 6 din Ordonanța de urgență a Guvernului nr. 38/2020 privind utilizarea înscrisurilor în formă electronică la nivelul autorităților ș", detail := "Cites OUG nr. 38/2020, which the portal records as repealed in full (by LEGE 214 05/07/2024).",
+    evidence := .repealedAct "224709" RoLaw.catalog },
   -- F1196
-  { kind := .refToInactive, act := "32783", dstAct := "11801", site := "OUG nr. 163/2001 art. 5 alin. (8)", quote := "(8) Veniturile şi cheltuielile modificate ale bugetului Fondului de asigurări sociale de sănătate pe anul 2001, constituit în baza prevederilor Legii asigurărilor sociale de sănătate nr. 145/1997*), c", detail := "Cites Legea nr. 145/1997, which the portal records as repealed in full (by OUG 150 31/10/2002).",
-    evidence := .repealedAct "11801" RoLaw.catalog },
+  { kind := .refToInactive, act := "20398", dstAct := "7875", site := "OUG nr. 210/1999 art. 1", quote := "Prin derogare de la prevederile art. 82 din Ordonanţa Guvernului nr. 11/1996 privind executarea creanţelor bugetare, aprobată şi modificată prin Legea nr. 108/1996, cu modificările şi completările ult", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
+    evidence := .repealedAct "7875" RoLaw.catalog },
   -- F1197
-  { kind := .refToInactive, act := "24724", dstAct := "6142", site := "OUG nr. 167/2000 art. unic", quote := "Salariaţii agenţilor economici stabiliţi în Nomenclatorul agenţilor economici al sectoarelor şi al categoriilor profesionale din sectorul producţiei de apărare, aprobat prin Hotărârea Guvernului nr. 5", detail := "Cites Legea nr. 78/1995, which the portal records as repealed in full (by OUG 118 20/09/2001).",
-    evidence := .repealedAct "6142" RoLaw.catalog },
+  { kind := .refToInactive, act := "25265", dstAct := "58774", site := "OUG nr. 210/2000 art. 4 alin. (1)", quote := "Operațiunea prevăzută la art. 2 se va face prin derogare de la prevederile art. 210 alin. (2) din Legea nr. 31/1990 privind societățile comerciale, republicată, cu modificările și completările ulterio", detail := "Cites Legea nr. 58/1998, which the portal records as repealed in full (by OUG 99 06/12/2006).",
+    evidence := .repealedAct "58774" RoLaw.catalog },
   -- F1198
-  { kind := .refToInactive, act := "24759", dstAct := "18823", site := "OUG nr. 168/2000 art. 2", quote := "În înţelesul prezentei ordonanţe de urgenţă, activele reprezintă unităţi de producţie, subunitati, spaţii de cazare, spaţii comerciale sau alte bunuri de acelaşi gen ce pot fi organizate şi pot funcţi", detail := "Cites Legea nr. 133/1999, which the portal records as repealed in full (by LEGE 346 14/07/2004).",
-    evidence := .repealedAct "18823" RoLaw.catalog },
+  { kind := .refToInactive, act := "25265", dstAct := "4181", site := "OUG nr. 210/2000 art. 4 alin. (2)", quote := "Majorarea capitalului social nu face obiectul unei oferte publice în sensul prevederilor Legii nr. 52/1994 privind valorile mobiliare și bursele de valori, cu modificările ulterioare, fiind adresată î", detail := "Cites Legea nr. 52/1994, which the portal records as repealed in full (by OUG 28 13/03/2002).",
+    evidence := .repealedAct "4181" RoLaw.catalog },
   -- F1199
-  { kind := .refToInactive, act := "24759", dstAct := "18823", site := "OUG nr. 168/2000 art. 3 alin. (1) lit. d)", quote := "în cazul în care investiţiile şi modernizările necesare au fost efectuate de persoane fizice sau juridice care utilizează activul respectiv în baza unui contract care nu intra sub incidenţa Legii nr. ", detail := "Cites Legea nr. 133/1999, which the portal records as repealed in full (by LEGE 346 14/07/2004).",
-    evidence := .repealedAct "18823" RoLaw.catalog },
+  { kind := .refToInactive, act := "25130", dstAct := "16279", site := "OUG nr. 211/2000 art. 2", quote := "În înţelesul prezentei ordonanţe de urgenţă, producătorii agricoli care beneficiază de bonuri valorice pentru motorina sunt: persoanele fizice proprietare de terenuri agricole, societăţile agricole şi", detail := "Cites Legea nr. 219/1998, which the portal records as repealed in full (by OUG 34 19/04/2006).",
+    evidence := .repealedAct "16279" RoLaw.catalog },
   -- F1200
-  { kind := .refToInactive, act := "24759", dstAct := "6118", site := "OUG nr. 168/2000 art. 3 alin. (3)", quote := "(3) Persoanele fizice sau juridice de drept privat, care cumpara active ce constituie capacităţi de mobilizare conform prevederilor art. 13 din Legea nr. 73/1995 privind pregătirea economiei naţionale", detail := "Cites Legea nr. 73/1995, which the portal records as repealed in full (by LEGE 477 12/11/2003).",
-    evidence := .repealedAct "6118" RoLaw.catalog }
+  { kind := .refToInactive, act := "25215", dstAct := "64225", site := "OUG nr. 214/2000 art. 8 alin. (2)", quote := "(2) În cazul actelor administrative emise şi al contractelor administrative încheiate fără respectarea legislaţiei prevăzute la alin. (1), Consiliul Concurenţei solicită instanţelor de judecată compet", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
+    evidence := .repealedAct "64225" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

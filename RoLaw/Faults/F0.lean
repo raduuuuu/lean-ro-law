@@ -106,14 +106,14 @@ def faults : List Fault := [
   { kind := .danglingRef, act := "151081", dstAct := "71139", site := "OG nr. 29/2013 art. 5 alin. (1)", quote := "În anul 2014, instituțiile și autoritățile publice centrale și locale, astfel cum sunt definite prin Legea nr. 500/2002 privind finanțele publice, cu modificările și completările ulterioare, și prin L", detail := "Cites 'art. 93 alin. (1^1) din ': art. 93 alin. (1^1) does not exist in Legea nr. 95/2006.",
     evidence := .missingSub RoLaw.Acts.A71139.a_93 "(1^1)" },
   -- F0028
-  { kind := .danglingRef, act := "20654", dstAct := "304533", site := "OG nr. 3/2000 art. 4 alin. (3)", quote := "(3) În cazul în care calitatea de agent imobiliar o are societatea comercială, sunt aplicabile în mod corespunzător dispoziţiile art. 136 alin. (2) şi (3) din Legea nr. 31/1990 privind societăţile com", detail := "Cites 'art. 136 alin. (2) şi (3) din ': art. 136 alin. (3) does not exist in Legea nr. 31/1990.",
-    evidence := .missingSub RoLaw.Acts.A304533.a_136 "(3)" },
-  -- F0029
   { kind := .danglingRef, act := "41574", dstAct := "11262", site := "OG nr. 33/2003 art. 2 alin. (1)", quote := "CERONAV asigura funcția de pregătire și perfecționare a personalului care deservește mijloacele de transport naval sau care desfășoară activități de transport naval, activități conexe și activități au", detail := "Cites 'art. 1^10 din ': article 1^10 does not exist in OG nr. 42/1997.",
     evidence := .missingArt "1^10" RoLaw.Acts.A11262.idx },
-  -- F0030
+  -- F0029
   { kind := .danglingRef, act := "37853", dstAct := "16422", site := "OG nr. 44/2002 art. 2 alin. (1)", quote := "(1) Prin derogare de la prevederile art. 19^44 -19^49 din Ordonanţa de urgenta a Guvernului nr. 51/1998, cu modificările şi completările ulterioare, activele aparţinând societăţilor comerciale prevăzu", detail := "Cites 'art. 19^44 -19^49 din ': article 19^44 does not exist in OUG nr. 51/1998.",
-    evidence := .missingArt "19^44" RoLaw.Acts.A16422.idx }
+    evidence := .missingArt "19^44" RoLaw.Acts.A16422.idx },
+  -- F0030
+  { kind := .danglingRef, act := "37853", dstAct := "16422", site := "OG nr. 44/2002 art. 2 alin. (1)", quote := "(1) Prin derogare de la prevederile art. 19^44 -19^49 din Ordonanţa de urgenta a Guvernului nr. 51/1998, cu modificările şi completările ulterioare, activele aparţinând societăţilor comerciale prevăzu", detail := "Cites 'art. 19^44 -19^49 din ': article 19^49 does not exist in OUG nr. 51/1998.",
+    evidence := .missingArt "19^49" RoLaw.Acts.A16422.idx }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

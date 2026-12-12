@@ -1,5 +1,5 @@
 {
- "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer.",
+ "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer. Readings marked 'dropped' belong to findings that no longer exist: their citing act was removed from the corpus afterwards because it is not in force.",
  "agree_exact": 1455,
  "n": 1721,
  "readings": [
@@ -2701,7 +2701,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c4d3a471b8a9",
@@ -3907,7 +3908,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "0ea81869df46",
@@ -4249,7 +4251,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "83af4898240d",
@@ -4321,7 +4324,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b320f1854685",
@@ -4429,7 +4433,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "6a7f8adf3b91",
@@ -4447,7 +4452,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c82e0c73e38a",
@@ -4465,7 +4471,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a7673a126a1b",
@@ -5095,7 +5102,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "182632fa86b0",
@@ -5293,7 +5301,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "097ac94981e5",
@@ -6085,7 +6094,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "1cc5026dbd0b",
@@ -6211,7 +6221,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "9930f42bbf9f",
@@ -6229,7 +6240,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "2839d5deaace",
@@ -6319,7 +6331,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a6f505748fca",
@@ -6337,7 +6350,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b91214b44346",
@@ -6355,7 +6369,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "0dcd8d7780a6",
@@ -6661,7 +6676,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "38d664f93221",
@@ -6859,7 +6875,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "3f8558e1cbe5",
@@ -6877,7 +6894,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "51628409b3d8",
@@ -6895,7 +6913,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "53eb1c2b3a9a",
@@ -6913,7 +6932,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e7e3ac46a24d",
@@ -6931,7 +6951,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "f9a6caa9575f",
@@ -6949,7 +6970,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "3ff9c0463576",
@@ -7525,7 +7547,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "bf3c7ebbc3bf",
@@ -7597,7 +7620,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "5454f6623c08",
@@ -7615,7 +7639,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "767ebe098152",
@@ -7705,7 +7730,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "72f271b138cb",
@@ -7741,7 +7767,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "0a84c05b5e80",
@@ -8065,7 +8092,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c1f1a742549b",
@@ -8083,7 +8111,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "527bd2ad02ef",
@@ -8749,7 +8778,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d70e2fe72e8c",
@@ -9289,7 +9319,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "8921fdd2eef5",
@@ -9307,7 +9338,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "cad9c75a529b",
@@ -9559,7 +9591,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e33318365a88",
@@ -9631,7 +9664,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "94503abaaab0",
@@ -9667,7 +9701,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "02d1272841cd",
@@ -9757,7 +9792,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "34ba23063bb4",
@@ -9775,7 +9811,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "bfc0bb85c6fe",
@@ -9829,7 +9866,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "48e6f1c76a4e",
@@ -9847,7 +9885,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "09667655d62b",
@@ -9919,7 +9958,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d35876957b3b",
@@ -9937,7 +9977,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "0bdc682c2cd1",
@@ -9955,7 +9996,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "980ef26d7de1",
@@ -9973,7 +10015,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "56010a0b4068",
@@ -9991,7 +10034,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "863d868d4310",
@@ -10009,7 +10053,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d4def57aeb4b",
@@ -11305,7 +11350,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "48a3cd133628",
@@ -11485,7 +11531,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "574c41ee8197",
@@ -11503,7 +11550,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "7f3c97797a0e",
@@ -11521,7 +11569,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "9d24dedf18cb",
@@ -11539,7 +11588,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b52531b532df",
@@ -11557,7 +11607,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "f24b18d6a0a8",
@@ -11575,7 +11626,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "fabf0d0e9495",
@@ -13069,7 +13121,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "7449a5e7ba44",
@@ -13123,7 +13176,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c58a54ef408d",
@@ -14113,7 +14167,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "270c24c8dbfc",
@@ -14257,7 +14312,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "2bea73f82aad",
@@ -14275,7 +14331,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "4bc2eb6270d3",
@@ -14293,7 +14350,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "819c742e193b",
@@ -14311,7 +14369,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "509b38a35d0f",
@@ -15607,7 +15666,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "79b4ada47ab7",
@@ -17299,7 +17359,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "90b569f6f4a7",
@@ -17317,7 +17378,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "eb1210353abe",
@@ -17335,7 +17397,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "f6fa7d6502a5",
@@ -17821,7 +17884,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "4b3ca31efd89",
@@ -17893,7 +17957,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "23b3b2b0afec",
@@ -18109,7 +18174,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "9e2b3b1abeeb",
@@ -18163,7 +18229,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "45f9ff7a4af8",
@@ -18379,7 +18446,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "777531a66007",
@@ -18451,7 +18519,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "dee6f3292f99",
@@ -18487,7 +18556,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e8890486e979",
@@ -19009,7 +19079,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "f38f9139dba1",
@@ -19027,7 +19098,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a398122536e7",
@@ -19045,7 +19117,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e292bd97c23f",
@@ -19189,7 +19262,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "ab305978367c",
@@ -19207,7 +19281,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d365ddd08f99",
@@ -19225,7 +19300,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a576638b1846",
@@ -19297,7 +19373,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "225c54c9cdca",
@@ -19387,7 +19464,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b6f24b046a66",
@@ -19945,7 +20023,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "121581bbd8cb",
@@ -20071,7 +20150,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "5a7de9f6641f",
@@ -20125,7 +20205,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "af25d3163353",
@@ -20143,7 +20224,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "cb714acdc7d2",
@@ -20179,7 +20261,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a3a5bdf10159",
@@ -20683,7 +20766,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b5cc17526163",
@@ -20791,7 +20875,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "63b953c7e616",
@@ -20827,7 +20912,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c8fd04ca8fb3",
@@ -20845,7 +20931,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e87cb6548e6e",
@@ -20863,7 +20950,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d59177412e03",
@@ -20899,7 +20987,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "3537f8904b09",
@@ -21421,7 +21510,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "57ff3322ed12",
@@ -21619,7 +21709,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "515f4073bec5",
@@ -22987,7 +23078,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "4ecd0f835d79",
@@ -23005,7 +23097,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "726f1e97e4df",
@@ -23113,7 +23206,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a9cbf00e47b6",
@@ -23221,7 +23315,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "31e93de0dc48",
@@ -23239,7 +23334,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "eefd8d8dbf62",
@@ -23257,7 +23353,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "1250e6aa3ee6",
@@ -23329,7 +23426,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "01c65677d015",
@@ -23743,7 +23841,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "2ac0508aff59",
@@ -25849,7 +25948,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "8629440de24a",
@@ -26371,7 +26471,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "0f8c25ded7bc",
@@ -26389,7 +26490,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "1acaeec482ab",
@@ -26407,7 +26509,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "31693fa7785b",
@@ -26425,7 +26528,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "3faf8432639c",
@@ -26443,7 +26547,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "45c01a9b6541",
@@ -26461,7 +26566,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "67d511f58dff",
@@ -26479,7 +26585,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "800f2d6366d3",
@@ -26497,7 +26604,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "854bb4ca4fe0",
@@ -26515,7 +26623,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "8f85f5030936",
@@ -26533,7 +26642,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a39c1e9f7dce",
@@ -26551,7 +26661,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b1dd539ce392",
@@ -26569,7 +26680,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c0a3a24068b8",
@@ -26587,7 +26699,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "cbf09bdea47e",
@@ -26605,7 +26718,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "cf8ced2fa86d",
@@ -26623,7 +26737,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d1c1b6689007",
@@ -26641,7 +26756,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "dd199337a633",
@@ -26659,7 +26775,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "fc7524900b3c",
@@ -26677,7 +26794,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "d8fe2786072a",
@@ -26731,7 +26849,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "02240ac69127",
@@ -27685,7 +27804,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "aaa73bec3874",
@@ -27703,7 +27823,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "2049b8018b17",
@@ -28873,7 +28994,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "7d5fac2b47a0",
@@ -30115,7 +30237,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c0647548c9a2",
@@ -30367,7 +30490,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "c9ce7bd09e54",
@@ -30403,7 +30527,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "5b5847b468ea",
@@ -30421,7 +30546,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b40cdc339ea0",
@@ -30439,7 +30565,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "b5d6c6018c6e",
@@ -30979,7 +31106,8 @@
    "final": {
     "verdict": "false_positive",
     "significance": ""
-   }
+   },
+   "dropped": true
   }
  ]
 }

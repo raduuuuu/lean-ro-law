@@ -115,3 +115,13 @@ def test_repeal_followed_by_reinstatement_does_not_count():
     assert act_repeal([rep, back]) is None
     assert act_repeal([rep, back, later]) is later
     assert act_repeal([{"section": "ART. 1", "op": "ABROGAT DE", "by": "LEGE 1 01/01/2000"}]) is None
+
+
+def test_rejected_ordinance_counts_as_ended():
+    from parse_html import act_repeal, ended_by
+    rej = {"section": "Actul", "op": "RESPINS DE", "by": "LEGE 114 14/03/2002"}
+    mod = {"section": "Actul", "op": "MODIFICAT DE", "by": "LEGE 5 01/01/2001"}
+    assert act_repeal([mod, rej]) is rej
+    assert ended_by(rej) == "LEGE 114 14/03/2002 (rejection law)"
+    assert ended_by({"op": "ABROGAT DE", "by": "LEGE 1 01/01/2000"}) == "LEGE 1 01/01/2000"
+    assert act_repeal([{"section": "ART. 2", "op": "RESPINS DE", "by": "LEGE 1 01/01/2000"}]) is None

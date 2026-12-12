@@ -1,5 +1,4 @@
 import RoLaw.Kernel.Basic
-import RoLaw.Acts.A53074
 import RoLaw.Acts.A57732
 
 set_option maxRecDepth 8192
@@ -28,7 +27,6 @@ def refs_0 : List Ref := [
   { src := { art := RoLaw.Acts.A57732.a_38, path := "(2)", idx := some 1 }, dst := { art := RoLaw.Acts.A57732.a_38, path := "(1)", idx := some 0 } },
   { src := { art := RoLaw.Acts.A57732.a_38, path := "(3)", idx := some 2 }, dst := { art := RoLaw.Acts.A57732.a_9, path := "(2)", idx := some 1 } },
   { src := { art := RoLaw.Acts.A57732.a_4, path := "", idx := none }, dst := { art := RoLaw.Acts.A57732.a_3, path := "", idx := none } },
-  { src := { art := RoLaw.Acts.A57732.a_40, path := "(2)", idx := some 1 }, dst := { art := RoLaw.Acts.A53074.a_34, path := "", idx := none } },
   { src := { art := RoLaw.Acts.A57732.a_42, path := "(1)", idx := some 0 }, dst := { art := RoLaw.Acts.A57732.a_24, path := "(1)", idx := some 0 } },
   { src := { art := RoLaw.Acts.A57732.a_42, path := "(2)", idx := some 1 }, dst := { art := RoLaw.Acts.A57732.a_42, path := "(1)", idx := some 0 } },
   { src := { art := RoLaw.Acts.A57732.a_44, path := "(4)", idx := some 3 }, dst := { art := RoLaw.Acts.A57732.a_44, path := "(3)", idx := some 2 } },

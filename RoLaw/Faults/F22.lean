@@ -1,11 +1,9 @@
 import RoLaw.Kernel.Fault
 import RoLaw.Catalog
-import RoLaw.Acts.A20173
-import RoLaw.Acts.A20557
-import RoLaw.Acts.A22262
+import RoLaw.Acts.A16209
+import RoLaw.Acts.A172554
+import RoLaw.Acts.A33919
 import RoLaw.Acts.A53193
-import RoLaw.Acts.A6108
-import RoLaw.Acts.A7798
 
 set_option maxRecDepth 8192
 
@@ -13,95 +11,95 @@ namespace RoLaw.Faults.F22
 
 def faults : List Fault := [
   -- F0661
-  { kind := .refToInactive, act := "57898", dstAct := "29731", site := "Legea nr. 578/2004 art. 7 alin. (4)", quote := "Cuantumul ajutorului lunar este avut în vedere la stabilirea venitului minim garantat, reglementat de Legea nr. 416/2001 privind venitul minim garantat, cu modificările și completările ulterioare.", detail := "Cites Legea nr. 416/2001, which the portal records as repealed in full (by LEGE 196 31/10/2016).",
-    evidence := .repealedAct "29731" RoLaw.catalog },
+  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 3 pct. 32.", quote := "participație calificată - o participație, directă sau indirectă, într-un AFIA care reprezintă cel puțin 10% din capitalul social ori din drepturile de vot, astfel cum este prevăzut la art. 228 din Leg", detail := "Cites 'art. 228 din ': art. 228 of Legea nr. 297/2004 is repealed (since 2017-04-01).",
+    evidence := .inactiveSub RoLaw.Acts.A53193.a_228 "" },
   -- F0662
-  { kind := .refToInactive, act := "57934", dstAct := "793", site := "Legea nr. 589/2004 art. 12", quote := "Actele emise de autoritatea de reglementare și supraveghere specializată în domeniu în exercițiul atribuțiilor conferite prin prezenta lege sunt acte administrative și pot fi atacate în condițiile pre", detail := "Cites Legea nr. 29/1990, which the portal records as repealed in full (by LEGE 554 02/12/2004).",
-    evidence := .repealedAct "793" RoLaw.catalog },
+  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 3 pct. 36.", quote := "societate necotată - o societate care are sediul social în Uniunea Europeană și ale cărei acțiuni nu sunt admise la tranzacționare pe o piață reglementată definită conform art. 125 din Legea nr. 297/2", detail := "Cites 'art. 125 din ': art. 125 of Legea nr. 297/2004 is repealed (since 2018-07-06).",
+    evidence := .inactiveSub RoLaw.Acts.A53193.a_125 "" },
   -- F0663
-  { kind := .refToInactive, act := "57934", dstAct := "157828", site := "Legea nr. 589/2004 art. 13 alin. (2)", quote := "Furnizorii de servicii electronice notariale îndeplinesc atribuțiile furnizorilor de servicii de certificare calificată, prevăzute de Legea nr. 455/2001 privind semnătura electronică.", detail := "Cites Legea nr. 455/2001, which the portal records as repealed in full (by LEGE 214 05/07/2024).",
-    evidence := .repealedAct "157828" RoLaw.catalog },
+  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 5 alin. (5) lit. a)", quote := "administrarea portofoliilor individuale de investiții, inclusiv a celor deținute de către fondurile de pensii, pe bază discreționară și în mod individual, conform mandatelor date de investitori, în ca", detail := "Cites 'art. 2 alin. (1) pct. 11 din ': art. 2 alin. (1) pct. 11. of Legea nr. 297/2004 is repealed (since 2017-04-01).",
+    evidence := .inactiveSub RoLaw.Acts.A53193.a_2 "(1)/11." },
   -- F0664
-  { kind := .refToInactive, act := "32127", dstAct := "41995", site := "Legea nr. 599/2001 art. unic alin. (2)", quote := "(2) Prin derogare de la prevederile art. 92 alin. (4) din Legea fondului funciar nr. 18/1991, republicată, cu modificările ulterioare, şi ale art. 23 alin. (2) lit. a) din Ordonanţa Guvernului nr. 96/", detail := "Cites OG nr. 96/1998, which the portal records as repealed in full (by LEGE 46 19/03/2008).",
-    evidence := .repealedAct "41995" RoLaw.catalog },
+  { kind := .refToInactive, act := "167383", dstAct := "32733", site := "Legea nr. 74/2015 art. 59 alin. (1)", quote := "În ceea ce privește transferul de date cu caracter personal între A.S.F. și autoritățile competente din alte state membre sau terțe, A.S.F. este considerat operator de date conform Legii nr. 677/2001 ", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0665
-  { kind := .refToInactive, act := "128450", dstAct := "20173", site := "Legea nr. 61/2011 art. 22 alin. (2)", quote := "(2) Funcţiile publice de execuţie sunt structurate pe gradele profesionale prevăzute la art. 15 din Legea nr. 188/1999 privind Statutul funcţionarilor publici, republicată, cu modificările şi completă", detail := "Cites 'art. 15 din ': art. 15 of Legea nr. 188/1999 is repealed (since 2019-07-05).",
-    evidence := .inactiveSub RoLaw.Acts.A20173.a_15 "" },
+  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 6 alin. (5)", quote := "Intermediarii definiți la art. 2 alin. (1) pct. 14 din Legea nr. 297/2004 nu sunt obligați să obțină o autorizație în temeiul prezentei legi pentru a furniza servicii de investiții, cum ar fi administ", detail := "Cites 'art. 2 alin. (1) pct. 14 din ': art. 2 alin. (1) pct. 14. of Legea nr. 297/2004 is repealed (since 2017-04-01).",
+    evidence := .inactiveSub RoLaw.Acts.A53193.a_2 "(1)/14." },
   -- F0666
-  { kind := .refToInactive, act := "128450", dstAct := "20173", site := "Legea nr. 61/2011 art. 22 alin. (3)", quote := "(3) Vechimea în specialitatea studiilor necesară ocupării funcţiilor publice de conducere sau de execuţie este cea prevăzută la art. 57 din Legea nr. 188/1999, republicată, cu modificările şi completă", detail := "Cites 'art. 57 din ': art. 57 of Legea nr. 188/1999 is repealed (since 2019-07-05).",
-    evidence := .inactiveSub RoLaw.Acts.A20173.a_57 "" },
+  { kind := .refToInactive, act := "167383", dstAct := "32733", site := "Legea nr. 74/2015 art. 60 alin. (1)", quote := "A.S.F. este îndreptățită să transfere date și analize de date către o țară terță pentru fiecare caz în parte, în situația în care sunt îndeplinite condițiile relevante ale Legii nr. 677/2001, cu modif", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0667
-  { kind := .refToInactive, act := "40547", dstAct := "1515", site := "Legea nr. 646/2002 art. 5", quote := "Persoanele prevăzute la art. 2 alin. (1) pot solicita comisiilor locale atribuirea, cu titlu gratuit, în proprietate a unor terenuri în suprafaţa de până la 1.000 mp, identificate ca disponibile potri", detail := "Cites Legea nr. 50/1991, which the portal records as repealed in full (by COD 05/08/2026).",
-    evidence := .repealedAct "1515" RoLaw.catalog },
+  { kind := .refToInactive, act := "33919", dstAct := "32733", site := "Legea nr. 76/2002 art. 100 alin. (3)", quote := "Prelucrarea datelor cu caracter personal se face cu respectarea dispozițiilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulați", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0668
-  { kind := .refToInactive, act := "40547", dstAct := "20557", site := "Legea nr. 646/2002 art. 7 alin. (2)", quote := "(2) Beneficiarilor prevăzuţi la art. 2, care au în proprietate sau cărora li s-au atribuit în folosinţa terenuri agricole în condiţiile art. 20 alin. (2) şi (3) din Legea nr. 1/2000 pentru reconstitui", detail := "Cites 'art. 20 alin. (2) şi (3) din ': art. 20 of Legea nr. 1/2000 is repealed (since 2005-07-25).",
-    evidence := .inactiveSub RoLaw.Acts.A20557.a_20 "" },
+  { kind := .refToInactive, act := "33919", dstAct := "33919", site := "Legea nr. 76/2002 art. 116 alin. (3)", quote := "În situația în care Agenția Națională pentru Ocuparea Forței de Muncă, prin structurile sale teritoriale, constată contravenția prevăzută la art. 113 lit. c), sesizează Agenția Națională de Administra", detail := "Cites 'art. 113 lit. c)': art. 113 lit. c) of Legea nr. 76/2002 is repealed (since 2018-01-01).",
+    evidence := .inactiveSub RoLaw.Acts.A33919.a_113 "c)" },
   -- F0669
-  { kind := .refToInactive, act := "26816", dstAct := "29", site := "Legea nr. 647/1945 art. 11", quote := "În caz de refuz, administratorul numit de Ministerul Justiţiei va cere efectuarea transferului pe cale de ordonanţa preşedinţială, conform art. 67 din Legea nr. 394 din 23 Iunie 1943 pentru accelerare", detail := "Cites Legea nr. 394/1943, which the portal records as repealed in full (by LEGE 18 12/02/1948).",
-    evidence := .repealedAct "29" RoLaw.catalog },
+  { kind := .refToInactive, act := "33919", dstAct := "33919", site := "Legea nr. 76/2002 art. 116^1", quote := "Controlul respectării obligațiilor privind încadrarea în muncă și menținerea raporturilor de muncă, asumate de angajatorii care au beneficiat de subvenții, credite sau fonduri nerambursabile din buget", detail := "Cites 'art. 93': art. 93 of Legea nr. 76/2002 is repealed (since 2018-01-01).",
+    evidence := .inactiveSub RoLaw.Acts.A33919.a_93 "" },
   -- F0670
-  { kind := .refToInactive, act := "26816", dstAct := "29", site := "Legea nr. 647/1945 art. 7", quote := "În caz de opunere din partea deţinătorilor, înlăturarea acestor piedici la executare se va face după normele prevăzute de art. 67 din Legea nr. 394 din 23 Iunie 1943, pentru accelerarea judecaţilor.", detail := "Cites Legea nr. 394/1943, which the portal records as repealed in full (by LEGE 18 12/02/1948).",
-    evidence := .repealedAct "29" RoLaw.catalog },
+  { kind := .refToInactive, act := "91323", dstAct := "32733", site := "Legea nr. 76/2008 art. 9 alin. (6)", quote := "Prelucrarea datelor cu caracter personal introduse în S.N.D.G.J. se efectuează cu respectarea prevederilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0671
-  { kind := .refToInactive, act := "22262", dstAct := "1524", site := "Legea nr. 69/2000 art. 66", quote := "Sportivii profesioniști, asociați în sindicate pe ramuri de sport, beneficiază și de celelalte drepturi conferite de Legea nr. 54/1991 cu privire la sindicate.", detail := "Cites Legea nr. 54/1991, which the portal records as repealed in full (by LEGE 54 24/01/2003).",
-    evidence := .repealedAct "1524" RoLaw.catalog },
+  { kind := .refToInactive, act := "175197", dstAct := "124810", site := "Legea nr. 8/2016 art. 9 alin. (1^2)", quote := "În situația în care există funcții specifice care nu se regăsesc în anexele la Legea-cadru nr. 284/2010", detail := "Cites Legea nr. 284/2010, which the portal records as repealed in full (by LEGE 153 28/06/2017).",
+    evidence := .repealedAct "124810" RoLaw.catalog },
   -- F0672
-  { kind := .refToInactive, act := "22262", dstAct := "22262", site := "Legea nr. 69/2000 art. 75 lit. k)", quote := "o pătrime din sumele realizate potrivit art. 70 alin. (1) lit. c).", detail := "Cites 'art. 70 alin. (1) lit. c)': art. 70 alin. (1) lit. c) of Legea nr. 69/2000 is repealed (since 2018-12-29).",
-    evidence := .inactiveSub RoLaw.Acts.A22262.a_70 "(1)/c)" },
+  { kind := .refToInactive, act := "2330", dstAct := "71011", site := "Legea nr. 82/1992 art. 5 alin. (2^1)", quote := "Prevederile alineatului precedent nu se aplica în situația în care beneficiarul împrumutului intra sau, după caz, se afla sub incidența prevederilor Legii nr. 85/2006*) privind procedura insolvenței.", detail := "Cites Legea nr. 85/2006, which the portal records as repealed in full (by LEGE 85 25/06/2014).",
+    evidence := .repealedAct "71011" RoLaw.catalog },
   -- F0673
-  { kind := .refToInactive, act := "22262", dstAct := "22262", site := "Legea nr. 69/2000 art. 88 lit. k)", quote := "nerespectarea prevederilor art. 70 alin. (1) lit. g).", detail := "Cites 'art. 70 alin. (1) lit. g)': art. 70 alin. (1) lit. g) of Legea nr. 69/2000 is repealed (since 2009-06-26).",
-    evidence := .inactiveSub RoLaw.Acts.A22262.a_70 "(1)/g)" },
+  { kind := .refToInactive, act := "2330", dstAct := "71011", site := "Legea nr. 82/1992 art. 5^1 alin. (1)", quote := "Garanțiile constituite în baza prevederilor art. 3 din Ordonanța Guvernului nr. 11/1995 privind măsuri comerciale specifice rezervelor materiale naționale pentru împrospătarea produselor și valorifica", detail := "Cites Legea nr. 85/2006, which the portal records as repealed in full (by LEGE 85 25/06/2014).",
+    evidence := .repealedAct "71011" RoLaw.catalog },
   -- F0674
-  { kind := .refToInactive, act := "7798", dstAct := "7798", site := "Legea nr. 7/1996 art. 13 alin. (4)", quote := "În cazul imobilelor situate în extravilanul localităților din zonele care nu au făcut obiectul aplicării legilor fondului funciar, procedura de emitere a certificatului prevăzut la alin. (8) nu este a", detail := "Cites 'alin. (8)': art. 13 alin. (8) of Legea nr. 7/1996 is repealed (since 2018-07-26).",
-    evidence := .inactiveSub RoLaw.Acts.A7798.a_13 "(8)" },
+  { kind := .refToInactive, act := "2330", dstAct := "71011", site := "Legea nr. 82/1992 art. 5^2", quote := "La cererea expresă a Administrației Naționale a Rezervelor de Stat și Probleme Speciale sau, după caz, a unităților teritoriale subordonate, adresată judecătorului-sindic, creanțele acesteia, precum ș", detail := "Cites Legea nr. 85/2006, which the portal records as repealed in full (by LEGE 85 25/06/2014).",
+    evidence := .repealedAct "71011" RoLaw.catalog },
   -- F0675
-  { kind := .refToInactive, act := "67871", dstAct := "21704", site := "Legea nr. 7/2006 art. 40 alin. (3)", quote := "Până la adoptarea unei legi speciale, salariile de bază ale funcționarilor publici parlamentari se acordă în cuantumul și în condițiile prevăzute de Ordonanța de urgență a Guvernului nr. 24/2000 privi", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
-    evidence := .repealedAct "21704" RoLaw.catalog },
+  { kind := .refToInactive, act := "3259", dstAct := "16209", site := "Legea nr. 82/1993 art. 10 alin. (7)", quote := "Pentru lucrările prevăzute la alin. (4), terenurile de pe teritoriul rezervației ce aparțin domeniului public de interes județean și/sau local, utilizate ca amenajări agricole sau piscicole ori cu alt", detail := "Cites 'art. 9 alin. (2) din ': art. 9 of Legea nr. 213/1998 is repealed (since 2019-07-05).",
+    evidence := .inactiveSub RoLaw.Acts.A16209.a_9 "" },
   -- F0676
-  { kind := .refToInactive, act := "67871", dstAct := "21704", site := "Legea nr. 7/2006 art. 40 alin. (4)", quote := "Secretarul general și secretarul general adjunct al Camerei Deputaților și Senatului beneficiază de indemnizația prevăzută în Ordonanța de urgență a Guvernului nr. 24/2000, aprobată prin Legea nr. 383", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
-    evidence := .repealedAct "21704" RoLaw.catalog },
+  { kind := .refToInactive, act := "138881", dstAct := "32733", site := "Legea nr. 82/2012 art. 1 alin. (4)", quote := "Punerea în aplicare a prevederilor prezentei legi se face cu respectarea dispozițiilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera ", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0677
-  { kind := .refToInactive, act := "6108", dstAct := "6108", site := "Legea nr. 71/1995 art. 7 alin. (3)", quote := "Sumele încasate din taxele prevăzute la art. 7 alin. (1) și (2) se fac la Fondul special pentru învățământ, constituit în condițiile legii, și vor fi utilizate pentru acoperirea cheltuielilor de perso", detail := "Cites 'art. 7 alin. (1)': art. 7 alin. (1) of Legea nr. 71/1995 is repealed (since 1997-04-23).",
-    evidence := .inactiveSub RoLaw.Acts.A6108.a_7 "(1)" },
+  { kind := .refToInactive, act := "138881", dstAct := "32733", site := "Legea nr. 82/2012 art. 14 alin. (2)", quote := "Activitatea de reținere a datelor prevăzute la art. 4-9 poate fi desfășurată, acolo unde este tehnic posibil și în urma unei înțelegeri contractuale, de un terț, în numele unui furnizor de servicii de", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0678
-  { kind := .refToInactive, act := "6108", dstAct := "19829", site := "Legea nr. 71/1995 art. 8 alin. (1)", quote := "Absolvenții învățământului superior particular ale cărui secții, specializări sau facultăți au fost autorizate provizoriu, conform Legii nr. 88/1993, nu au obligația sustinerii examenului de selecție ", detail := "Cites Legea nr. 88/1993, which the portal records as repealed in full (by OUG 75 12/07/2005).",
-    evidence := .repealedAct "19829" RoLaw.catalog },
+  { kind := .refToInactive, act := "138881", dstAct := "32733", site := "Legea nr. 82/2012 art. 2 alin. (2)", quote := "În tot cuprinsul prezentei legi sunt, de asemenea, aplicabile definițiile prevăzute la art. 3 din Legea nr. 677/2001, cu modificările și completările ulterioare, la art. 2 din Legea nr. 506/2004, cu m", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
+    evidence := .repealedAct "32733" RoLaw.catalog },
   -- F0679
-  { kind := .refToInactive, act := "6108", dstAct := "20215", site := "Legea nr. 71/1995 art. 8 alin. (2)", quote := "Absolvenții învățământului particular profesional, liceal și postliceal, ale cărui unități de învățământ, respectiv filiere, specializări sau profiluri au obținut autorizația de încredere sau acredita", detail := "Cites Legea nr. 84/1995, which the portal records as repealed in full (by LEGE 1 05/01/2011).",
-    evidence := .repealedAct "20215" RoLaw.catalog },
+  { kind := .refToInactive, act := "11516", dstAct := "1487", site := "Legea nr. 83/1997 art. 1", quote := "Societăţile comerciale bancare la care statul este acţionar, denumite în continuare societăţi bancare, înfiinţate în temeiul Legii nr. 15/1990 privind reorganizarea unităţilor economice de stat ca reg", detail := "Cites Legea nr. 33/1991, which the portal records as repealed in full (by LEGE 58 05/03/1998).",
+    evidence := .repealedAct "1487" RoLaw.catalog },
   -- F0680
-  { kind := .refToInactive, act := "6108", dstAct := "15521", site := "Legea nr. 71/1995 art. 8 alin. (2)", quote := "Absolvenții învățământului particular profesional, liceal și postliceal, ale cărui unități de învățământ, respectiv filiere, specializări sau profiluri au obținut autorizația de încredere sau acredita", detail := "Cites OG nr. 87/1998, which the portal records as repealed in full (by OUG 75 12/07/2005).",
-    evidence := .repealedAct "15521" RoLaw.catalog },
+  { kind := .refToInactive, act := "2337", dstAct := "11784", site := "Legea nr. 84/1992 art. 16 alin. (1)", quote := "Regimul vamal aplicabil mărfurilor românești și străine care intră, ies, staționează, se utilizează sau se consumă în zonele libere este cel prevăzut în Legea nr. 141/1997 , cu modificările ulterioare", detail := "Cites Legea nr. 141/1997, which the portal records as repealed in full (by CODUL VAMAL 10/04/2006).",
+    evidence := .repealedAct "11784" RoLaw.catalog },
   -- F0681
-  { kind := .refToInactive, act := "178177", dstAct := "124530", site := "Legea nr. 72/2016 art. 33 alin. (3)", quote := "Persoanele prevăzute la alin. (1) lit. a) beneficiază de perioadele asimilate, dacă în aceste perioade nu au realizat stagii de cotizare în condițiile prezentei legi sau ale Legii nr. 263/2010 privind", detail := "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
-    evidence := .repealedAct "124530" RoLaw.catalog },
+  { kind := .refToInactive, act := "138827", dstAct := "124810", site := "Legea nr. 84/2012 art. 1", quote := "Prezenta lege se aplică personalului din sectorul bugetar plătit din bugetul general consolidat al statului ale cărui venituri de natură salarială au fost stabilite până la intrarea în vigoare a Legii", detail := "Cites Legea nr. 284/2010, which the portal records as repealed in full (by LEGE 153 28/06/2017).",
+    evidence := .repealedAct "124810" RoLaw.catalog },
   -- F0682
-  { kind := .refToInactive, act := "178177", dstAct := "124530", site := "Legea nr. 72/2016 art. 41", quote := "Criteriile și normele pe baza cărora se face încadrarea prevăzută la art. 40 sunt cele stabilite în temeiul Legii nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completăril", detail := "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
-    evidence := .repealedAct "124530" RoLaw.catalog },
+  { kind := .refToInactive, act := "138827", dstAct := "124810", site := "Legea nr. 84/2012 art. 3", quote := "Prin derogare de la prevederile Legii-cadru nr. 284/2010, cu modificările ulterioare, prevederile prezentei legi se aplică pentru contractele încheiate înainte de 1 ianuarie 2011 plăţilor efectuate pe", detail := "Cites Legea nr. 284/2010, which the portal records as repealed in full (by LEGE 153 28/06/2017).",
+    evidence := .repealedAct "124810" RoLaw.catalog },
   -- F0683
-  { kind := .refToInactive, act := "11463", dstAct := "827", site := "Legea nr. 73/1997 art. 1 alin. (1) lit. e)", quote := "e) pensionarilor I.O.V.R., beneficiarilor de ajutor social stabilit pe baza legislaţiei de pensii, persoanelor care beneficiază de drepturi băneşti stabilite în baza Legii nr. 42/1990 pentru cinstirea", detail := "Cites Legea nr. 42/1990, which the portal records as repealed in full (by LEGE 341 12/07/2004).",
-    evidence := .repealedAct "827" RoLaw.catalog },
+  { kind := .refToInactive, act := "2340", dstAct := "23827", site := "Legea nr. 85/1992 art. 11", quote := "Familia, în înţelesul reglementat prin dispoziţiile art. 15 alin. 2 din Legea nr. 5/1973, care deţine mai multe locuinţe cu chirie, poate cumpăra, în condiţiile prezentei legi şi ale Decretului-lege n", detail := "Cites Legea nr. 5/1973, which the portal records as repealed in full (by OUG 40 08/04/1999).",
+    evidence := .repealedAct "23827" RoLaw.catalog },
   -- F0684
-  { kind := .refToInactive, act := "11463", dstAct := "2266", site := "Legea nr. 73/1997 art. 1 alin. (1) lit. f)", quote := "f) beneficiarilor de ajutor social stabilit în baza Legii nr. 67/1995 privind ajutorul social, precum şi persoanelor care beneficiază de drepturi băneşti stabilite în baza art. 7 alin. (2) lit. a) şi ", detail := "Cites Legea nr. 53/1992, which the portal records as repealed in full (by OUG 102 29/06/1999).",
-    evidence := .repealedAct "2266" RoLaw.catalog },
+  { kind := .refToInactive, act := "2340", dstAct := "827", site := "Legea nr. 85/1992 art. 14", quote := "De prevederile art. 13 beneficiază şi persoanele prevăzute la art. 10 din Decretul-lege nr. 61/1990, precum şi persoanele prevăzute la art. 8, art. 9*) şi art. 10 din Legea nr. 42/1990**) pentru cinst", detail := "Cites Legea nr. 42/1990, which the portal records as repealed in full (by LEGE 341 12/07/2004).",
+    evidence := .repealedAct "827" RoLaw.catalog },
   -- F0685
-  { kind := .refToInactive, act := "11463", dstAct := "6091", site := "Legea nr. 73/1997 art. 1 alin. (1) lit. f)", quote := "f) beneficiarilor de ajutor social stabilit în baza Legii nr. 67/1995 privind ajutorul social, precum şi persoanelor care beneficiază de drepturi băneşti stabilite în baza art. 7 alin. (2) lit. a) şi ", detail := "Cites Legea nr. 67/1995, which the portal records as repealed in full (by LEGE 416 18/07/2001).",
-    evidence := .repealedAct "6091" RoLaw.catalog },
+  { kind := .refToInactive, act := "31796", dstAct := "21008", site := "Legea nr. 85/2003 art. 3", quote := "18. mediu - ansamblul de condiţii şi elemente naturale, definite conform Legii protecţiei mediului nr. 137/1995, republicată, cu modificările şi completările ulterioare, care pot fi afectate prin acti", detail := "Cites Legea nr. 137/1995, which the portal records as repealed in full (by OUG 195 22/12/2005).",
+    evidence := .repealedAct "21008" RoLaw.catalog },
   -- F0686
-  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 1 alin. (4)", quote := "În categoria FIA menționate la alin. (3) sunt incluse organismele de plasament colectiv, altele decât organismele de plasament colectiv în valori mobiliare (A.O.P.C.), care sunt obligate să solicite î", detail := "Cites 'art. 115 alin. (1) din ': art. 115 of Legea nr. 297/2004 is repealed (since 2020-07-23).",
-    evidence := .inactiveSub RoLaw.Acts.A53193.a_115 "" },
+  { kind := .refToInactive, act := "159286", dstAct := "53193", site := "Legea nr. 85/2014 art. 133 alin. (5)", quote := "Prin excepție de la prevederile art. 205 alin. (2) din Legea nr. 297/2004, cu modificările și completările ulterioare, operațiunile prevăzute de prezenta literă sunt considerate operațiuni exceptate î", detail := "Cites 'art. 205 alin. (2) din ': art. 205 of Legea nr. 297/2004 is repealed (since 2017-04-01).",
+    evidence := .inactiveSub RoLaw.Acts.A53193.a_205 "" },
   -- F0687
-  { kind := .refToInactive, act := "167383", dstAct := "25217", site := "Legea nr. 74/2015 art. 1 alin. (5) lit. b)", quote := "instituțiilor pentru furnizarea de pensii ocupaționale care intră sub incidența Directivei 2003/41/CE a Parlamentului European și a Consiliului din 3 iunie 2003 privind activitățile și supravegherea i", detail := "Cites OUG nr. 221/2000, which the portal records as repealed in full (by LEGE 72 28/04/2016).",
-    evidence := .repealedAct "25217" RoLaw.catalog },
+  { kind := .refToInactive, act := "159286", dstAct := "64951", site := "Legea nr. 85/2014 art. 185 alin. (3)", quote := "Prin derogare de la prevederile art. 53 din Legea nr. 304/2004, republicată, cu modificările și completările ulterioare, toate dosarele formate potrivit prevederilor alin. (2) vor fi repartizate judec", detail := "Cites Legea nr. 304/2004, which the portal records as repealed in full (by LEGE 304 15/11/2022).",
+    evidence := .repealedAct "64951" RoLaw.catalog },
   -- F0688
-  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 20 alin. (3) lit. a)", quote := "(ii) o societate de servicii de investiții financiare (S.S.I.F.) autorizată de A.S.F. sau sucursala unei firme de investiții autorizată într-un alt stat membru înregistrată în Registrul A.S.F, care ar", detail := "Cites 'art. 5 alin. (1^1) lit. a) din ': art. 5 of Legea nr. 297/2004 is repealed (since 2018-07-06).",
-    evidence := .inactiveSub RoLaw.Acts.A53193.a_5 "" },
+  { kind := .refToInactive, act := "159286", dstAct := "172554", site := "Legea nr. 85/2014 art. 324 alin. (1)", quote := "Prevederile art. 9 și 10 din Legea nr. 503/2004, republicată, cu modificările ulterioare, precum și cele ale art. 17 alin. (2) și (3) și ale art. 24 din Legea nr. 246/2015 se aplică în mod corespunzăt", detail := "Cites 'art. 17 alin. (2)': art. 17 of Legea nr. 246/2015 is repealed (since 2024-01-19).",
+    evidence := .inactiveSub RoLaw.Acts.A172554.a_17 "" },
   -- F0689
-  { kind := .refToInactive, act := "167383", dstAct := "94928", site := "Legea nr. 74/2015 art. 21 alin. (3)", quote := "Informațiile contabile din rapoartele anuale sunt pregătite în conformitate cu standardele de contabilitate din România, în cazul în care România este stat membru de origine al FIA, respectiv cu stand", detail := "Cites OUG nr. 90/2008, which the portal records as repealed in full (by LEGE 162 06/07/2017).",
-    evidence := .repealedAct "94928" RoLaw.catalog },
+  { kind := .refToInactive, act := "159286", dstAct := "150043", site := "Legea nr. 85/2014 art. 325 alin. (2)", quote := "Prevederile art. 9-11 din Legea nr. 503/2004, republicată, cu modificările ulterioare, se aplică în mod corespunzător.", detail := "Cites Legea nr. 503/2004, which the portal records as repealed in full (by LEGE 17 12/01/2024).",
+    evidence := .repealedAct "150043" RoLaw.catalog },
   -- F0690
-  { kind := .refToInactive, act := "167383", dstAct := "53193", site := "Legea nr. 74/2015 art. 25 alin. (6)", quote := "Cu respectarea prevederilor art. 3 pct. 17, în sensul art. 28 alin. (1)-(3) și al art. 30, cu privire la emitenți, controlul se determină în conformitate cu art. 203 alin. (1) din Legea nr. 297/2004 ș", detail := "Cites 'art. 203 alin. (1) din ': art. 203 of Legea nr. 297/2004 is repealed (since 2017-04-01).",
-    evidence := .inactiveSub RoLaw.Acts.A53193.a_203 "" }
+  { kind := .refToInactive, act := "159286", dstAct := "150043", site := "Legea nr. 85/2014 art. 331", quote := "Legea statului membru de origine se aplică potrivit prevederilor art. 9-11 din Legea nr. 503/2004, republicată, cu modificările ulterioare, ale art. 325 alin. (2) și ale art. 328.", detail := "Cites Legea nr. 503/2004, which the portal records as repealed in full (by LEGE 17 12/01/2024).",
+    evidence := .repealedAct "150043" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=
