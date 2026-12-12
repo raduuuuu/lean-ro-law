@@ -1,0 +1,4327 @@
+{
+ "note": "Second, independent reading of 240 findings (December 2026) by six AI subagents that could not see the first review. 'first' is the first review as it stood before, 'second' the independent verdict, 'final' the verdict after the first reviewer settled the disagreements. Sample: all findings whose first verdict was substantive, not an error or false positive, the three lowered by the source check, and 62 drawn at random (seed 20261212) from the other minor and typo-level findings.",
+ "agree_exact": 191,
+ "n": 240,
+ "readings": [
+  {
+   "key": "c5a903ba3e85",
+   "site": "Legea nr. 297/2004 art. 272 alin. (1) lit. k) pct. 1.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 272(1)(k) pct. 1 is in force and makes it a contravention to breach art. 47 and 48, but arts. 44-49 (chapter IX, investor compensation fund) were repealed by Legea 88/2021 art. (2) of its final article; I read Legea 88/2021 and found no clause redirecting references (only 'orice referire la membrii Fondului...')."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "ef16f902ce53",
+   "site": "Legea nr. 18/1991 art. 58",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 58 of Legea 18/1991 still sends the court to Legea 92/1992 (portal footnote only notes its 1997 republication); Legea 92/1992 is repealed by Legea 304/2004, whose text (both forms on the portal) has no redirect clause. General procedural reference, intent clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "822da8fe3023",
+   "site": "Legea nr. 246/2015 art. 2 pct. 4.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Definition of 'asigurător' still points to authorisation under Legea 32/2000, repealed in full by Legea 236/2018; Legea 237/2015 art. 181 redirects: 'trimitere la prevederile referitoare la asigurători și reasigurători din Legea nr. 32/2000 ... se consideră a fi făcută la prezenta lege'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "0405be32912a",
+   "site": "Legea nr. 1/2011 art. 360 alin. (1) lit. a)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 360(1)(a) (fine for parents) survived: Legea 199/2023 repealed only art. 360(1)(b) and (3), while Legea 198/2023 art. 250 repealed titles I-II including art. 86. The contravention rests on a repealed article; Legea 198/2023 has no redirect clause (it has its own new contravention in art. 148)."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "16e4aca2fcf9",
+   "site": "OG nr. 6/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 6/1996 is a one-off 1996 act imposing individual sanctions on named SAFI INVEST officers under OG 24/1993, later repealed by Legea 297/2004; spent provision, reference correct when made."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "abe76f44cadd",
+   "site": "OUG nr. 133/2021 art. 30 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Text cites 'Ordonanța Guvernului nr. 119/1999 privind controlul intern/managerial și controlul financiar preventiv' (OG 119/1999, catalog id 19169, in force); the detector attached it to OUG 119/1999 (a different, repealed act on health fund)."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "606cd7f02b0d",
+   "site": "Legea nr. 40/1991 art. 35",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Portal page of Legea 40/1991 carries notes 'Art. 24 ... Art. 34 a fost abrogat' by Legea-cadru 330/2009 between art. 23 and art. 35; the gap is repealed articles whose notes the parser did not pick up, not a numbering defect."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "2b4484be7853",
+   "site": "OUG nr. 94/2010 art. 1 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 94/2010 is a one-off measure (contracts and payments only until 31 December 2010) derogating from Legea 19/2000, since repealed by Legea 263/2010; no redirect clause found in Legea 263/2010 or Legea 360/2023, but the provision is spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "bad901168090",
+   "site": "OUG nr. 104/2002 art. 9^5 alin. (2) lit. f)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 9^5(2)(f) of OUG 104/2002 (in force) makes a final conviction for 'o infracțiune dintre cele reglementate de Legea nr. 571/2003' a ground for revoking the duty-free authorisation; Legea 571/2003 is repealed by the 2015 Codul fiscal, whose text has no clause redirecting references to the old code."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "dec9ee845d92",
+   "site": "OUG nr. 67/2007 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 9 of OUG 67/2007 ordered listed acts (incl. Legea 164/2001) to be amended by 30 September 2007; a spent transitional instruction, and Legea 164/2001 has since been repealed by Legea 263/2010 (no redirect clause found there)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "7bf2dac61ff1",
+   "site": "OUG nr. 10/2006 art. unic alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "One-off derogation from art. 3(2) of Legea 313/2004 for guarantees for the winter 2005-2006 energy programme; Legea 313/2004 repealed by OUG 64/2007 (art. 15, no general redirect, only a specific one for OUG 111/2006). Spent provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "4bb3b9debdbf",
+   "site": "OUG nr. 64/2011 art. 4 lit. n)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Definition of 'deșeuri' refers to pct. 9 of annex 1 to Legea 211/2011, repealed by OUG 92/2021; OUG 92/2021 art. 71(3) redirects: 'Orice trimitere la Legea nr. 211/2011 ... se consideră a fi făcută la prezenta ordonanță de urgență'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1739c3dae722",
+   "site": "Legea nr. 17/1994 art. 5",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 17/1994 (extension of rental contracts) excludes disputes over the exchange under art. 64 of Legea 5/1973, since repealed (remaining parts by OUG 40/1999, which has no redirect); the 1994 extension regime is itself spent, intent clear."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "e309756636e1",
+   "site": "Legea nr. 543/2002 art. 4",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 543/2002 is a pardon law; art. 4 lists offences excluded from the pardon as defined in the laws in force in 2002 (incl. the 1997 customs code). Deliberate reference to the law of the time."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "407843ee884a",
+   "site": "OUG nr. 92/2002 art. 1 lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 92/2002 is a one-off payment facility for two named LUKoil companies; it refers to surcharges under art. 83 of OG 11/1996, repealed two months later by OG 61/2002. Spent individual measure."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "9674aabd8921",
+   "site": "Legea nr. 312/2015 art. 265 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 265(3) of Legea 312/2015 sanctions the bridge institution 'potrivit dispozițiilor art. 44 alin. (2) din Legea nr. 26/1990'; Legea 26/1990 was repealed by Legea 265/2022 art. 140(1)(a), and I found no redirect clause in Legea 265/2022. The sanction rests on a repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "2342aee055a3",
+   "site": "Legea nr. 543/2002 art. 4",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same pardon law (Legea 543/2002 art. 4): the list of offences excluded from pardon names Legea 137/1995 as in force in 2002. Deliberate reference to old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "69101d315254",
+   "site": "OUG nr. 39/2013 art. 4",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 39/2013 is a one-off takeover of the REMIN claim; it tells AAAS to remit sums distributed under Legea 85/2006, repealed by Legea 85/2014, whose art. 340 redirects ('Ori de câte ori ... se face trimitere la Legea nr. 85/2006 ...')."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b20a2e9cfbb4",
+   "site": "OG nr. 19/1995 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 2 of OG 19/1995 is the republication clause for the act it amends (OG 12/1993); naming the amended act is deliberate, later repeal of OG 12/1993 does not make it a defect."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "10406d3fb53b",
+   "site": "Legea nr. 137/2002 art. 3 lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Definition of 'regie autonomă' in Legea 137/2002 deliberately covers entities set up under the old local administration law (Legea 69/1991) as well as Legea 215/2001; a historical reference to the founding basis."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "bc62a7a25c8b",
+   "site": "Codul muncii art. 265 alin. (6)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 265(6) Codul muncii still names art. 264 alin. (4), repealed by OUG 53/2017, which at the same time rewrote art. 265(2) to hold that offence (employing an illegally staying trafficking victim). Alin. (2) is still cited alongside, so the leftover reference is dead but harmless."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "cc68f86b8650",
+   "site": "OUG nr. 98/1999 art. 13 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 13(1) OUG 98/1999 refers to reorganisation under Legea 64/1995, repealed by Legea 85/2006, whose art. 152 redirects ('Orice referire ... la Legea nr. 64/1995 ... se vor considera ca referire/trimitere la prezenta lege'); Legea 85/2014 art. 340 continues the chain."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "db6258c2dbf9",
+   "site": "Legea nr. 341/2004 art. 9 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 9(1) of Legea 341/2004 is a transitional rule on exchanging certificates issued in 1990-1997 by the 'Comisia pentru aplicarea Legii nr. 42/1990', the law that Legea 341/2004 itself replaced; it names a historical body."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "76fc6f3d1354",
+   "site": "Legea nr. 312/2015 art. 570 alin. (1) lit. i)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 570(1)(i) of Legea 312/2015 is an in-force ground for sanctions that points at art. 299, repealed by Legea 320/2021 (pct. 126); the same law amended neighbouring letters a), d), j) but left i) untouched, so the sanction ground rests on a repealed article."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "f029a815aedd",
+   "site": "Codul muncii art. 265 alin. (4)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 265(4) Codul muncii (complementary penalties) still names art. 264 alin. (4), repealed by OUG 53/2017 when the offence was moved into art. 265(2); alin. (2) and (3) are cited too, so the penalties still attach and the stale limb is harmless."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "978f7f87ab8f",
+   "site": "OUG nr. 109/2008 art. 71",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 71 of OUG 109/2008 (individual state aid) applies OUG 117/2006, repealed by OUG 77/2014, whose final article alin. (3) redirects: 'Ori de câte ori ... se face trimitere la Ordonanța de urgență a Guvernului nr. 117/2006 ... trimiterea se consideră făcută la dispozițiile corespunzătoare din prezenta ordonanță de urgență'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "156b00db9b93",
+   "site": "Legea nr. 212/2015 art. 13 alin. (11)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 13(11) of Legea 212/2015 refers to the objectives in art. 20 of Legea 211/2011, repealed by OUG 92/2021; art. 71(3) of OUG 92/2021 redirects any reference to Legea 211/2011 to the new ordinance (article number may no longer match)."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1006791576b1",
+   "site": "OG nr. 47/2007 art. VIII",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. VIII of OG 47/2007 is a republication clause for OG 75/2001, an act it amends; deliberate reference, later repeal of OG 75/2001 by OG 39/2015 is irrelevant."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "44e2f6c87c72",
+   "site": "OUG nr. 36/2004 art. 5",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 5 of OUG 36/2004 is an amending clause that removes a phrase from art. 11(1) of OUG 63/2003; an amending provision naming the act it amends."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "d63c9d8a287e",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^3.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 142 pct. 16^3 of OUG 111/2011 is an in-force contravention for breaching the implementing rules of art. 46(3), 47, 48, 49(1) set under art. 49^1; all of arts. 46-49^1 (chapter IV) were repealed by OUG 155/2024 art. 66(1)(b), which redirects only references to Legea 362/2018 and merely keeps ANCOM's existing measures in force."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "ae97d587b037",
+   "site": "OUG nr. 103/2008 art. 9 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 9(2) of OUG 103/2008 is a transitional rule recognising organisations constituted under Legea 778/2001, the law this very ordinance repeals and replaces; deliberate reference to old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c06e766059df",
+   "site": "Legea nr. 22/1969 art. 37",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 37 of Legea 22/1969 was rewritten by Legea 187/2012 art. 24 (implementing the new Criminal Code); 'art. 176 din Codul penal' means the 2009 code (Legea 286/2009, definition of public bodies), which is in force. The detector linked it to the repealed 1968 code."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c08da2b21e2c",
+   "site": "OG nr. 36/2003 art. 14 lit. c)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 14 of OG 36/2003 is a list of acts to be republished after the ordinance is approved ('se vor republica: ... c) OG nr. 68/1997'); a republication clause naming an amended act."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "3f0757c2e628",
+   "site": "OUG nr. 101/2008 art. 4 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 4(1) of OUG 101/2008 identifies the building by the annex to OUG 51/2007, the act that this same ordinance repeals and takes over from; a deliberate one-off reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4c0098782357",
+   "site": "OUG nr. 111/2011 art. 141 alin. (2) lit. i)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 141(2)(i) of OUG 111/2011 is a procedural exception (no prior notification) for breach of the audit duty in art. 49(1)(b); art. 49 was repealed by OUG 155/2024 with no redirect clause. Dead reference in an ancillary procedural rule; the sanction itself sits in arts. 142/151."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "e7430ba05f1f",
+   "site": "OG nr. 34/1995 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 9 of OG 34/1995 is the repealing clause ('se abrogă ... art. 20 alin. (2) și (3) și art. 29 alin. (6) din OG nr. 70/1994'); it names what it repeals."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "747dfefc0581",
+   "site": "OUG nr. 50/2010 art. 15",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 15 of OUG 50/2010 refers to art. 5(2)(b) of OG 85/2004, repealed on 19 June 2026 by art. V of OUG 18/2026; I read OUG 18/2026 and found no redirect clause and no amendment of art. 15. The article lists its own required content, so the stale reference only loses its anchor."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "43a1600c145b",
+   "site": "OUG nr. 111/2011 art. 151 alin. (1) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 151(1)(b) of OUG 111/2011 lets ANCOM impose daily administrative fines to compel public information under art. 47(4) and the audit under art. 49(1)(b); both articles were repealed by OUG 155/2024 art. 66(1)(b) and nothing in that ordinance redirects references to chapter IV."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "2c9d3c5b4d01",
+   "site": "Legea nr. 66/1993 art. 4 lit. c)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Portal text of art. 4 of Legea 66/1993 has two separate lists: pct. 1 (natural persons) lit. a)-c) and pct. 2 (legal persons) lit. a)-c). The parser flattened the points, so the two c) are not duplicates."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "5240d6baa787",
+   "site": "Legea nr. 161/2003 art. 63 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 63(3) of Legea 161/2003 says the foreign preservation request 'se execută potrivit art. 54', repealed by Legea 255/2013 art. 62 when data preservation moved to the Code of Criminal Procedure; no redirect clause found in Legea 255/2013. Procedural reference, intent clear, no sanction depends on it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "5ff3bac3c68e",
+   "site": "OG nr. 6/2019 art. 4 alin. (6) lit. b) lit. bb)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 4 alin. (6) lit. b) has two points (i) and (ii), each with its own letters aa)-dd); the portal notes say 'Litera bb) din Punctul (i)' and 'din Punctul (ii)'. The parser dropped the (i)/(ii) level, so the designations are not duplicated."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "589a20e3f62a",
+   "site": "OG nr. 44/2002 art. 2 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 44/2002 (July 2002) cites art. 19^44-19^49 of OUG 51/1998 in the numbering before its republication in MO 948 of 24 Dec 2002 ('dându-se textelor o nouă numerotare'); those numbers no longer exist in the republished text. Stale numbering in a one-off derogation whose intent is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "f2ec092d20b5",
+   "site": "Legea nr. 96/2006 art. 50",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 50 deliberately names art. 254-257 of the 1968 Penal Code next to art. 289-291 of the new Code, to cover convictions pronounced under the old law. Legea 187/2012 art. 7 also redirects references to old-code offences."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "07e298a306ed",
+   "site": "OUG nr. 69/2012 art. 8 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The page text reads '...prevăzut la art. 6 alin. ... (2) în unitatea de la care au plecat'; the '(2)' of the citation 'art. 6 alin. (2)' inside alin. (1) was split off as a paragraph. Art. 8 has one alin. (2)."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "92e66775bdd2",
+   "site": "Legea nr. 161/2003 art. XII",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. XII is the order to republish the acts amended by that title, Legea 87/1994 among them; it names the act on purpose and was carried out (republished 2003) before the 2005 repeal. No redirect clause found in Legea 241/2005, none needed."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "8f050e2a7a90",
+   "site": "OG nr. 36/2003 art. 14 lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 14 reads 'După aprobarea prin lege a prezentei ordonanțe se vor republica: ... b) Legea nr. 414/2002 ... cu modificările aduse prin prezenta ordonanță'. A republication order naming the act the ordinance amended; spent."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "3ba2a9d0643d",
+   "site": "OUG nr. 83/1999 art. 4 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The second '(2)' belongs to art. IV of Title III of Legea 247/2005, reproduced in a note under the republished text ('Reproducem mai jos art. II-IV...') and merged into art. 4 by the parser. Art. 4 of OUG 83/1999 has one alin. (2)."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "1a65d15ce321",
+   "site": "Legea nr. 18/1991 art. 107^1",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 78 was rewritten by Legea 186/2017 and now has alin. (1)-(10) with no (1^1); art. 107^1 (introduced by OUG 34/2013, not updated) still defines the contravention by 'pajiști, așa cum sunt evidențiate la art. 78 alin. (1^1)'. A fine rests on a paragraph that no longer exists and nothing redirects it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d68fa5832670",
+   "site": "Legea nr. 85/2014 art. 169 alin. (1) lit. e^1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 73 of Legea 31/1990 has alin. (1), (1^1), (2) only; Legea 239/2025 inserted lit. e^1) citing 'art. 73 alin. (2^1)' without adding such a paragraph, while elsewhere the same law cites 'art. 73 alin. (1^1)'. Evidently a slip for (1^1), but a ground of personal liability literally rests on a missing provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "89a9ca13b798",
+   "site": "Legea nr. 123/2012 art. 194 pct. 50.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 151 alin. (4) (180-day deadline for the transport operator, text from Legea 155/2020) was repealed by OUG 143/2021 pct. 179, and art. 194 pct. 50 was not adjusted. The obligation itself was removed, so only that one branch of the contravention is dead; the other three cited deadlines still work."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1611a1bee5ab",
+   "site": "OUG nr. 68/2001 art. 5 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "A one-off derogation from Legea bancară 58/1998 for a named investor and bank (KOLAL B.V. / Banca Dacia Felix), spent. Legea 58/1998 was repealed by OUG 99/2006 art. 422; I found no clause there redirecting references to it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "561d302d8ffd",
+   "site": "OUG nr. 104/2002 art. 9^5 alin. (4)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Suspension of duty-free authorisations still names offences under Legea 571/2003, repealed in full. The new Cod fiscal art. 502 alin. (2) redirects: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 ... se consideră a fi făcute la prezentul cod'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "f405ecef4555",
+   "site": "OG nr. 6/2019 art. 4 alin. (6) lit. b) lit. aa)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same structure as the other OG 6/2019 art. 4 findings: lit. b) has points (i) and (ii), each with letters aa)-dd) (note: 'Litera aa) din Punctul (i)'). Parser lost the point level."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c0d307002dab",
+   "site": "OUG nr. 67/2007 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 9 lists the acts whose provisions contrary to equal treatment 'vor fi modificate până în data de 30 septembrie 2007 ... în caz contrar ... devenind inaplicabile'. It names Legea 179/2004 on purpose as an act to be amended; a spent directive. No redirect clause found in Legea 263/2010."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "e8b2eb4f4b90",
+   "site": "OUG nr. 86/2006 art. 25 alin. (1) lit. a)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Disqualification from the insolvency-practitioner profession for convictions for offences 'prevăzute de Legea nr. 656/2002', repealed in full by Legea 129/2019. Art. 65 of Legea 129/2019 only repeals; I found no clause redirecting references to the old law."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "740f0e477550",
+   "site": "OG nr. 43/2000 art. 16 lit. s)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The list runs ... r) s) s) t): the second 's)' is ș) with the diacritic lost; the two letters have different content and the order fits."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "7bd407332044",
+   "site": "Codul muncii art. 265 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 264 alin. (4) was repealed by OUG 53/2017 pct. 10, which at the same time rewrote art. 265 alin. (2); art. 265 alin. (3)-(6) still say 'sau la art. 264 alin. (4)'. Real stale reference in a criminal provision, but the branch is dead rather than misdirected and the alin. (2) branch works."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d13a28ed27be",
+   "site": "OUG nr. 12/1998 art. 1 alin. (10) lit. h^1)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text is 'art. 2 lit. aa) din Regulamentul (CE) nr. 1.370/2007': the citation is to the EU regulation, not to art. 2 of OUG 12/1998."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "318bedbb7465",
+   "site": "OUG nr. 172/2001 art. 13 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "A one-off measure for a named company refers to art. 36 of Legea 64/1995, repealed by Legea 85/2006. Legea 85/2006 art. 152 redirected: 'orice trimitere la actul normativ menționat se vor considera ca referire/trimitere la prezenta lege'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "a84ea281e42c",
+   "site": "OG nr. 36/2003 art. 14 lit. d)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 14 lit. d) is an item of the republication order ('se vor republica: ... d) Ordonanța Guvernului nr. 82/1998 ... cu modificările aduse prin prezenta ordonanță'). Deliberate naming of the amended act; spent."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "2797bd2c1078",
+   "site": "Legea nr. 112/1995 art. 7",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 7 speaks of leases 'încheiate în baza Legii nr. 5/1973', a historical fact that identifies the contracts being extended; a transitional rule deliberately pointing at old law (in force in 1995)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "eef612aa2cb8",
+   "site": "Legea nr. 566/2004 art. 16 alin. (4)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Bar on being founder or board member of an agricultural cooperative for convictions for offences 'prevăzute de Legea nr. 656/2002', repealed in full. Legea 129/2019 (art. 65) repeals without any clause redirecting references."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "79e910ae78e1",
+   "site": "OUG nr. 36/2001 art. 8 alin. (6)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Complaint procedure points to art. 31 of Legea 32/1968, repealed by OG 2/2001. OG 2/2001 art. 48 redirects: 'Ori de câte ori ... se face trimitere la Legea nr. 32/1968 ..., trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta ordonanță'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "9f08b36dda3c",
+   "site": "Legea nr. 540/2002 art. 3",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Transitional rule of the very law that repealed Legea 13/1972: mutual-aid houses set up under the old law keep legal personality and pass to the new regime. Deliberate reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "ad422ea270a8",
+   "site": "Legea nr. 10/2001 art. 2 alin. (1) lit. g)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Restitution law describing property 'preluate de stat în baza Legii nr. 139/1940 asupra rechizițiilor': a deliberate reference to the historical act under which the taking happened."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "b233ac795dd0",
+   "site": "OG nr. 20/2006 art. 1 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Eligibility for the 'Fermierul' programme is defined by art. 7 of Legea 231/2005, repealed by OG 14/2010 art. 20. No redirect clause there (art. 21 only lets measures already adopted under Legea 231/2005 be finished). Stale reference, not a sanction."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "78efb2e63b9f",
+   "site": "OG nr. 16/1997 art. 2 lit. d)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Entitlement category defined by social aid 'acordat potrivit Legii nr. 67/1995', repealed by Legea 416/2001 art. 35, which contains no redirect clause. Intent (recipients of the successor benefit) is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1526f34a4e83",
+   "site": "OG nr. 6/2019 art. 4 alin. (6) lit. b) lit. cc)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same as the other OG 6/2019 art. 4 findings: letters cc) under point (i) and under point (ii) of lit. b); the two texts differ only in the period covered. Parser lost the point level."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c0b6c2036fe3",
+   "site": "Legea nr. 137/1997 art. 5",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Pardon law of 1997 listing excluded offences by the laws in force at the time, including Legea 87/1994. Deliberate reference to the law under which the acts were committed."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "cc1c7b49ca53",
+   "site": "OG nr. 60/2004 art. 19 alin. (1) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 19 (text from Legea 402/2004, fines still in old lei) sanctions breach of 'art. 11 alin. (1) și (3)'. OG 41/2024 pct. 7 rewrote art. 11 with only alin. (1) and (2), the prohibition now sitting in alin. (2), and did not amend art. 19. The fine for that prohibition rests on a paragraph that does not exist."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d50b4a66f173",
+   "site": "Legea nr. 112/1995 art. 7 lit. a)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Exclusion from the lease extension uses the housing standards 'stabilite prin Legea nr. 5/1973', repealed by OUG 40/1999, where I found no redirect clause. The rule (eviction one year after 1996, a five-year extension) is spent."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c676af92ce57",
+   "site": "Legea nr. 504/2002 art. 90 alin. (1) lit. g)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 31 was rewritten by Legea 190/2022 pct. 29 and now has alin. (1)-(5); art. 90 alin. (1) lit. g) (text from Legea 52/2019) still lists 'art. 31 alin. (7)' among the provisions whose breach is a contravention. That limb of the sanction rests on a missing paragraph; no redirect."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "a95dc83df931",
+   "site": "OUG nr. 151/2001 art. 4 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Recovery of the loan 'potrivit prevederilor Ordonanței Guvernului nr. 11/1996', repealed by OG 61/2002 art. 172, which has no redirect clause (OG 61/2002 is itself repealed since). One-off financing measure; intent (the current collection procedure) is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3a098d6b6d20",
+   "site": "Legea nr. 156/1997 art. 8",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Contraventions governed by 'dispozițiile Legii nr. 32/1968', repealed by OG 2/2001, whose art. 48 redirects such references to the corresponding provisions of OG 2/2001. The 60-day duty it sanctions is also spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "82faee923a2f",
+   "site": "Legea nr. 112/1995 art. 7 lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "'O altă locuință corespunzătoare, potrivit Legii nr. 5/1973': standard taken from a law repealed by OUG 40/1999, no redirect clause found there. The exclusion applied to a lease extension that has run out."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "48d6bff04058",
+   "site": "Legea nr. 99/1999 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The transitional provision identifies companies 'înființate conform Legii administrației publice locale nr. 69/1991', i.e. by the law under which they were set up; a deliberate historical reference in a transitional rule of 1999."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "aa437055229a",
+   "site": "OG nr. 5/1997 art. 1 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "OUG 5/1997 describes companies 'care au intrat sub incidența Legii nr. 55/1995', the mass-privatisation law in force at the time; a historical description in a one-off convening procedure. No redirect in OUG 88/1997, none needed."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "ddc403288515",
+   "site": "Legea nr. 161/2003 art. 208",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Liquidators of economic interest groups must make the environmental balance 'prevăzut de' Legea 137/1995, repealed by OUG 195/2005 art. 105 without any redirect clause. A live obligation worded by a repealed act, but not a sanction and the successor act has the same instruments."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1b8be1318d0f",
+   "site": "Legea nr. 379/2003 art. 26 lit. s)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The list runs r) s) s) t) t) u): the second s) and t) are ș) and ț) with diacritics lost in the portal text; contents differ."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "9401c7c1f3ce",
+   "site": "Legea nr. 188/2011 art. 27 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Collection 'prevăzute de Ordonanța Guvernului nr. 92/2003', repealed by Legea 207/2015. The new code art. 346 alin. (2) redirects: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 ... se consideră a fi făcute la prezentul cod'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "e2eb510f52b7",
+   "site": "Legea nr. 93/2009 art. 14 alin. (9)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 93/2009 art. 14(9) lets IFNs provide payment services 'în conformitate cu' OUG 113/2009, repealed by Legea 209/2019 art. 249. Read Legea 209/2019 (doc 219736): no clause redirecting references; the rule is an enabling cross-reference whose intent (the payment-services law) is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "fb9a845e28d0",
+   "site": "OUG nr. 132/2021 art. 8 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "The unit cites OUG 125/2021; Legea 127/2019 appears only inside that ordinance's title ('pentru modificarea și completarea Legii nr. 127/2019'). No reference to Legea 127/2019 itself; the provision is also a one-off rule for the 2021-2022 cold season."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c25a4f2b8608",
+   "site": "Legea nr. 148/2000 art. 26",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 148/2000 art. 26 still applies Legea 32/1968 to its contraventions; that law was repealed by OG 2/2001. OG 2/2001 art. 48 redirects: 'Ori de câte ori ... se face trimitere la Legea nr. 32/1968 ..., trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta ordonanță.'"
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d4b1ede116eb",
+   "site": "Legea nr. 69/2000 art. 88 lit. k)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 88 lit. k) makes 'nerespectarea prevederilor art. 70 alin. (1) lit. g)' a contravention, fined 20.000-50.000 lei by art. 89(1) d); art. 70(1) g) was repealed by OUG 77/2009 and nothing replaces or redirects it, so the sanction rests on a repealed provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "51d42a307a08",
+   "site": "OUG nr. 104/2002 art. 9^5",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "OUG 104/2002 art. 9^5(2) f) revokes a duty-free authorisation on conviction for offences under, among others, Legea 656/2002, repealed by Legea 129/2019 art. 65 a). Read Legea 129/2019 (doc 216157): no clause redirecting references, so the disqualification ground still names the repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d5d2b93357a4",
+   "site": "Legea nr. 123/2012 art. 194 pct. 50.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 194 pct. 50 sanctions breach of connection deadlines 'prevăzute la' art. 130(1) e), 138(1) d^1), 148(3) and 151(4); both art. 148(3) and art. 151(4) were repealed by OUG 143/2021 without the contravention being adjusted, so half of the sanctioned conduct points at repealed text."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "23c9ffa517a4",
+   "site": "OG nr. 42/2004 art. 16 lit. t)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Portal text of art. 16 runs r), s), s), t), t): the second s) and second t) are ș) and ț) with the diacritics lost. Ordinary Romanian lettering, not a duplicate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "5b91ac747c67",
+   "site": "OG nr. 17/1992 art. 7",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "OG 17/1992 art. 7 is an amending clause ('modifică în mod corespunzător art. 5 din Legea nr. 28 din 26 decembrie 1978'); it names the act it amends, which was in force then and was repealed only in 1995."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "30f835576c11",
+   "site": "OG nr. 36/2003 art. 14 lit. g)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 36/2003 art. 14 lists acts to be republished after the ordinance's approval; lit. g) names Legea 521/2002, later repealed by the 2003 Fiscal Code. A one-off, spent republication instruction; no legal effect remains."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "fbd2d08987cb",
+   "site": "Legea nr. 66/1993 art. 4 lit. b)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Portal text of Legea 66/1993 art. 4 has two numbered points, each with its own letters: pct. 1 a)-c) (natural persons) and pct. 2 a)-c) (legal persons). The parser flattened the points; b) is not duplicated."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "ac40ae6d67dc",
+   "site": "OG nr. 50/2000 art. 3 lit. s)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 3 list ends r), s), s): the second is ș) with the diacritic lost (the whole text of this consolidation lacks many diacritics). Not a duplicate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "08fdbcef017b",
+   "site": "Codul muncii art. 265 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 265(5) (and alin. 3, 4, 6) still refers to the offence 'la art. 264 alin. (4)', repealed by OUG 53/2017 (the offence was decriminalised). The reference is dead text; the remaining grounds, alin. (2) and (3), still operate, and nothing was moved elsewhere that the rule fails to reach."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "34001764ce9f",
+   "site": "OUG nr. 60/2011 art. 3 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 60/2011 art. 3(3) defines energy products 'potrivit Legii nr. 571/2003', repealed by the 2015 Fiscal Code. Fiscal Code (doc 171282) art. 502(2) redirects: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 ... se consideră a fi făcute la prezentul cod.'"
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "e8ec0f3f4661",
+   "site": "OUG nr. 101/2008 art. 4 alin. (3)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "OUG 101/2008 is the act that repeals OUG 51/2007; art. 4(3) deliberately identifies the building by the annex of the ordinance it replaces in order to organise the handover. Deliberate reference to the act being replaced."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "073ca373f52f",
+   "site": "Legea nr. 17/1994 art. 1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 17/1994 art. 1 extends for 5 years leases 'supuse normării și închirierii conform Legii nr. 5/1973', which was in force in 1994 and repealed later (OUG 40/1999 removed the last parts; no redirect clause there). The extension expired in 1999, so the reference sits in a spent provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "6b9b2fa5480e",
+   "site": "Legea nr. 1/2005 art. 15",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 1/2005 art. 15 bars as founders persons convicted of 'infracțiuni prevăzute de Legea nr. 656/2002'. That law was repealed by Legea 129/2019 art. 65 a); Legea 129/2019 (doc 216157) has no clause redirecting references, so the disqualification names a repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "95ba7b9080e1",
+   "site": "OUG nr. 65/2012 art. 2",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 65/2012 sets the minimum oil stocks for the year 2012 only and art. 2 applies OUG 54/2002 in the alternative. OUG 54/2002 was repealed by Legea 360/2013 art. 21 (no redirect clause found in it), but the citing ordinance is spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b9d4bc2da1a0",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^3.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 142 pct. 16^3 is a contravention for breaching ANCOM decisions implementing art. 46(3), 47, 48, 49(1) under art. 49^1; the whole of chapter IV (art. 46-49^1) was repealed by OUG 155/2024 art. 66(1) b). OUG 155/2024 art. 64 keeps ANCOM's Decizia 70/2024 in force but its only redirect clause (art. 66(2)) concerns Legea 362/2018, so the sanction rests on repealed articles."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "bedfc7236798",
+   "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. i)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 612(1) i) sanctions an investment firm for breaching the requirement 'prevăzute la art. 299'; art. 299 was repealed by Legea 320/2021 (the whole paragraph 5.2 is 'Abrogat') and the contravention was not updated or redirected."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "9b4e14925dd6",
+   "site": "Legea nr. 84/2012 art. 3",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 84/2012 art. 3 derogates from Legea-cadru 284/2010 for contracts before 1 January 2011 and payments until 1 January 2012. Legea 284/2010 was repealed by Legea-cadru 153/2017 (no redirect clause found), but the derogation is a spent, time-limited rule."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4cb8d0a550b2",
+   "site": "OG nr. 6/2019 art. 4 alin. (6) lit. b) lit. dd)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Portal text of art. 4(6) b) has sub-points (i), (ii), (iii)...; aa)-dd) appear once under (i) and once under (ii) with different content. The parser dropped the (i)/(ii) level, so the designations are not duplicated."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "7fd73bf4645c",
+   "site": "OG nr. 34/1995 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "OG 34/1995 art. 9 is the repealing clause ('se abrogă ... art. III din Ordonanța Guvernului nr. 18/1994'); it names what it repeals."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "090a64659f5e",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^3.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Same unit as the art. 49(1) finding: contravention pct. 16^3 depends on decisions issued 'în conformitate cu art. 49^1', repealed with all of chapter IV by OUG 155/2024 art. 66(1) b); no redirect for these references in OUG 155/2024."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "a1334a545349",
+   "site": "Legea nr. 341/2004 art. 3^1 lit. f)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 341/2004 itself repealed and replaced Legea 42/1990; art. 3^1 f) defines 'certificatele preschimbate' as those attesting titles obtained under the old law and exchanged under the new one. Deliberate reference to the predecessor act."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "8e6b6d26732d",
+   "site": "OG nr. 6/1996 art. 1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 6/1996 art. 1 is an individual, one-off sanction (a fine on SAFI INVEST) applying OG 24/1993 as in force in 1996; OG 24/1993 was repealed later (Legea 297/2004, no redirect clause found). Spent provision, no continuing effect."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "2d9df009c9d0",
+   "site": "OUG nr. 12/2002 art. 1",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 12/2002 art. 1 is a one-off derogation from art. 8(1) b) of OUG 51/1998 for the sale of one claim (Artrom Slatina); art. 8 was repealed in 2004 by OUG 23/2004. The derogation was consumed by that transaction."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "4cf201a2b791",
+   "site": "OUG nr. 194/2002 art. 132^1 alin. (4)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "In art. 132^1(4), 'prevederile alin. (1) lit. i) și n)' refers to alin. (1) of art. 132^1 itself, which does have lit. i) and n); art. 27^2 is cited only for the categories of workers. The detector attached the paragraph reference to art. 27^2."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "72b652f4c7d2",
+   "site": "Legea nr. 76/2002 art. 116 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 116(3) tells the employment agency to notify ANAF when it finds 'contravenția prevăzută la art. 113 lit. c)'; lit. c) was repealed by OUG 95/2017 from 2018. The contravention itself is gone, so this is a leftover procedural reference with no object, not a live sanction."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3bf74698949d",
+   "site": "Legea nr. 161/2003 art. 120 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 161/2003 art. 120(3) bars as founders persons convicted of 'infracțiunile de spălare a banilor prevăzute de Legea nr. 656/2002', repealed by Legea 129/2019 art. 65 a). No clause redirecting references in Legea 129/2019 (doc 216157), so the disqualification names a repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "ff9da49cac62",
+   "site": "Legea nr. 246/2015 art. 144 alin. (1) lit. a)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 144(1) a) refers to insurers 'autorizați în conformitate cu Legea nr. 32/2000'. The insurer provisions of that law were repealed by Legea 237/2015, whose art. 181 redirects: 'Ori de câte ori ... se face trimitere la prevederile referitoare la asigurători și reasigurători din Legea nr. 32/2000 ..., trimiterea se consideră a fi făcută la prezenta lege'; the rest was repealed by Legea 236/2018."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "99247b64e55f",
+   "site": "OUG nr. 111/2011 art. 142 pct. 15.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 142 pct. 15 makes 'încălcarea obligațiilor prevăzute la art. 46 alin. (1)' a contravention; art. 46 was repealed by OUG 155/2024 art. 66(1) b) together with chapter IV, and OUG 155/2024 contains no redirect for references to those articles."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "3bb7c408638b",
+   "site": "OUG nr. 111/2011 art. 151 alin. (1) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 151(1) b) allows daily administrative fines to compel acts under art. 47(4) and art. 49(1) b); both articles were repealed by OUG 155/2024 art. 66(1) b) and nothing redirects the references, so the coercive fine rests on repealed provisions."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "16e41bcdc08f",
+   "site": "Legea nr. 120/2015 art. 2 alin. (1) lit. f)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 120/2015 art. 2(1) f) makes absence of a conviction for 'infracțiuni prevăzute de Legea nr. 656/2002' a condition to qualify as business angel. Legea 656/2002 was repealed by Legea 129/2019 art. 65 a), which has no clause redirecting references."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "c77027c127cc",
+   "site": "OUG nr. 193/2002 art. 3 alin. (1) lit. j)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 3(1) j) makes 'nerespectarea dispozițiilor art. 2^1 și 2^2' a contravention with its own fine at art. 3(2) d); both articles were repealed from 1 January 2026 by Legea 239/2025 art. III pct. 9, which amended other letters of art. 3 but left lit. j) in place."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d5181eaf74ee",
+   "site": "OUG nr. 51/1997 art. 7 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 51/1997 art. 7(3) gives a right to employees made redundant 'conform' OUG 9/1997 and OG 22/1997, i.e. it identifies a past group by the act then in force; OUG 9/1997 was repealed by OUG 98/1999 (no redirect clause found in doc 18576). Stale reference in a transitional rule of the 1997 mine closures."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "e2f30d125b8a",
+   "site": "Legea nr. 100/2016 art. 79 alin. (1) lit. e)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 100/2016 art. 79(1) e) excludes operators convicted of money laundering 'prevăzută de art. 29 din Legea nr. 656/2002'. That law was repealed by Legea 129/2019 art. 65 a) (the offence is now in Legea 129/2019) and no clause redirects references, so the exclusion ground cites a repealed article."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "5519b9e770ae",
+   "site": "OUG nr. 151/1999 art. 4",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 151/1999 art. 4 is part of a one-off set-off of tax debts for named companies, 'în conformitate cu' OG 11/1996, in force in 1999 and repealed by OG 61/2002 (no redirect clause found). Spent provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7e8236819dde",
+   "site": "Legea nr. 85/2014 art. 337 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 337(5) lets ASF add the sanctions of 'art. 39 alin. (3) lit. d) și e) din Legea nr. 32/2000' (ban on activity, withdrawal of authorisation). Legea 32/2000 is repealed, but both repealers redirect: Legea 237/2015 art. 181 (insurer provisions) and Legea 236/2018 art. 38(3) (intermediaries/brokers: 'trimiterea se consideră a fi făcută la prezenta lege'). The pinpoint to art. 39(3) d), e) has no exact counterpart, so the redirect is imperfect."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b5b428ba106d",
+   "site": "OG nr. 7/1996 art. 1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 7/1996 art. 1 is an individual one-off sanction (one-year bans and a warning for named persons) under OG 24/1993 and Legea 52/1994, both in force in 1996; Legea 52/1994 was repealed by OUG 28/2002 art. 185(3) with no redirect. Spent provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a5be918d1fc0",
+   "site": "OG nr. 29/2004 art. XIV lit. c)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 29/2004 art. XIV lists acts to be republished after approval of the ordinance; lit. c) names OUG 79/2001, repealed in 2008. A one-off republication instruction with no remaining effect."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "9b906db50270",
+   "site": "Legea nr. 238/2002 art. 3",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Parsed art. 1 of Legea 238/2002 contains the text \"Art. 2. - Univer...\" run into its body: article 2 exists on the portal page and was swallowed by the parser, so no number is skipped."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "93631640db4b",
+   "site": "Legea nr. 73/1997 art. 1 alin. (1) lit. f)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 73/1997 grants a bread-price compensation for April-September 1997 only; lit. f) identifies beneficiaries of social aid under Legea 67/1995, repealed in 2001 after the provision was spent. No redirect clause found in the text of Legea 416/2001."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "147ffe03c38f",
+   "site": "Legea nr. 105/2011 art. 2 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 2(1) of Legea 105/2011 takes definitions from OG 79/2003, repealed by OUG 66/2011, but OUG 66/2011 redirects: \"orice trimitere la actul normativ menționat se vor considera ca referire/trimitere la prezenta ordonanță de urgență\"."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "bb7aa7940281",
+   "site": "Legea nr. 99/2016 art. 177 alin. (1) lit. e)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 177(1) lit. e) of Legea 99/2016 (in force) makes a conviction for money laundering \"prevăzută la art. 29 din Legea nr. 656/2002\" a mandatory exclusion ground; Legea 656/2002 was repealed by art. 65 lit. a) of Legea 129/2019, whose text contains no clause redirecting references to the old law."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d534ebf72325",
+   "site": "Legea nr. 225/2015 art. unic alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The mention of Legea 571/2003 is only part of the title of OG 4/2015 (\"pentru modificarea și completarea Legii nr. 571/2003\"), used to fix the end date of a contribution amnesty for 2012-2015; a deliberate historical reference. (The 2015 Cod fiscal also redirects: \"Trimiterile ... la Legea nr. 571/2003 ... se consideră a fi făcute la prezentul cod\".)"
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "8df795222e8e",
+   "site": "Legea nr. 344/2005 art. 17 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 17(5) of Legea 344/2005 still has the contravention report drawn up \"potrivit prevederilor art. 185 din Legea nr. 141/1997\", repealed by art. 288(2) of the 2006 Cod vamal; the portal itself footnotes the repeal and I found no redirect clause in the 2006 code. The contraventions, fines and the customs staff competence are in art. 17 itself and art. 18 applies OG 2/2001, so the sanction does not depend on the dead reference."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "de94bc992c8a",
+   "site": "OG nr. 29/2004 art. XIV lit. a)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. XIV of OG 29/2004 is a one-off republication order that names OG 75/2001 as the act to be republished after amendment; it was carried out (republished 2004) long before OG 39/2015 repealed it. Naming the act is the purpose of the clause. No redirect clause in OG 39/2015."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "6e7bc6d16587",
+   "site": "OG nr. 44/2002 art. 3 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OG 44/2002 (July 2002) derogates from art. 19^44-19^49 of OUG 51/1998 as numbered before its republication in December 2002, which renumbered the text; art. 19^48 no longer exists under that number. Stale numbering, intent clear, in a special act about AVAB asset sales."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "4e899cf21211",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 142 pct. 16 of OUG 111/2011 still lists as a contravention the breach of the notification duty in art. 47(1), but art. 47 (whole Chapter IV) was repealed on 31-12-2024 by art. 66(1) lit. b) of OUG 155/2024, which moved security duties into its own regime and has no redirect. The contravention is now a dead letter left uncleaned rather than a live rule resting on missing text; could be read as substantive if one counts any sanction pointing at a repealed duty."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "9f7345ce1c03",
+   "site": "OG nr. 7/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 7/1996 is an individual, one-off sanctioning act (fines on named persons in the SAFI case) citing Legea 32/1968 as in force in 1996. Spent; and OG 2/2001 art. 48 redirects: \"trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta ordonanță\"."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "fd0b2c9ac76d",
+   "site": "Legea nr. 225/2015 art. unic alin. (1) lit. e)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Lit. e) of the single article of Legea 225/2015 is an amnesty of health contributions owed for 2012-2015 and deliberately refers to the calculation base \"stabilit în baza art. 296^32 din Legea nr. 571/2003\", the law that governed that period. The 2015 Cod fiscal also contains a general redirect of references to Legea 571/2003."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a2d3edd77023",
+   "site": "OG nr. 7/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Same individual sanctioning act (OG 7/1996): fines for breach of art. 84-86 of Legea 52/1994, the law in force in 1996, repealed in 2002. A spent one-off measure; nothing operative rests on it today. I did not read OUG 28/2002 for a redirect clause (no candidate id on the sheet)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4794f23f687e",
+   "site": "Legea nr. 188/2011 art. 28 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 28(5) of Legea 188/2011 (in force, agricultural levies) requires precautionary measures to respect OG 92/2003, repealed by the 2015 Cod de procedură fiscală; art. 346(2) of that code redirects: \"Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 ... se consideră a fi făcute la prezentul cod\"."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7212284ab212",
+   "site": "Legea nr. 118/2010 art. 6 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 6(2) of Legea 118/2010 is a transitional rule in the very law that repeals art. 78 of Legea 76/2002 (art. 15(1) lit. a)): agreements already concluded for that subsidy keep their effects until they expire. The reference to the repealed article is deliberate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a8a0e5354707",
+   "site": "OUG nr. 103/2008 art. 9 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 9(1) of OUG 103/2008 is the transitional rule of the act that itself repeals Legea 778/2001: organisations set up under the old law continue and must adapt within 8 months. Deliberate reference to the replaced law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4adbf1ae7775",
+   "site": "OUG nr. 148/2007 art. 1",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 1 of OUG 148/2007 derogates from several articles of OUG 67/2006 for a two-year prefinancing of 2007-2008 farm payment schemes; OUG 67/2006 was repealed by art. 37 of OUG 74/2009 and I found no redirect clause there. The measure is spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b2013599a019",
+   "site": "Legea nr. 247/2005 art. XIV",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. XIV (title on judicial organisation) of Legea 247/2005 is a republication order naming Legea 304/2004 as the act to be republished; carried out in September 2005. The 2022 repeal by the new Legea 304/2022 does not make the order defective. No redirect clause in Legea 304/2022."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "aaa03f920fb2",
+   "site": "OUG nr. 95/2003 art. 6 alin. (2^1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 6(2^1) of OUG 95/2003 opens \"Prin derogare de la prevederile art. 58 din OUG nr. 51/1998, republicată\" (the parser split the sentence, the rest sits in the unnumbered unit: collective summons before enforcement). Art. 58 was repealed on 15-02-2013 by Legea 76/2012, so the derogation points at nothing, but the special rule stands on its own."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "e9a9b705c3f3",
+   "site": "OG nr. 13/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 2 of OG 13/1996 defines the 1995 late-payment charges covered by a one-off relief, including those \"cuprinse în acorduri scrise, încheiate în baza prevederilor OG nr. 70/1994\": a description of past agreements made under the law then in force. Deliberate historical reference in a spent relief measure."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "39ddac45f6a0",
+   "site": "Legea nr. 22/1969 art. 4 lit. e)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 4 lit. e) of Legea 22/1969 (in force, text set by Legea 187/2012) bars from the post of gestionar anyone convicted of \"infracțiunile prevăzute de Legea nr. 656/2002\"; that law was repealed by Legea 129/2019, which now defines money laundering and contains no clause redirecting references. The disqualification rests on a repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d89a168a176c",
+   "site": "Legea nr. 341/2004 art. 3 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 3(2) of Legea 341/2004, the law that replaced and repealed Legea 42/1990, deliberately takes into account titles already attested under the old law (text re-enacted by OUG 95/2014). A statement of continuity with the replaced act."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "66b0a208bfe1",
+   "site": "Legea nr. 187/2012 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 2 of Legea 187/2012 is a definition: \"prin Codul penal din 1969 se înțelege Legea nr. 15/1968\". The law implementing the new Penal Code must name the code it replaces; deliberate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "e5f853e228a9",
+   "site": "OG nr. 38/1995 art. 1",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 1 of OG 38/1995 moves SME coordination \"așa cum este reglementată prin OG nr. 25/1993\" to Agenția Națională pentru Privatizare from 1 September 1995; OG 25/1993 was repealed by Legea 133/1999 (no redirect clause found in its text). An obsolete institutional transfer never formally repealed."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b73a1fcaff1b",
+   "site": "OG nr. 5/1997 art. 5 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 5(1) of OUG 5/1997 identifies a class of shares by origin (\"acțiunile care au fost transferate în baza Legii nr. 55/1995\"), i.e. transfers already made under the mass privatisation law. A historical description that stays correct after the law's repeal by OUG 88/1997 (art. 44 names it among the repealed acts; no redirect)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "2444a9ef641b",
+   "site": "Legea nr. 85/2016 art. 1",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 1 of Legea 85/2016 orders payment of salary differences for October 2008-May 2011 \"rezultate din aplicarea\" a list of past salary laws including Legea 285/2010, as fixed by final court judgments. A deliberate reference to the law that governed a past period."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "f273325f1fd6",
+   "site": "Legea nr. 441/2006 art. III alin. (6)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. III(6) of Legea 441/2006 is a republication order naming Legea 31/1990 and Legea 26/1990 as amended by that law; a one-off clause whose object is the named act. The 2022 repeal of Legea 26/1990 by Legea 265/2022 (art. 140, no redirect) is irrelevant to it."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "962b83b8d3df",
+   "site": "OUG nr. 194/2002 art. 77 alin. (4^1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 77(4^1) of OUG 194/2002, added by Legea 28/2024, refers to \"art. 56 alin. (9^2)\" and \"celor 180 de zile\"; art. 56 has no alin. (9^2) on the portal page or in the parsed data, and the 180-day period is in art. 56 alin. (8). A wrong cross-reference in the amending law; the intended target is identifiable, though the rule protects Blue Card holders from revocation."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "84ea38862ea1",
+   "site": "Legea nr. 148/2000 art. 24 alin. (1) lit. c)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 24(1) lit. c) of Legea 148/2000 still gives Oficiul Concurenței power to sanction breaches of art. 8 lit. d)-i), but art. 8 (comparative advertising) was repealed by Legea 158/2008, which regulates the matter itself; art. 23 no longer sanctions art. 8 either (lit. b) now covers art. 9-14). A leftover competence clause with nothing to apply to."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "83ff0bedbce0",
+   "site": "OG nr. 32/1999 art. 1 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 1(2) of OG 32/1999 concerns farmers' coupons for the year 1999 and refers to leases under art. 25 of Legea arendării 16/1994, repealed by Legea 71/2011. Spent; and art. 2 of Legea 71/2011 redirects references to provisions it repeals: \"trimiterea se consideră a fi făcută la dispozițiile corespunzătoare care le înlocuiesc\"."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b26e0065aec8",
+   "site": "OUG nr. 56/2004 art. 10 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "The citing act, OUG 56/2004, is not in force: art. 41(3) of OUG 92/2008 repealed it (\"se abrogă OUG nr. 56/2004 ... cu excepția art. 11 alin. (1) și (2), art. 14 alin. (2) și (4), art. 19 ... care se abrogă la data de 31 august 2008, și a art. 3 ...\"), and art. 10 is not among the exceptions. The portal page and catalog carry no repeal mark, so the detector treated a dead provision as live. The real defect is the portal's missing repeal status, not this reference."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c4d3a471b8a9",
+   "site": "Legea nr. 51/2006 art. 10 alin. (8)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 10(8) of Legea 51/2006 derogates from art. 37 and 92 of Legea 215/2001, repealed by art. 597(2) lit. e) of OUG 57/2019 (these two articles are not among the temporarily kept ones). I found no clause in the Cod administrativ redirecting references to Legea 215/2001. The special approval rule stands on its own, so only the derogation label is stale."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b42af0f17b92",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^4.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 142 pct. 16^4 of OUG 111/2011 sanctions \"nerespectarea măsurilor impuse în temeiul art. 49 alin. (2)\"; art. 49 was repealed on 31-12-2024 by art. 66(1) lit. b) of OUG 155/2024, yet art. 64(1) of the same act keeps measures imposed by ANCOM under Chapter IV in force \"până la revizuirea acestora\". So measures still binding are sanctioned through a contravention that points at a repealed article, with no redirect."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "88573110983f",
+   "site": "OUG nr. 111/2011 art. 141 alin. (2) lit. h)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 141(2) lit. h) of OUG 111/2011 exempts from the prior-notification procedure the breach of the public-information duty \"în condițiile art. 47 alin. (4)\"; art. 47 was repealed on 31-12-2024 by OUG 155/2024 without redirect. A procedural exception left without an object."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "8734e86ce0d5",
+   "site": "Legea nr. 355/2013 art. 3 alin. (4)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 3(4) of Legea 355/2013 (ceilings for the 2014 budget year) cites art. 20(1) lit. e) of Legea 69/2010 as numbered before its republication; the nominal expenditure ceilings are now at art. 29(1) lit. g) and current art. 20(1) has only lit. a)-c). Stale numbering in a spent annual law."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "996094423ca9",
+   "site": "Legea nr. 297/2004 art. 272 alin. (2) lit. f)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "low",
+    "reason": "Art. 272(2) lit. f) of Legea 297/2004 still lists as a contravention \"nerespectarea obligațiilor prevăzute la art. 286^1\", repealed on 23-07-2020 by art. 81(1) lit. b) of Legea 243/2019 without touching this letter. With the obligation gone the contravention is a dead letter; I could not read the former content of art. 286^1, so I cannot exclude that it matters more than that."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "2d8067f0a180",
+   "site": "Legea nr. 123/2012 art. 124 alin. (2) lit. b^1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 124(2) lit. b^1) of Legea 123/2012 (added by Legea 290/2020) refers to capacity reservation contracts under \"art. 23 alin. (1^1)\"; art. 23 was rewritten by OUG 143/2021 and has no alin. (1^1), the rule on those contracts now being alin. (6). Stale cross-reference, target identifiable."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "92aee525e3dd",
+   "site": "Legea nr. 225/2015 art. unic alin. (1) lit. g)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Lit. g) of the single article of Legea 225/2015: same contribution amnesty for 2012-2015, deliberately referring to the base set under art. 296^32 of Legea 571/2003, the law applicable to that period. The 2015 Cod fiscal also redirects references to Legea 571/2003."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "92019ba04788",
+   "site": "OG nr. 36/2003 art. 14 lit. h)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 14 lit. h) of OG 36/2003 is an item in a republication order (\"dându-se textelor o nouă numerotare\") naming OG 7/2001 as an act to be republished; a one-off clause whose object is the named act, overtaken when Legea 571/2003 repealed OG 7/2001."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "3b95c9b0bb01",
+   "site": "OG nr. 6/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 6/1996 is an individual sanctioning act against named officers of SAFI INVEST for breaches of Legea 52/1994 as in force in 1996; the law was repealed in 2002. A spent one-off measure. I did not read OUG 28/2002 for a redirect clause."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "eb8461cd0d3e",
+   "site": "OUG nr. 26/2000 art. 7",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 7 of OUG 26/2000 derogates from art. 108-109 of Legea 64/1995 for one BNR loan to Credit Bank; one-off. Legea 85/2006 art. 152 redirects: \"Orice referire ... la Legea nr. 64/1995 ... se vor considera ca referire/trimitere la prezenta lege\" (Legea 85/2006 is itself now repealed)."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d0b2d266ab39",
+   "site": "OUG nr. 99/2006 art. 403",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 403 is a transitional rule about share capital paid in under OUG 97/2000 before the new ordinance took effect; OUG 99/2006 itself repealed OUG 97/2000, so the reference to the old act is deliberate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "9a233702d07d",
+   "site": "Legea nr. 370/2004 art. 55 lit. x)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "In the parsed Legea 370/2004 art. 11 (repealed by OUG 45/2014) and art. 12 are both 'Abrogat'; only art. 10 survives and it sends to Legea 208/2015 for polling stations. The contravention's range is stale but art. 10 still gives it an object."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "afbe3a63a5a3",
+   "site": "Legea nr. 93/2009 art. 16 lit. c)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 656/2002 is repealed by art. 65 of Legea 129/2019; I searched the text of Legea 129/2019 and found no clause redirecting references to the old law. The disqualification in art. 16 lit. c) (in force) still names offences under the repealed act."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "5518bd166087",
+   "site": "Legea nr. 297/2004 art. 272 alin. (2) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 272 alin. (2) lit. b) is in force and defines a contravention solely by reference to art. 258 alin. (1), which Legea 243/2019 repealed; the sanction rule now has no content and nothing redirects it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "6ffba5b9b715",
+   "site": "OUG nr. 57/2019 art. 519 alin. (1) lit. h)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 503 of the Administrative Code was rewritten by OUG 7/2026 and now has only alin. (1)-(7); art. 519 alin. (1) lit. h), a ground for release from office, still points to 'art. 503 alin. (8)', which does not exist. The intent (refusal of mobility) is readable, but the conditions it refers to are missing."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "adeda5f1352a",
+   "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. j)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 302 was repealed by Legea 320/2021 (MREL rules moved to art. 295^1 and following); art. 612 alin. (1) lit. j) is in force and sanctions breach of art. 301(1) and 302(1) only, and no letter of art. 612 cites the new 295^ articles."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "78635096c505",
+   "site": "Legea nr. 312/2015 art. 576 alin. (11)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 576 alin. (11) (in force) sanctions 'potrivit art. 44 alin. (2) din Legea nr. 26/1990'; that law was repealed by art. 140 of Legea 265/2022, and I found no redirect clause in the text of Legea 265/2022."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "0a56bfb7888c",
+   "site": "OUG nr. 72/2012 art. 4 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 72/2012 is a one-off measure (fuel loan to CFR Calatori) derogating from art. 134^2 of the old Fiscal Code. The old code is repealed, but art. 502 alin. (2) of the new code redirects: 'Trimiterile ... la Legea nr. 571/2003 ... se considera a fi facute la prezentul cod'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1cf1f3432b92",
+   "site": "OUG nr. 83/2014 art. 40",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 40 only postponed to 1 January 2017 a term in art. 136 of the old Legea 304/2004; the provision is spent and the cited law has since been replaced by Legea 304/2022 (no redirect clause found in its text)."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "aebd48a7d364",
+   "site": "OUG nr. 104/2002 art. 9^5 alin. (2) lit. d)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 9^5 alin. (2) lit. d) (revocation of duty-free authorisation) still names offences under Legea 571/2003, repealed; the new Fiscal Code art. 502 alin. (2) redirects such references ('se considera a fi facute la prezentul cod')."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "37cfc2360879",
+   "site": "Legea nr. 284/2018 art. 19 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 19 alin. (1) says the new PNR records system takes over the one organised under art. 7(1) of OG 13/2015, the act that Legea 284/2018 itself repeals; a deliberate takeover clause."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "65f99790a79d",
+   "site": "OG nr. 36/2003 art. 14 lit. f)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 14 is a one-off instruction listing acts to be republished after the ordinance's approval; OG 36/2002 was in force then and was later repealed by the 2003 Fiscal Code. Spent provision, no legal effect today."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "628134e8554d",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^1.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 142 pct. 16^1 (in force, added 2022) defines a contravention by art. 47 alin. (3); OUG 155/2024 art. 66 repealed the whole of chapter IV (art. 46-49^1). Its only redirect clause (art. 66 alin. 2) concerns Legea 362/2018, not OUG 111/2011."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "04546581938e",
+   "site": "Legea nr. 198/2023 art. 148 alin. (1) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Art. 108 was repealed on 1 September 2025 by art. LV of Legea 141/2025 and scholarships moved to the new art. 108^1; the contravention in art. 148 alin. (1) lit. b) still punishes non-allocation 'cu nerespectarea prevederilor art. 108'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "ba78745d906e",
+   "site": "OUG nr. 67/2007 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 9 ordered contrary provisions in a list of acts (including OUG 36/2003, then in force) to be amended by 30 September 2007; the clause is spent and OUG 36/2003 was repealed later by Legea 263/2010."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "04f68d8c26ab",
+   "site": "Legea nr. 221/2009 art. 1 alin. (2) lit. c)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 1 alin. (2) lists historical laws (here Legea 190/1947) under which convictions count as political; citing the long-repealed act is the point of the provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "d6f882e00de3",
+   "site": "Legea nr. 82/1993 art. 10 alin. (7)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 9 of Legea 213/1998 was repealed by art. 597 alin. (2) lit. m) of the Administrative Code; I found no general redirect clause in the Code, but the transfer procedure now lives in the Code and the intent is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "60505140047b",
+   "site": "OUG nr. 23/2023 art. 17 alin. (4)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "In art. 14 of OUG 23/2023 alin. (9) and (10) are in force and alin. (11) (and 12) repealed by OUG 113/2023; the range '(9)-(11)' in art. 17 alin. (4) is stale by one paragraph, with no effect on the monitoring rule."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d6e7879d0a42",
+   "site": "Legea nr. 187/2011 art. 6 alin. (1) lit. d)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 6 alin. (1) lit. d) (eligibility condition, in force) names offences under Legea 656/2002, repealed by Legea 129/2019, whose text contains no redirect clause; the same letter also still cites Legea 85/2006."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "5f9f42a10805",
+   "site": "Legea nr. 312/2015 art. 612 alin. (1) lit. j)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 301 was repealed by Legea 320/2021 together with art. 302; art. 612 alin. (1) lit. j) sanctions only breach of these two repealed articles and no letter of art. 612 picks up the replacement 295^ articles."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "d570349dc9db",
+   "site": "OUG nr. 86/2014 art. 7 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 7 alin. (3) derogates from art. 44(2) of Legea 90/2001, repealed by art. 597 of the Administrative Code; no redirect clause found in the Code. The rule (authority led by a president with state-secretary rank) stands on its own, so the stale derogation has no effect."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "2e2e00833718",
+   "site": "OG nr. 42/2004 art. 16 lit. s)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The portal text of art. 16 runs r), s), s), t), t) with different content in each; this is the usual s), ș), t), ț) sequence with the diacritics lost, not a duplicated letter."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "f1bbcb9968e9",
+   "site": "OUG nr. 111/2011 art. 142 pct. 16^3.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 142 pct. 16^3 cites art. 46(3), 47, 48, 49(1) and 49^1; all of art. 46-49^1 are 'Abrogat' since 31-12-2024 (OUG 155/2024 art. 66) and that ordinance has no redirect for OUG 111/2011, so the contravention is empty."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "c8bd4df7a08f",
+   "site": "Legea nr. 225/2015 art. unic alin. (1) lit. c)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Legea 225/2015 annuls health contributions owed for a closed period (2012 to 2015) and refers to the minimum wage basis under art. 296^32 of the Fiscal Code in force in that period; pointing at the old code is deliberate (and art. 502(2) of the new code redirects anyway)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "f182e322f07f",
+   "site": "Legea nr. 543/2002 art. 4",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 543/2002 is a pardon law; art. 4 lists offences excluded from pardon, including those under Legea 21/1999, the law under which past convictions were given. Deliberate reference to old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "0c91ebf812e8",
+   "site": "Legea nr. 543/2002 art. 4",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same pardon-law exclusion list; Legea 87/1994 was in force at the time and the list refers to convictions already pronounced under it."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "5b009ec81a81",
+   "site": "Legea nr. 341/2004 art. 3 alin. (6)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 3 alin. (6) excludes people who committed offences in connection with certificates granted 'in baza prezentei legi si a Legii nr. 42/1990'; Legea 341/2004 replaced Legea 42/1990 and deliberately refers to acts done under it."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "31f6029e478d",
+   "site": "OUG nr. 27/2022 art. 16 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 23^3 was repealed by OUG 6/2025 but is still in the list of obligations sanctioned by art. 16 alin. (3); the other listed articles (1, 9, 15, 20, 23) are in force, so the contravention works and only this list item is stale."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "ce136410630c",
+   "site": "Legea nr. 555/2004 art. 9 alin. (6)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 9 alin. (6) of the Petrom privatisation law refers to art. 24 of Legea 571/2003; the old code is repealed but art. 502 alin. (2) of the new Fiscal Code redirects references to it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "ca6ae0ad68eb",
+   "site": "Legea nr. 341/2004 art. 13 alin. (3)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 13 alin. (3) bars double benefit for people who already received rights under Legea 42/1990, the predecessor that this law repealed; a deliberate reference to the old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "e844354fa4a9",
+   "site": "Legea nr. 278/2013 art. 5 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "low",
+    "reason": "The portal marks Legea 50/1991 as repealed by the Code of 5 August 2026 (Legea 169/2026), but its consolidated text (form of 19.08.2026) still shows every article in force, including art. 7 alin. (23), and the Code's text is not available (the page is an empty shell), so I could not confirm that the repeal has taken effect or look for a redirect clause. Not settled."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "dd1ef852f62c",
+   "site": "Legea nr. 341/2004 art. 3^3 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 3^3 alin. (1) says titles are granted on the basis of presidential decrees issued under Legea 42/1990, the predecessor law; deliberate reference to titles obtained under the old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "f3cee805bb80",
+   "site": "OUG nr. 41/2001 art. 2 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 41/2001 art. 2 alin. (3) takes the income elements from art. 6 of Legea 67/1995, repealed by art. 35 of Legea 416/2001 (itself now repealed); no redirect found. The ordinance is a local aid scheme with thresholds in old lei and is in practice obsolete."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3fa767e6b595",
+   "site": "OUG nr. 70/2022 art. 2 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text cites 'Ordonanta Guvernului nr. 119/1999 privind controlul intern/managerial si controlul financiar preventiv', which is OG 119/1999 (catalog id 19169, in force); the detector linked it to the unrelated OUG 119/1999 on health-fund revenue (id 18637, repealed)."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "9cd2cc83b8a6",
+   "site": "OG nr. 38/2015 art. 22 alin. (5) lit. e)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 22 alin. (5) lit. e) (integrity condition, in force) names offences under Legea 656/2002, repealed by art. 65 of Legea 129/2019; no redirect clause in Legea 129/2019."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "f9e73dbaa99b",
+   "site": "OG nr. 5/1997 art. 2 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 2 alin. (1) set a one-off duty with a deadline of 10 March 1997 and mentions shareholders resulting from Legea 55/1995, in force then and repealed in December 1997; spent provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "78ca4283b0db",
+   "site": "Legea nr. 52/2014 art. 3 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Art. 3 alin. (1) is a one-off derogation from art. 134^2 of the old Fiscal Code with an end date of 30 November 2014; spent, and art. 502 alin. (2) of the new code redirects references in any case."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1bbe31ccbe21",
+   "site": "OUG nr. 34/2000 art. 2 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "typo",
+    "confidence": "medium",
+    "reason": "On the portal page the text '(2) Operatorii pot folosi material de reproducere...' appears at the end of art. 2 with a note about 'Alineatul (5) din Articolul 2' (Legea 155/2022), and the same paragraph also stands as art. 5 alin. (2); the consolidation placed the amended paragraph in the wrong article, giving art. 2 a second (2)."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "typo"
+   }
+  },
+  {
+   "key": "0c5d95021ba7",
+   "site": "Legea nr. 32/1993 art. unic",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 32/1993's single article only fixed 1 July 1993 as the start date of OG 3/1992 on VAT; the provision is spent and OG 3/1992 was repealed in 2000."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a5aafb178254",
+   "site": "OG nr. 7/1996 art. 1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 7/1996 art. 1 imposes individual one-year sanctions in 1996 on named persons under OG 24/1993, in force then and repealed by Legea 297/2004; a spent individual measure."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "76349eca282b",
+   "site": "Legea nr. 10/2001 art. 1 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 10/2001 art. 1(1) deliberately identifies property requisitioned under the 1940 requisitions law as an object of restitution; a historical pointer to old law, not a live reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "533b269a9df0",
+   "site": "Legea nr. 137/2002 art. 3 lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Definition of 'regie autonomă' by the act under which the entity was set up ('înființat în baza ... Legii nr. 215/2001'); a historical founding-basis reference that stays correct after the repeal by OUG 57/2019 (no redirect clause found in 215925, none needed)."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a9ac7fc5857e",
+   "site": "OUG nr. 94/2011 art. 5 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "OUG 94/2011 art. 5(2) describes the existing territorial structures 'care exercită controlul financiar în baza Legii nr. 30/1991' that take over the new inspection; OUG 94/2011 itself repeals Legea 30/1991, so the reference is a deliberate takeover statement."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "b180b6d9aef8",
+   "site": "OG nr. 24/2003 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 24/2003 art. 2 is a one-off 60-day duty to amend the methodological norms of OG 128/1998, which was later repealed by OG 14/2007 (no redirect clause found in 79171); stale reference in a spent provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "cb16272834de",
+   "site": "Legea nr. 22/1969 art. 1",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 1 was rewritten on 01-02-2014 by Legea 187/2012 (the law implementing the new Penal Code); 'art. 176 din Codul penal' is art. 176 'Public' of Legea 286/2009 (in force, read in 109855), not the 1968 code the detector linked."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "466cef07853c",
+   "site": "Legea nr. 500/2002 art. 72 alin. (1) lit. c)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Legea 500/2002 art. 72(1) lit. c) still makes breach of art. 70 alin. (2) and (3) a contravention (fine under alin. (2)), but art. 70 was repealed on 24-11-2026 by OUG 45/2026 art. 19 pct. 56; OUG 45/2026 does not touch art. 72 and has no redirect clause, so the sanction limb has no object."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "2b71dbe4c9fc",
+   "site": "OG nr. 29/2004 art. XIV lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "OG 29/2004 art. XIV is the republication order listing the acts amended by the ordinance itself (OG 59/2003 among them); naming the amended act is deliberate, the clause is spent, and the later repeal by Legea 241/2007 does not make it an error."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "bf436875c86e",
+   "site": "Legea nr. 363/2007 art. 3 alin. (2) lit. e)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 363/2007 art. 3(2) lit. e) defines financial services by reference to OG 85/2004, repealed on 19-06-2026 by OUG 18/2026 art. V (read in 308474); no redirect clause found there. Stale definitional pointer in a scope clause, intent clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "5d8fa6de149d",
+   "site": "OG nr. 36/2003 art. 14 lit. e)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "OG 36/2003 art. 14 is the republication order for acts amended by the ordinance (Legea 345/2002 on VAT among them); deliberate naming of the amended act in a spent clause, later overtaken by the Fiscal Code."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "d0bda9e79f40",
+   "site": "Legea nr. 297/2004 art. 272 alin. (1) lit. k) pct. 1.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 297/2004 art. 272(1) lit. k) pct. 1 sanctions breach of art. 47 and 48, both repealed (chapter IX of title II repealed by Legea 88/2021 art. 40(2)). Legea 88/2021 art. 39 redirects: references to Legea 297/2004 concerning the Fund 'se consideră a fi făcută la prezenta lege', so the stale reference is covered by a redirect clause."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "4f9852cfc8dd",
+   "site": "Legea nr. 284/2018 art. 4 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 284/2018 art. 4(1) sets up UNIP by taking over the unit created under art. 8(1) of OG 13/2015 'care se desființează'; the law itself repeals OG 13/2015, so this is a deliberate takeover reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "0875ef6440bb",
+   "site": "Legea nr. 225/2015 art. unic alin. (1) lit. f)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 225/2015 cancels health contributions owed for 1 Jan 2012 to 2015; the minimum-wage base 'stabilit în baza art. 296^32 din Legea nr. 571/2003' is the rule that governed that past period, so pointing at the old Fiscal Code is deliberate and correct for a one-off amnesty."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "cbf8bb76e2ff",
+   "site": "Legea nr. 441/2006 art. III alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 441/2006 art. III(2) applies art. 44 and 46 of Legea 26/1990 to breach of a one-off 3-month duty from 2006; Legea 26/1990 was repealed by Legea 265/2022 art. 140, where I found no redirect clause. Stale sanction pointer in a spent transitional provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3c989c72c0e3",
+   "site": "OG nr. 79/2004 art. 6 alin. (3)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "On the portal page art. 6 has alin. (1)-(3) once; the second (2),(3) belong to 'ART. 6^2', which the old-style consolidated page prints as plain text inside the Articolul 6 block together with ART. 6^1, so the parser merged three articles. No duplicate in the law."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "a4c34b49b843",
+   "site": "OG nr. 79/2004 art. 6 alin. (2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same as the alin. (3) finding: the second (2) is alin. (2) of art. 6^2, printed inline under Articolul 6 on the portal page and merged by the parser; art. 6 itself has one alin. (2)."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "628faa9d1d20",
+   "site": "Legea nr. 120/2019 art. 3 alin. (11)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 120/2019 art. 3(11) derogates from art. 7(1) lit. b) of Legea 50/1991, repealed by the 2026 code (313329). That code's art. 583(3) redirects: 'în toate cazurile în care legi speciale ... fac trimitere la dispoziții abrogate sau modificate prin prezentul cod, trimiterea se consideră a fi făcută la prezentul cod'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "db437b3a81bc",
+   "site": "OUG nr. 75/2007 art. 1 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 75/2007 art. 1(1) exempts road land from sums due under art. 24(2) of OG 96/1998 (and the old Codul silvic), both repealed by Legea 46/2008; no redirect clause found in 90766/90768. Stale reference in an exemption whose intent is clear; no sanction rests on it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "0ea81869df46",
+   "site": "OUG nr. 3/2007 art. 3 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 3/2007 art. 3(3) uses the priority order of art. 123 of Legea 85/2006, repealed by Legea 85/2014; art. 340 of Legea 85/2014 redirects: references to Legea nr. 85/2006 ... 'trimiterea se consideră a fi făcută la prezenta lege'."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "66559ccbcc9d",
+   "site": "Legea nr. 161/2003 art. VI alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. VI sits in Cartea II Titlul I, right after the articles amending Legea 115/1996 (whose art. 4 is rewritten there, on depositing and publishing wealth declarations); 'art. 4 alin. (2)' means art. 4 of Legea 115/1996, not art. 4 of Cartea I of Legea 161/2003 (budget-arrears transparency) that the detector resolved to. The clause is also a spent 30-day transitional rule."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "fa41b2241446",
+   "site": "Legea nr. 18/1991 art. 36 alin. (3)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 18/1991 art. 36(3) identifies land given in use under art. 30 of Legea 58/1974 in order to convert that use into ownership; a deliberate historical reference to the old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "af099181f60a",
+   "site": "Legea nr. 165/2013 art. 23 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 165/2013 art. 23(1) converts securities that were issued 'în temeiul art. 30 din Legea nr. 10/2001' before that article was repealed in 2005; it deliberately identifies past instruments by their old legal basis."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "0bd17fad71af",
+   "site": "Legea nr. 161/2003 art. 126 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 161/2003 art. 126(1) sends registration of economic interest groups to Legea 26/1990, repealed by Legea 265/2022 art. 140(1) lit. a); no redirect clause found in 257835. Procedural pointer with obvious successor, no sanction involved."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "8e0c376329d7",
+   "site": "OUG nr. 28/2013 art. 14 alin. (1) lit. b)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "OUG 28/2013 art. 14(1) takes into the new programme the investments financed 'în baza prevederilor' OG 7/2006, which the same ordinance repeals; a deliberate takeover reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "1ae581ef33dc",
+   "site": "OG nr. 19/2003 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 19/2003 art. 2 says the ordinance 'completează prevederile' OG 9/1992 on official statistics, repealed by Legea 226/2009; no redirect clause found in 106793. Stale framework reference, intent clear."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "912bc7ccd9ec",
+   "site": "Legea nr. 84/2012 art. 1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 84/2012 art. 1 uses 'până la intrarea în vigoare a Legii-cadru nr. 284/2010' as a time marker for salaries set before that date; a historical reference unaffected by the later repeal."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "cd48e5a5e4ee",
+   "site": "Legea nr. 93/2009 art. 61 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "high",
+    "reason": "Legea 93/2009 art. 61(2) still makes breach of art. 2 alin. (3) a criminal offence (prison one month to one year or fine), but art. 2(3) was repealed on 30-09-2016 by OUG 52/2016 art. 131, which neither amends art. 61 nor redirects; the offence rests on a repealed prohibition."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "597024ad7eea",
+   "site": "Legea nr. 567/2004 art. 3 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 567/2004 art. 3(1) refers to art. 116-118 of Legea 304/2004, repealed in full by the new Legea 304/2022; no redirect clause found in 261410. Organisational cross-reference with stale act and article numbers, intent clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7c1b86939520",
+   "site": "Legea nr. 262/2007 art. II alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 262/2007 art. II(1) is a transitional rule on enforcing final judgments 'pronunțate în temeiul Legii nr. 29/1990'; it deliberately points at the old administrative litigation law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "6c05030d2b13",
+   "site": "Legea nr. 225/2015 art. unic alin. (1) lit. d)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Same one-off contribution amnesty as lit. f): the calculation base 'stabilit în baza art. 296^32 din Legea nr. 571/2003' is the rule of the past period 2012-2015 being cancelled; deliberate reference to the law then applicable."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "1ba479d7688a",
+   "site": "Legea nr. 360/2023 art. 61 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 360/2023 art. 61(2) excludes periods insured under contracts concluded 'în baza prevederilor art. 6 alin. (2) din Legea nr. 263/2010', the law it replaces; deliberate reference to past contracts under the old law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "b505aa6e2027",
+   "site": "Legea nr. 10/2001 art. 10 alin. (7)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 10/2001 art. 10(7) covers buildings requisitioned under Legea 139/1940 and destroyed in the war; deliberate historical reference."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "ccc3b10e6842",
+   "site": "Legea nr. 360/2023 art. 58 alin. (2)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 360/2023 art. 58(2): same as art. 61(2), periods under insurance contracts concluded on the basis of art. 6(2) of the replaced Legea 263/2010; deliberate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "eb4d9126dcaf",
+   "site": "Legea nr. 379/2003 art. 26 lit. t)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Art. 26 runs r), s), s), t), t), u) on the portal page: the usual s), ș), t), ț) sequence with diacritics lost in the old-style consolidated text; the two t) items have different content."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "366d792ecf90",
+   "site": "OG nr. 6/1996 art. 2",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 6/1996 is an individual sanctioning act of 1996 that applied Legea 32/1968, then in force; spent. OG 2/2001 art. 48 redirects anyway: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta ordonanță'."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "cb16ddf8c6b5",
+   "site": "OUG nr. 53/1999 art. 6",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 53/1999 art. 6 derogates from art. 15 lit. i) of Legea 15/1996 for one-off 1999 spending on Yugoslav refugees; Legea 15/1996 was repealed by OG 102/2000 (no redirect clause found in 24161). Stale reference in a spent provision."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "54ac8a4a6c35",
+   "site": "Legea nr. 362/2018 art. 26 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 362/2018 art. 26(2) refers to technical norms under art. 20 lit. c) and to notifications under art. 12, both repealed on 31-12-2024 by OUG 155/2024 art. 66(1) lit. a); art. 66(2) only redirects references made by other acts to Legea 362/2018. A leftover of a partial repeal, not a sanction."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "83af4898240d",
+   "site": "OUG nr. 23/2008 art. 4 alin. (3) lit. j)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text cites 'Ordonanța Guvernului nr. 57/2002 privind cercetarea științifică și dezvoltarea tehnologică' (OG 57/2002, id 38222, in force); the detector linked it to OUG 57/2002 on energy arrears, a different act."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "9795ae8101d2",
+   "site": "OG nr. 5/1997 art. 3 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "low",
+    "reason": "OUG 5/1997 art. 3(1) orders the first shareholders' meetings (deadline 30 April 1997) to apply art. 16 of Legea 55/1995, repealed later that year by OUG 88/1997 (no redirect needed); stale reference in a spent one-off provision."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4371820587ff",
+   "site": "OG nr. 5/1997 art. 1 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "low",
+    "reason": "OUG 5/1997 art. 1(1) identifies the companies 'care au făcut obiectul procedurilor de privatizare instituite prin Legea nr. 55/1995' and meetings not held under its art. 16; a historical identification in a spent 1997 rule, deliberate."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "0c7275384282",
+   "site": "OG nr. 69/1997 art. 37 alin. (1) lit. b)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 69/1997 art. 37(1) lit. b) provides suspension or annulment of the authorisation 'în conformitate cu prevederile art. 6 lit. d)', but art. 6 (the commission's powers) was repealed on 04-04-2002 by OUG 25/2002. The sanction itself is spelled out in art. 37, so only the cross-reference is dead."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  }
+ ]
+}

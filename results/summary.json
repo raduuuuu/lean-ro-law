@@ -5,8 +5,8 @@
  "refs_proved": 73789,
  "findings": 1721,
  "by_verdict": {
-  "confirmed": 1606,
-  "false_positive": 20,
+  "confirmed": 1604,
+  "false_positive": 22,
   "not_an_error": 95
  },
  "by_kind": {
@@ -16,9 +16,9 @@
   "refToInactive": 1589
  },
  "confirmed_by_significance": {
-  "minor": 1490,
-  "substantive": 60,
-  "typo": 56
+  "minor": 1506,
+  "substantive": 41,
+  "typo": 57
  },
  "citations": {
   "citations_seen": 118202,
