@@ -1,5 +1,5 @@
 {
- "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. Single review: no independent re-check, and nothing was traced to the Monitorul Oficial.",
+ "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. The substantive findings were then checked against the text of the repealing or amending act as the portal reproduces it, with its Monitorul Oficial number and date (the Monitorul Oficial's own site could not be read automatically); each such note ends with what was read. That check lowered three findings to minor: the Fiscal Code redirects references to Legea nr. 571/2003, and the same kind of clause was added to the notes on OG nr. 92/2003 and Legea nr. 29/1990. Single review: no independent re-check, and no issue of the Monitorul Oficial itself was read.",
  "reviews": {
   "666b0ee6a63b": {
    "verdict": "confirmed",
@@ -22,7 +22,7 @@
   "d68fa5832670": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Lit. e^1) was inserted by Legea 239/2025 (art. XXIX pct. 49) and makes a transfer of assets a ground for personal liability 'cu nerespectarea obligațiilor prevăzute la art. 73 alin. (2^1)' of Legea 31/1990. Art. 73 has alin. (1), (1^1) and (2) only; the same Legea 239/2025 elsewhere cites art. 73 alin. (1^1) (duties when the company is in difficulty), which is evidently meant. The wrong designation is in the amending act as the portal publishes it.",
+   "note": "Lit. e^1) was inserted by Legea 239/2025 (art. XXIX pct. 49) and makes a transfer of assets a ground for personal liability 'cu nerespectarea obligațiilor prevăzute la art. 73 alin. (2^1)' of Legea 31/1990. Art. 73 has alin. (1), (1^1) and (2) only; the same Legea 239/2025 elsewhere cites art. 73 alin. (1^1) (duties when the company is in difficulty), which is evidently meant. The wrong designation is in the amending act as the portal publishes it. Checked against the text of Legea nr. 239/2025 as the portal reproduces it from Monitorul Oficial nr. 1160 of 15 decembrie 2025: the published text of lit. e^1) does say 'art. 73 alin. (2^1) din Legea nr. 31/1990', and the same law cites art. 73 alin. (1^1) elsewhere; its only change to art. 73 of Legea nr. 31/1990 adds a letter after lit. e).",
    "reviewed": "2026-12-11"
   },
   "26bce53cbae6": {
@@ -88,25 +88,25 @@
   "7bd407332044": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to.",
+   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to. Checked against the text of OUG nr. 53/2017 as the portal reproduces it from Monitorul Oficial nr. 644 of 7 august 2017: art. I pct. 10 reads 'La articolul 264, alineatul (4) se abrogă'; pct. 11 changes only alin. (2) of art. 265, so the citing alineat was left as it was.",
    "reviewed": "2026-12-11"
   },
   "f029a815aedd": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to.",
+   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to. Checked against the text of OUG nr. 53/2017 as the portal reproduces it from Monitorul Oficial nr. 644 of 7 august 2017: art. I pct. 10 reads 'La articolul 264, alineatul (4) se abrogă'; pct. 11 changes only alin. (2) of art. 265, so the citing alineat was left as it was.",
    "reviewed": "2026-12-11"
   },
   "08fdbcef017b": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to.",
+   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to. Checked against the text of OUG nr. 53/2017 as the portal reproduces it from Monitorul Oficial nr. 644 of 7 august 2017: art. I pct. 10 reads 'La articolul 264, alineatul (4) se abrogă'; pct. 11 changes only alin. (2) of art. 265, so the citing alineat was left as it was.",
    "reviewed": "2026-12-11"
   },
   "bc62a7a25c8b": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to.",
+   "note": "Art. 264 alin. (4) was repealed by OUG 53/2017. Art. 265 alin. (3)-(6) still build an aggravated penalty, complementary penalties, payment duties and subcontractor liability on 'art. 264 alin. (4)'. A reader cannot tell from the text which offence these consequences attach to. Checked against the text of OUG nr. 53/2017 as the portal reproduces it from Monitorul Oficial nr. 644 of 7 august 2017: art. I pct. 10 reads 'La articolul 264, alineatul (4) se abrogă'; pct. 11 changes only alin. (2) of art. 265, so the citing alineat was left as it was.",
    "reviewed": "2026-12-11"
   },
   "0715c17ef7cc": {
@@ -220,25 +220,25 @@
   "76fc6f3d1354": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 299 was repealed by Legea 320/2021, but breaching 'cerința ... prevăzute la art. 299' is still listed as a sanctionable act. The sanction has no rule behind it.",
+   "note": "Art. 299 was repealed by Legea 320/2021, but breaching 'cerința ... prevăzute la art. 299' is still listed as a sanctionable act. The sanction has no rule behind it. Checked against the text of Legea nr. 320/2021 as the portal reproduces it from Monitorul Oficial nr. 1256 of 31 decembrie 2021: art. I pct. 126 repeals paragraph 5.2 of title IV chapter IV section 5, 'cuprinzând articolele 296-310'.",
    "reviewed": "2026-12-11"
   },
   "bedfc7236798": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 299 was repealed by Legea 320/2021, but breaching 'cerința ... prevăzute la art. 299' is still listed as a sanctionable act. The sanction has no rule behind it.",
+   "note": "Art. 299 was repealed by Legea 320/2021, but breaching 'cerința ... prevăzute la art. 299' is still listed as a sanctionable act. The sanction has no rule behind it. Checked against the text of Legea nr. 320/2021 as the portal reproduces it from Monitorul Oficial nr. 1256 of 31 decembrie 2021: art. I pct. 126 repeals paragraph 5.2 of title IV chapter IV section 5, 'cuprinzând articolele 296-310'.",
    "reviewed": "2026-12-11"
   },
   "5f9f42a10805": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 301 and 302 were repealed by Legea 320/2021, but failing the minimum requirements 'prevăzute la art. 301 alin. (1) și art. 302 alin. (1)' is still listed as a sanctionable act. The sanction has no rule behind it.",
+   "note": "Art. 301 and 302 were repealed by Legea 320/2021, but failing the minimum requirements 'prevăzute la art. 301 alin. (1) și art. 302 alin. (1)' is still listed as a sanctionable act. The sanction has no rule behind it. Checked against the text of Legea nr. 320/2021 as the portal reproduces it from Monitorul Oficial nr. 1256 of 31 decembrie 2021: art. I pct. 126 repeals paragraph 5.2 of title IV chapter IV section 5, 'cuprinzând articolele 296-310'.",
    "reviewed": "2026-12-11"
   },
   "adeda5f1352a": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 301 and 302 were repealed by Legea 320/2021, but failing the minimum requirements 'prevăzute la art. 301 alin. (1) și art. 302 alin. (1)' is still listed as a sanctionable act. The sanction has no rule behind it.",
+   "note": "Art. 301 and 302 were repealed by Legea 320/2021, but failing the minimum requirements 'prevăzute la art. 301 alin. (1) și art. 302 alin. (1)' is still listed as a sanctionable act. The sanction has no rule behind it. Checked against the text of Legea nr. 320/2021 as the portal reproduces it from Monitorul Oficial nr. 1256 of 31 decembrie 2021: art. I pct. 126 repeals paragraph 5.2 of title IV chapter IV section 5, 'cuprinzând articolele 296-310'.",
    "reviewed": "2026-12-11"
   },
   "ccc3b10e6842": {
@@ -274,7 +274,7 @@
   "c77027c127cc": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 2^1 was repealed from 1 Jan 2026 by Legea 239/2025; 'nerespectarea dispozițiilor art. 2^1 și 2^2' is still a contravention. For art. 2^1 the sanction has no rule behind it.",
+   "note": "Art. 2^1 was repealed from 1 Jan 2026 by Legea 239/2025; 'nerespectarea dispozițiilor art. 2^1 și 2^2' is still a contravention. For art. 2^1 the sanction has no rule behind it. Checked against the text of Legea nr. 239/2025 as the portal reproduces it from Monitorul Oficial nr. 1160 of 15 decembrie 2025: art. III pct. 9 reads 'Articolele 2^1-2^3 se abrogă'.",
    "reviewed": "2026-12-11"
   },
   "32b0cf98b211": {
@@ -400,7 +400,7 @@
   "2d8067f0a180": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 124 alin. (2) lit. b^1) of Legea 123/2012 refers to contracts concluded 'în conformitate cu prevederile art. 23 alin. (1^1)'. Art. 23 was rewritten by OUG 143/2021 and now has alin. (1) to (12) with no (1^1); capacity-reservation contracts are now in alin. (6)."
+   "note": "Art. 124 alin. (2) lit. b^1) of Legea 123/2012 refers to contracts concluded 'în conformitate cu prevederile art. 23 alin. (1^1)'. Art. 23 was rewritten by OUG 143/2021 and now has alin. (1) to (12) with no (1^1); capacity-reservation contracts are now in alin. (6). Checked against the text of OUG nr. 143/2021 as the portal reproduces it from Monitorul Oficial nr. 1259 of 31 decembrie 2021: art. I pct. 31 gives art. 23 a new text with alin. (1) to (12) and no alin. (1^1); in art. 124 it only adds lit. d^2) to alin. (1)."
   },
   "e2186fb442a3": {
    "verdict": "confirmed",
@@ -410,7 +410,7 @@
   "1a65d15ce321": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 107^1 of Legea 18/1991 makes it a contravention to change the use of pastures 'așa cum sunt evidențiate la art. 78 alin. (1^1)'. Art. 78 was rewritten by Legea 186/2017 and has no alin. (1^1)."
+   "note": "Art. 107^1 of Legea 18/1991 makes it a contravention to change the use of pastures 'așa cum sunt evidențiate la art. 78 alin. (1^1)'. Art. 78 was rewritten by Legea 186/2017 and has no alin. (1^1). Checked against the text of Legea nr. 186/2017 as the portal reproduces it from Monitorul Oficial nr. 598 of 25 iulie 2017: art. I pct. 3 gives art. 78 a new text with alin. (1) to (10) and no alin. (1^1); the law does not mention art. 107^1."
   },
   "d9b5aecaebcc": {
    "verdict": "confirmed",
@@ -460,7 +460,7 @@
   "c676af92ce57": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 90 alin. (1) lit. g) of Legea 504/2002 sanctions breaches of, among others, art. 31 alin. (7). Art. 31 was rewritten by Legea 190/2022 and has alin. (1) to (5)."
+   "note": "Art. 90 alin. (1) lit. g) of Legea 504/2002 sanctions breaches of, among others, art. 31 alin. (7). Art. 31 was rewritten by Legea 190/2022 and has alin. (1) to (5). Checked against the text of Legea nr. 190/2022 as the portal reproduces it from Monitorul Oficial nr. 651 of 30 iunie 2022: art. I pct. 29 gives art. 31 a new text with alin. (1) to (5); no change to art. 90 was found in it."
   },
   "4969b9f62bd8": {
    "verdict": "confirmed",
@@ -490,7 +490,7 @@
   "cc1c7b49ca53": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 19 alin. (1) lit. b) of OG 60/2004 sanctions non-compliance with art. 11 alin. (1) and (3). Art. 11 was rewritten by OG 41/2024 and has two alineate."
+   "note": "Art. 19 alin. (1) lit. b) of OG 60/2004 sanctions non-compliance with art. 11 alin. (1) and (3). Art. 11 was rewritten by OG 41/2024 and has two alineate. Checked against the text of OG nr. 41/2024 as the portal reproduces it from Monitorul Oficial nr. 871 of 29 august 2024: art. I pct. 7 gives art. 11 a new text with alin. (1) and (2); no change to art. 19 was found in it."
   },
   "9e943bd37af5": {
    "verdict": "confirmed",
@@ -565,12 +565,12 @@
   "962b83b8d3df": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 77 alin. (4^1) of OUG 194/2002 says the situation in art. 56 alin. (9^2) is no ground for revoking an EU Blue Card. Art. 56 was rewritten by OUG 32/2026 and has alin. (1) to (18) with no (9^2)."
+   "note": "Art. 77 alin. (4^1) of OUG 194/2002 says the situation in art. 56 alin. (9^2) is no ground for revoking an EU Blue Card. Art. 56 was rewritten by OUG 32/2026 and has alin. (1) to (18) with no (9^2). Checked against the text of OUG nr. 32/2026 as the portal reproduces it from Monitorul Oficial nr. 335 of 27 aprilie 2026: pct. 41 gives art. 56 a new text with alin. (1) to (18) and no alin. (9^2); in art. 77 it changes alin. (3) and adds an alineat after alin. (6), leaving alin. (4^1) as it was."
   },
   "6ffba5b9b715": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 519 alin. (1) lit. h) of the Administrative Code (dismissal of a senior civil servant who refuses mobility 'în condițiile art. 503 alin. (8)'). Art. 503 was rewritten by OUG 7/2026 and has seven alineate."
+   "note": "Art. 519 alin. (1) lit. h) of the Administrative Code (dismissal of a senior civil servant who refuses mobility 'în condițiile art. 503 alin. (8)'). Art. 503 was rewritten by OUG 7/2026 and has seven alineate. Checked against the text of OUG nr. 7/2026 as the portal reproduces it from Monitorul Oficial nr. 146 of 25 februarie 2026: art. I pct. 49 gives art. 503 a new text with alin. (1) to (7); pct. 54 adds letters after lit. h) of art. 519 alin. (1) and leaves lit. h) as it was."
   },
   "a0302fd523c9": {
    "verdict": "confirmed",
@@ -594,7 +594,7 @@
   "0405be32912a": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 86 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 86 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 198/2023 as the portal reproduces it from Monitorul Oficial nr. 613 of 5 iulie 2023: art. 250 alin. (1) lit. a) repeals titles I and II of Legea nr. 1/2011 (art. 86 sits in title II), with an exception only for art. 361 alin. (3) lit. b)-d)."
   },
   "226101fd14f8": {
    "verdict": "confirmed",
@@ -628,12 +628,12 @@
   "d5d2b93357a4": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 148 alin. (3) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 176, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 148 alin. (3) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 176, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 143/2021 as the portal reproduces it from Monitorul Oficial nr. 1259 of 31 decembrie 2021: art. I pct. 176 reads 'La articolul 148, alineatul (3) se abrogă'."
   },
   "89a9ca13b798": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 151 alin. (4) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 179, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 151 alin. (4) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 179, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 143/2021 as the portal reproduces it from Monitorul Oficial nr. 1259 of 31 decembrie 2021: art. I pct. 179 reads 'La articolul 151, alineatele (2) și (4) se abrogă'."
   },
   "a47b428fd07b": {
    "verdict": "confirmed",
@@ -658,7 +658,7 @@
   "84ea38862ea1": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 8 of Legea nr. 148/2000 (since 2008-07-27) was repealed by pct. 5 al art. 23, Cap. IV din LEGEA nr. 158 din 18 iulie 2008, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 8 of Legea nr. 148/2000 (since 2008-07-27) was repealed by pct. 5 al art. 23, Cap. IV din LEGEA nr. 158 din 18 iulie 2008, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against Legea nr. 158/2008 as the portal carries it in its republished form (Monitorul Oficial nr. 454 of 24 July 2013; the first publication, nr. 559 of 24 July 2008, was not read): art. 23 pct. 5 reads 'Articolele 7 și 8 se abrogă'."
   },
   "66f0bc05c26c": {
    "verdict": "confirmed",
@@ -752,7 +752,7 @@
   "04546581938e": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 108 of Legea nr. 198/2023 (since 2025-09-01) was repealed by Articolul LV din LEGEA nr. 141 din 25 iulie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 108 of Legea nr. 198/2023 (since 2025-09-01) was repealed by Articolul LV din LEGEA nr. 141 din 25 iulie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 141/2025 as the portal reproduces it from Monitorul Oficial nr. 699 of 25 iulie 2025: art. LV says art. 108^1 enters into force on 1 September 2025, 'data la care se abrogă art. 108'."
   },
   "ab234a70f6d2": {
    "verdict": "confirmed",
@@ -912,22 +912,22 @@
   "d0bda9e79f40": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 88/2021 as the portal reproduces it from Monitorul Oficial nr. 420 of 21 aprilie 2021: art. 38 alin. (2) repeals chapter IX (Fondul de Compensare a Investitorilor) of title II of Legea nr. 297/2004, where the portal places art. 47 and 48; the law does not touch art. 272."
   },
   "c5a903ba3e85": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 48 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 48 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 88/2021 as the portal reproduces it from Monitorul Oficial nr. 420 of 21 aprilie 2021: art. 38 alin. (2) repeals chapter IX (Fondul de Compensare a Investitorilor) of title II of Legea nr. 297/2004, where the portal places art. 47 and 48; the law does not touch art. 272."
   },
   "5518bd166087": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 258 of Legea nr. 297/2004 (since 2020-01-23) was repealed by Alineatul (5), Articolul 81, Titlul IV din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 258 of Legea nr. 297/2004 (since 2020-01-23) was repealed by Alineatul (5), Articolul 81, Titlul IV din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 243/2019 as the portal reproduces it from Monitorul Oficial nr. 1035 of 24 decembrie 2019: art. 81 alin. (5) repeals title VIII 'Auditul financiar' of Legea nr. 297/2004, where the portal places art. 258."
   },
   "996094423ca9": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 286^1 of Legea nr. 297/2004 (since 2020-07-23) was repealed by Litera b) a alin. (1) al art. 81 din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 286^1 of Legea nr. 297/2004 (since 2020-07-23) was repealed by Litera b) a alin. (1) al art. 81 din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 243/2019 as the portal reproduces it from Monitorul Oficial nr. 1035 of 24 decembrie 2019: art. 81 alin. (3) lit. b) repeals, among others, art. 286^1 of Legea nr. 297/2004 (the portal's note names alin. (1) lit. b); the published text has it in alin. (3))."
   },
   "b2dc04d00008": {
    "verdict": "confirmed",
@@ -1097,7 +1097,7 @@
   "9a233702d07d": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 12 of Legea nr. 370/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 12 of Legea nr. 370/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of Legea nr. 148/2019 as the portal reproduces it from Monitorul Oficial nr. 617 of 25 iulie 2019: art. I pct. 9 reads 'Articolul 12 se abrogă'; pct. 28 changes only lit. r^1) of art. 55, so lit. x) still names art. 10-12."
   },
   "dc166aa21674": {
    "verdict": "confirmed",
@@ -1122,7 +1122,7 @@
   "466cef07853c": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 70 of Legea nr. 500/2002 (since 2026-11-24) was repealed by Punctul 56. , Articolul 19 din ORDONANȚA DE URGENȚĂ nr. 45 din 24 noiembrie 2026, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 70 of Legea nr. 500/2002 (since 2026-11-24) was repealed by Punctul 56. , Articolul 19 din ORDONANȚA DE URGENȚĂ nr. 45 din 24 noiembrie 2026, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 45/2026 as the portal reproduces it from Monitorul Oficial nr. 977 of 24 noiembrie 2026: art. 19 pct. 56 reads 'Articolul 70 se abrogă'."
   },
   "f4fee1ed7703": {
    "verdict": "confirmed",
@@ -1182,7 +1182,7 @@
   "d4b1ede116eb": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 70 alin. (1) lit. g) of Legea nr. 69/2000 (since 2009-06-26) was repealed by litera f) a art. 32 din ORDONANȚA DE URGENȚĂ nr. 77 din 24 iunie 2009, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 70 alin. (1) lit. g) of Legea nr. 69/2000 (since 2009-06-26) was repealed by litera f) a art. 32 din ORDONANȚA DE URGENȚĂ nr. 77 din 24 iunie 2009, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 77/2009 as the portal reproduces it from Monitorul Oficial nr. 439 of 26 iunie 2009: art. 32 lit. f) repeals art. 70 alin. (1) lit. g), art. 71 alin. (1) lit. e) and art. 74 lit. d) of Legea nr. 69/2000."
   },
   "bd4c429712e9": {
    "verdict": "confirmed",
@@ -1237,7 +1237,7 @@
   "72b652f4c7d2": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 113 lit. c) of Legea nr. 76/2002 (since 2018-01-01) was repealed by Punctul 49, Articolul I din ORDONANȚA DE URGENȚĂ nr. 95 din 6 decembrie 2017, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 113 lit. c) of Legea nr. 76/2002 (since 2018-01-01) was repealed by Punctul 49, Articolul I din ORDONANȚA DE URGENȚĂ nr. 95 din 6 decembrie 2017, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 95/2017 as the portal reproduces it from Monitorul Oficial nr. 991 of 13 decembrie 2017: art. I pct. 49 reads 'La articolul 113, litera c) se abrogă'."
   },
   "049b5941859a": {
    "verdict": "confirmed",
@@ -1292,7 +1292,7 @@
   "cd48e5a5e4ee": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 2 alin. (3) of Legea nr. 93/2009 (since 2016-09-30) was repealed by art. 131, Cap. XXIII din ORDONANȚA DE URGENȚĂ nr. 52 din 14 septembrie 2016, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 2 alin. (3) of Legea nr. 93/2009 (since 2016-09-30) was repealed by art. 131, Cap. XXIII din ORDONANȚA DE URGENȚĂ nr. 52 din 14 septembrie 2016, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 52/2016 as the portal reproduces it from Monitorul Oficial nr. 727 of 20 septembrie 2016: art. 131 repeals art. 2 alin. (3) of Legea nr. 93/2009."
   },
   "e051844cae36": {
    "verdict": "confirmed",
@@ -1502,62 +1502,62 @@
   "88573110983f": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "4e899cf21211": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "628134e8554d": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "d63c9d8a287e": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "43a1600c145b": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "4c0098782357": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "b9d4bc2da1a0": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "b42af0f17b92": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "3bb7c408638b": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "99247b64e55f": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "f1bbcb9968e9": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "090a64659f5e": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 49^1 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 49^1 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 155/2024 as the portal reproduces it from Monitorul Oficial nr. 1332 of 31 decembrie 2024: art. 66 alin. (1) lit. b) repeals chapter IV (Securitatea rețelelor și serviciilor de comunicații electronice) of OUG nr. 111/2011, where the portal places art. 46 to 49^1; no change to art. 141, 142 or 151 was found in it."
   },
   "474aa326c4b5": {
    "verdict": "confirmed",
@@ -1776,7 +1776,7 @@
   "31f6029e478d": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Art. 23^3 of OUG nr. 27/2022 (since 2025-02-28) was repealed by Punctul 3. , Articolul 23 din ORDONANȚA DE URGENȚĂ nr. 6 din 27 februarie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+   "note": "Art. 23^3 of OUG nr. 27/2022 (since 2025-02-28) was repealed by Punctul 3. , Articolul 23 din ORDONANȚA DE URGENȚĂ nr. 6 din 27 februarie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it. Checked against the text of OUG nr. 6/2025 as the portal reproduces it from Monitorul Oficial nr. 182 of 28 februarie 2025: art. 23 pct. 3 reads 'Articolul 23^3 se abrogă'."
   },
   "1d5cdcd05080": {
    "verdict": "confirmed",
@@ -2458,62 +2458,62 @@
   },
   "6b9b2fa5480e": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "16e41bcdc08f": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "d6e7879d0a42": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "afbe3a63a5a3": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "9cd2cc83b8a6": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "e8b2eb4f4b90": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "3bf74698949d": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "39ddac45f6a0": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "eef612aa2cb8": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "9674aabd8921": {
    "verdict": "confirmed",
-   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it.",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it. Checked against the text of Legea nr. 265/2022 as the portal reproduces it from Monitorul Oficial nr. 750 of 26 iulie 2022: art. 140 alin. (1) lit. a) repeals Legea nr. 26/1990; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "78635096c505": {
    "verdict": "confirmed",
-   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it.",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it. Checked against the text of Legea nr. 265/2022 as the portal reproduces it from Monitorul Oficial nr. 750 of 26 iulie 2022: art. 140 alin. (1) lit. a) repeals Legea nr. 26/1990; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "8df795222e8e": {
    "verdict": "confirmed",
-   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. The way the contraventions are recorded and who applies the sanctions is defined only by reference to art. 185 of the repealed customs code.",
+   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. The way the contraventions are recorded and who applies the sanctions is defined only by reference to art. 185 of the repealed customs code. Checked against the text of Codul vamal (Legea nr. 86/2006) as the portal reproduces it from Monitorul Oficial nr. 350 of 19 aprilie 2006: art. 288 alin. (2) repeals Legea nr. 141/1997; a search of the whole text found no clause that redirects references to the repealed code.",
    "significance": "substantive"
   },
   "f2ec092d20b5": {
@@ -2608,62 +2608,62 @@
   },
   "0d948642ef21": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5a7d040d5055": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "9b85ea64097a": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b7be3ea1a56d": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f4771c3c98fb": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "9401c7c1f3ce": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "96a0915d6e73": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "cd061f47c067": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "d855f24caa4c": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4794f23f687e": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "e7bacb070904": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "d105a722795a": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0ea71d8b9ba3": {
@@ -2693,37 +2693,37 @@
   },
   "88e779232f41": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "ddc6daa4cfca": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "14b654b2baee": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6314f587e8a1": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c0c7463904b9": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4e1ac3ef1675": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "413efdf246cc": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "15616cce8db2": {
@@ -2763,7 +2763,7 @@
   },
   "1f69436ff0d9": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A condition tied to liability under art. 27 and 28 of the old fiscal procedure code.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A condition tied to liability under art. 27 and 28 of the old fiscal procedure code. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "39d51efe4989": {
@@ -3393,32 +3393,32 @@
   },
   "aebd48a7d364": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
-   "significance": "substantive"
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code. First rated substantive; lowered to minor after the check of the repealing code's text. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
+   "significance": "minor"
   },
   "bad901168090": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
-   "significance": "substantive"
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code. First rated substantive; lowered to minor after the check of the repealing code's text. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
+   "significance": "minor"
   },
   "561d302d8ffd": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
-   "significance": "substantive"
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code. First rated substantive; lowered to minor after the check of the repealing code's text. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
+   "significance": "minor"
   },
   "7e8236819dde": {
    "verdict": "confirmed",
-   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The extra sanctions the supervisor may apply are defined only as those of art. 39 alin. (3) lit. d) and e) of the repealed insurance law.",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The extra sanctions the supervisor may apply are defined only as those of art. 39 alin. (3) lit. d) and e) of the repealed insurance law. Checked against the text of Legea nr. 236/2018 as the portal reproduces it from Monitorul Oficial nr. 853 of 8 octombrie 2018: it repeals Legea nr. 32/2000 and redirects only the references to its rules on insurance intermediaries and brokers, which the cited art. 39 alin. (3) is not.",
    "significance": "substantive"
   },
   "bb7aa7940281": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "e2f30d125b8a": {
    "verdict": "confirmed",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name.",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name. Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "04f68d8c26ab": {
@@ -3477,27 +3477,27 @@
   },
   "f976dc8ada69": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5411f29a8d45": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f6fa7d6502a5": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "8da4951c4f4d": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "a46077f4356d": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5d48d20d337e": {
@@ -3602,12 +3602,12 @@
   },
   "a82ab7cc12b0": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "cd0d297f0966": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "56e9ac4f5a96": {
@@ -3777,7 +3777,7 @@
   },
   "48df6fbf88a4": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "aaf5e4a78a6f": {
@@ -4027,12 +4027,12 @@
   },
   "e657796ff15e": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0c9158aa77a7": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6de9ee90bf2d": {
@@ -4151,7 +4151,7 @@
   },
   "cbf8bb76e2ff": {
    "verdict": "confirmed",
-   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The consequence of a breach is set only by reference to art. 44 and 46 of the repealed trade-register law; no clause redirecting references was found in the law that replaced it.",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The consequence of a breach is set only by reference to art. 44 and 46 of the repealed trade-register law; no clause redirecting references was found in the law that replaced it. Checked against the text of Legea nr. 265/2022 as the portal reproduces it from Monitorul Oficial nr. 750 of 26 iulie 2022: art. 140 alin. (1) lit. a) repeals Legea nr. 26/1990; a search of the whole text found no clause that redirects references to the repealed law.",
    "significance": "substantive"
   },
   "f273325f1fd6": {
@@ -4165,12 +4165,12 @@
   },
   "d2ba01cf4772": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "d3c7746a341a": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "ba59d1174b52": {
@@ -4270,7 +4270,7 @@
   },
   "baa6ad6d7e57": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0d578047ae41": {
@@ -4315,7 +4315,7 @@
   },
   "e27529438d7b": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f20cf632e2ae": {
@@ -4325,12 +4325,12 @@
   },
   "836037ca6af0": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6427c08c4c34": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c5c626add115": {
@@ -4350,12 +4350,12 @@
   },
   "3b23ee6f6e2f": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "1965cc9e3e26": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "a9b228e8fd7f": {
@@ -4375,7 +4375,7 @@
   },
   "35c4c26f0330": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b684793ca60f": {
@@ -4410,27 +4410,27 @@
   },
   "2c5bc488652e": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "1ec790c96eaf": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "eb08296104c8": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4600b837b565": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "11499872b905": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b6f24b046a66": {
@@ -4485,12 +4485,12 @@
   },
   "f8041ed340b8": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0645b8a44be3": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "7def798beaa0": {
@@ -4855,7 +4855,7 @@
   },
   "c07d83caeb6e": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "e4e957d4c9aa": {
@@ -5069,22 +5069,22 @@
   },
   "a047022035d7": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "1d402e51c76c": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f838ad9bfaf1": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "033845d9ebc2": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f7894faea53a": {
@@ -5099,12 +5099,12 @@
   },
   "ec21e89a4647": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "1a67ba6cb253": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "a7050fd11761": {
@@ -5114,7 +5114,7 @@
   },
   "3e99a388fc95": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "d66dca9e7d5d": {
@@ -5154,12 +5154,12 @@
   },
   "1e1369876ba8": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "7e494cef59a2": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "61c73e7e6a87": {
@@ -5169,7 +5169,7 @@
   },
   "e7d56392165c": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c6a0890b9769": {
@@ -5179,32 +5179,32 @@
   },
   "cab83fb2893a": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b620ceabcb5f": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "cd605d94e2d7": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "447123d8aeb7": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "e16559b8e2b5": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "9a022798832e": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6b62b8653ded": {
@@ -5214,7 +5214,7 @@
   },
   "83ad50b66c36": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "38269a146ebe": {
@@ -5239,42 +5239,42 @@
   },
   "59b28a3444cf": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "100d3a488568": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0397cdbfdf6a": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "445896faafca": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c2ab0c1ecf82": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "760464c12826": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "cc83ab7e749d": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "ebc770cbc0bd": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, a single operation or a spent transitional rule); the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "3b9fe8dd810f": {
@@ -5509,12 +5509,12 @@
   },
   "90b569f6f4a7": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "334ddcea3030": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5ac548aa99e4": {
@@ -5549,27 +5549,27 @@
   },
   "dbfe49639da7": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c099a7028ff1": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "e85ff551312e": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4d492e5ec456": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5581ff0d904c": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "65b47c816ac0": {
@@ -5584,12 +5584,12 @@
   },
   "34001764ce9f": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "589234d983e6": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4bb3b9debdbf": {
@@ -5784,7 +5784,7 @@
   },
   "9c2cccad0b61": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "25a2f4e3caf3": {
@@ -6004,7 +6004,7 @@
   },
   "b2c8c8151eba": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "cc68f86b8650": {
@@ -6049,7 +6049,7 @@
   },
   "6685bc98870c": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "61fd3161f0c5": {
@@ -6100,7 +6100,7 @@
   "51d42a307a08": {
    "verdict": "confirmed",
    "significance": "substantive",
-   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause on loss of the duty-free licence lists the laws whose offences count, among them the repealed money-laundering law; read to the letter it does not name the law that replaced it (Legea nr. 129/2019)."
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause on loss of the duty-free licence lists the laws whose offences count, among them the repealed money-laundering law; read to the letter it does not name the law that replaced it (Legea nr. 129/2019). Checked against the text of Legea nr. 129/2019 as the portal reproduces it from Monitorul Oficial nr. 589 of 18 iulie 2019: art. 65 lit. a) repeals Legea nr. 656/2002; a search of the whole text found no clause that redirects references to the repealed law."
   },
   "0c5d95021ba7": {
    "verdict": "not_an_error",
@@ -6276,7 +6276,7 @@
   },
   "c5a84590e670": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "a84791ac1ff7": {
@@ -6301,7 +6301,7 @@
   },
   "3537f8904b09": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "e390dc157f3c": {
@@ -6316,7 +6316,7 @@
   },
   "35be2e653f03": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "c1072612cc09": {
@@ -6366,7 +6366,7 @@
   },
   "a7cb7b8e471b": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "583c539d9421": {
@@ -6571,7 +6571,7 @@
   },
   "14dece82d0f3": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "dee6f3292f99": {
@@ -6601,7 +6601,7 @@
   },
   "514cd42b1c76": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "568613c6751c": {
@@ -6626,17 +6626,17 @@
   },
   "c8fd04ca8fb3": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "3115f7acb7bf": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "e87cb6548e6e": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "0465723e2953": {
@@ -6691,7 +6691,7 @@
   },
   "d59177412e03": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "21e943058f83": {
@@ -6761,7 +6761,7 @@
   },
   "70c4dbeedaa2": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "88ef10dc6a10": {
@@ -6816,7 +6816,7 @@
   },
   "daeeafc6dbd5": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "fdf163a46310": {
@@ -6871,7 +6871,7 @@
   },
   "63b953c7e616": {
    "verdict": "confirmed",
-   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 29/1990 was repealed in full by LEGE 554 02/12/2004. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Legea nr. 554/2004 (Monitorul Oficial nr. 1154 of 7 December 2004) art. 29 redirects references made by earlier special laws: 'trimiterea se va socoti făcută la dispozițiile corespunzătoare din prezenta lege.'",
    "significance": "minor"
   },
   "a398122536e7": {
@@ -7446,7 +7446,7 @@
   },
   "8b084d2cf619": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "5afb3c21d000": {
@@ -7486,7 +7486,7 @@
   },
   "85c4c3be793c": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "135bf2b53032": {
@@ -7516,17 +7516,17 @@
   },
   "f4e5af4c1e84": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "33d28316ae69": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b8d4288bb755": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6e7ced9e51c3": {
@@ -7581,7 +7581,7 @@
   },
   "6d06d23edb31": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "27aa2a20b46d": {
@@ -7666,12 +7666,12 @@
   },
   "78ca4283b0db": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "05baff2e13fc": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "50e0df7b1474": {
@@ -7686,7 +7686,7 @@
   },
   "04b1ed6c65e3": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "686d7a60a860": {
@@ -7776,7 +7776,7 @@
   },
   "eb1210353abe": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "eefd8d8dbf62": {
@@ -7796,7 +7796,7 @@
   },
   "5416c02e97c8": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4adbf1ae7775": {
@@ -7821,12 +7821,12 @@
   },
   "160983816493": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "e009f0aef121": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "26d3a4741452": {
@@ -7846,17 +7846,17 @@
   },
   "6c25a8968749": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "730c4ab73e2d": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4d5394aa4721": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "99b32ffd2961": {
@@ -7896,37 +7896,37 @@
   },
   "4a3550a5dde3": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "4fa8e4cb9800": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "cd5acb876ab6": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "999b69c7ac08": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "81ac99503b12": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "ffff98210b4f": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "f721f8fabad4": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "91f746dbe4d7": {
@@ -7971,22 +7971,22 @@
   },
   "4cf742be22d4": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "57e2c6a227a1": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "36b8d3c27511": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b5504b2fd459": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "0a430ee18c57": {
@@ -8001,17 +8001,17 @@
   },
   "0a56bfb7888c": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "9a1980eff208": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "6411ddab08f5": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "d91be323ff21": {
@@ -8021,7 +8021,7 @@
   },
   "aa4cd2b6e982": {
    "verdict": "confirmed",
-   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul de procedură fiscală (Legea nr. 207/2015, Monitorul Oficial nr. 547 of 23 July 2015) art. 346 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "df47192039d6": {
@@ -8121,12 +8121,12 @@
   },
   "a365d6f8924d": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "873f63c2fc6b": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "9f287fecc2dc": {
@@ -8181,17 +8181,17 @@
   },
   "8327d17ce112": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "ce136410630c": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "39eece91ef8d": {
    "verdict": "confirmed",
-   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference. Codul fiscal (Legea nr. 227/2015, Monitorul Oficial nr. 688 of 10 September 2015) art. 502 alin. (2) redirects such references: 'Trimiterile făcute prin alte acte normative la Legea nr. 571/2003 privind Codul fiscal [...] se consideră a fi făcute la prezentul cod.'",
    "significance": "minor"
   },
   "b1247baf1bb6": {
