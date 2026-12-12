@@ -357,6 +357,22 @@ def build_search_catalog(year_from, year_to):
     return cat
 
 
+def act_repeal(ops):
+    """The act-level repeal that stands, or None. A repeal followed by a later
+    reinstatement ("REPUS IN VIGOARE") does not count."""
+    def when(op):
+        m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
+        return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
+    act = [o for o in ops if o["section"].lower() == "actul"]
+    rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
+    if not rep:
+        return None
+    last = max(rep, key=when)
+    back = [o for o in act if re.match(r"REPUS\s+IN\s+VIGOARE", o["op"])]
+    if back and max(when(o) for o in back) >= when(last):
+        return None
+    return last
+
 def fetch_full(idmap):
     """For every catalogued act with standing text: its operations table first; the page
     only if the act is not repealed (a repealed act is needed only as a citation target)."""
@@ -373,8 +389,7 @@ def fetch_full(idmap):
         try:
             fetch_ops(doc_id)
             ops = json.loads((OPS_DIR / (doc_id + ".json")).read_text(encoding="utf-8"))["ops"]
-            repealed = next((o for o in ops if o["section"].lower() == "actul"
-                             and re.match(r"ABROGAT\s+DE", o["op"])), None)
+            repealed = act_repeal(ops)
             if repealed:
                 stubs[doc_id] = {"tip": a["tip"], "nr": a["numar"], "year": str(a["year"]),
                                  "title": a["titlu"], "repealed_by": repealed["by"]}

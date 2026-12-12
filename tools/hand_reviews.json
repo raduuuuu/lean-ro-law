@@ -1,5 +1,5 @@
 {
- "note": "One review per finding, by an AI assistant (Claude). The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps (December 2026, full corpus) were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note; their notes follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. Single review: no independent re-check, and nothing was traced to the Monitorul Oficial.",
+ "note": "One review per finding, by an AI assistant (Claude). The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps (December 2026, full corpus) were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note; their notes follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. Single review: no independent re-check, and nothing was traced to the Monitorul Oficial. The citations of acts repealed in full are being reviewed in order of likely importance; for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it.",
  "reviews": {
   "666b0ee6a63b": {
    "verdict": "confirmed",
@@ -2455,6 +2455,1635 @@
    "verdict": "confirmed",
    "significance": "typo",
    "note": "The portal's consolidated text goes from art. 9 to art. 11 with no art. 10 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "6b9b2fa5480e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "16e41bcdc08f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "d6e7879d0a42": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "afbe3a63a5a3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "9cd2cc83b8a6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "e8b2eb4f4b90": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "3bf74698949d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "39ddac45f6a0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "eef612aa2cb8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The clause bars people convicted of 'offences under Legea nr. 656/2002'; read to the letter it does not name the money-laundering offences of the law that replaced it (Legea nr. 129/2019), and no clause redirecting such references was found in that law as the portal carries it.",
+   "significance": "substantive"
+  },
+  "9674aabd8921": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it.",
+   "significance": "substantive"
+  },
+  "78635096c505": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The sanction is set only by reference to art. 44 alin. (2) of the repealed law; no clause redirecting references was found in the law that replaced it.",
+   "significance": "substantive"
+  },
+  "8df795222e8e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. The way the contraventions are recorded and who applies the sanctions is defined only by reference to art. 185 of the repealed customs code.",
+   "significance": "substantive"
+  },
+  "f2ec092d20b5": {
+   "verdict": "not_an_error",
+   "note": "The clause lists the corruption offences of the current Penal Code and, deliberately, those of the old one (art. 254-257) for convictions under it."
+  },
+  "cb16272834de": {
+   "verdict": "false_positive",
+   "note": "'Codul penal' here is the current code (the text was aligned with it in 2014: art. 176 defines 'public'); the portal's link points to the repealed code of 1968."
+  },
+  "c06e766059df": {
+   "verdict": "false_positive",
+   "note": "'Codul penal' here is the current code (the text was aligned with it in 2014: art. 176 defines 'public'); the portal's link points to the repealed code of 1968."
+  },
+  "c0b6c2036fe3": {
+   "verdict": "not_an_error",
+   "note": "A pardon law of its time: it names the offences as the law then in force defined them. The reference is historical."
+  },
+  "2342aee055a3": {
+   "verdict": "not_an_error",
+   "note": "A pardon law of its time: it names the offences as the law then in force defined them. The reference is historical."
+  },
+  "e309756636e1": {
+   "verdict": "not_an_error",
+   "note": "A pardon law of its time: it names the offences as the law then in force defined them. The reference is historical."
+  },
+  "f182e322f07f": {
+   "verdict": "not_an_error",
+   "note": "A pardon law of its time: it names the offences as the law then in force defined them. The reference is historical."
+  },
+  "0c91ebf812e8": {
+   "verdict": "not_an_error",
+   "note": "A pardon law of its time: it names the offences as the law then in force defined them. The reference is historical."
+  },
+  "8e6b6d26732d": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "16e4aca2fcf9": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "366d792ecf90": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "3b95c9b0bb01": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "b5b428ba106d": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "a2d3edd77023": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "9f7345ce1c03": {
+   "verdict": "not_an_error",
+   "note": "An ordinance of 1996 that sanctions named persons under the law then in force; spent, and the reference is historical."
+  },
+  "8db5e7f3192e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 373/2004 was repealed in full by LEGE 35 13/03/2008. A one-off measure for the elections of 2007; spent.",
+   "significance": "minor"
+  },
+  "449c0cb72221": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The rule on how local council decisions are made public now sits in the Administrative Code.",
+   "significance": "minor"
+  },
+  "bd01a5b6eaaf": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The rule on how local council decisions are made public now sits in the Administrative Code.",
+   "significance": "minor"
+  },
+  "2cfd341c49de": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. The creditors' action against directors is tied to the opening of the procedure 'regulated by Legea nr. 64/1995', which was replaced twice since (Legea nr. 85/2006, Legea nr. 85/2014). The intent is clear.",
+   "significance": "minor"
+  },
+  "5ed5073583b5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The clause records under which law the insurance pool was set up; the insurance law was replaced.",
+   "significance": "minor"
+  },
+  "f6ab46018f17": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 238/2009 was repealed in full by LEGE 363 28/12/2018. The data-protection rules for these files are now in Legea nr. 363/2018.",
+   "significance": "minor"
+  },
+  "0d948642ef21": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "5a7d040d5055": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "9b85ea64097a": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "b7be3ea1a56d": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "f4771c3c98fb": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "9401c7c1f3ce": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "96a0915d6e73": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "cd061f47c067": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "d855f24caa4c": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "4794f23f687e": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "e7bacb070904": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "d105a722795a": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The act defines 'Codul de procedură fiscală' as the repealed OG nr. 92/2003 and relies on that definition throughout.",
+   "significance": "minor"
+  },
+  "0ea71d8b9ba3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "2bea73f82aad": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "4bc2eb6270d3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "819c742e193b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "7ec5ebd9ecb0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 15/1968 was repealed in full by LEGE 187 24/10/2012. Legea nr. 298/2008 was itself struck down by the Constitutional Court in 2009, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "88e779232f41": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "ddc6daa4cfca": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "14b654b2baee": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "6314f587e8a1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "c0c7463904b9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "4e1ac3ef1675": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "413efdf246cc": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The act defines income by reference to the old Fiscal Code.",
+   "significance": "minor"
+  },
+  "15616cce8db2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The clause only names the law under which the authority's staff act.",
+   "significance": "minor"
+  },
+  "344c14b136bf": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "b52531b532df": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "7f3c97797a0e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "9d24dedf18cb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "f24b18d6a0a8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "574c41ee8197": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. OUG nr. 91/2013 was itself struck down by the Constitutional Court in 2013 and replaced by Legea nr. 85/2014, though the portal still lists it as in force.",
+   "significance": "minor"
+  },
+  "1f69436ff0d9": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A condition tied to liability under art. 27 and 28 of the old fiscal procedure code.",
+   "significance": "minor"
+  },
+  "39d51efe4989": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. References to the bankruptcy law of 1995, replaced twice since.",
+   "significance": "minor"
+  },
+  "b7ec515edb92": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. References to the bankruptcy law of 1995, replaced twice since.",
+   "significance": "minor"
+  },
+  "9fbc4dcf071c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. References to the bankruptcy law of 1995, replaced twice since.",
+   "significance": "minor"
+  },
+  "6eb8acfd495c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. Local councils are told to act 'under Legea nr. 215/2001', now replaced by the Administrative Code.",
+   "significance": "minor"
+  },
+  "6416d5f47de1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 238/2009 was repealed in full by LEGE 363 28/12/2018. A condition and a derogation tied to art. 15 of a law repealed in the same year; the rule is now in Legea nr. 363/2018.",
+   "significance": "minor"
+  },
+  "7a1bc63a4840": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 238/2009 was repealed in full by LEGE 363 28/12/2018. A condition and a derogation tied to art. 15 of a law repealed in the same year; the rule is now in Legea nr. 363/2018.",
+   "significance": "minor"
+  },
+  "e5ff554ebd03": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 238/2009 was repealed in full by LEGE 363 28/12/2018. A condition and a derogation tied to art. 15 of a law repealed in the same year; the rule is now in Legea nr. 363/2018.",
+   "significance": "minor"
+  },
+  "f2bd0d0f412a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The pension contribution rules point to the pension law of 2000, replaced twice since.",
+   "significance": "minor"
+  },
+  "3baf497937bb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The pension contribution rules point to the pension law of 2000, replaced twice since.",
+   "significance": "minor"
+  },
+  "34f38f3b97a6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The pension contribution rules point to the pension law of 2000, replaced twice since.",
+   "significance": "minor"
+  },
+  "6fbe51788596": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 98/1994 was repealed in full by LEGE 254 14/12/2010. A transitional rule on when the old sanctions law does not apply.",
+   "significance": "minor"
+  },
+  "5fad7a2a3e17": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The data-protection law was replaced by the GDPR and Legea nr. 190/2018.",
+   "significance": "minor"
+  },
+  "9481f6386b2c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The data-protection law was replaced by the GDPR and Legea nr. 190/2018.",
+   "significance": "minor"
+  },
+  "c5bbe8f4a863": {
+   "verdict": "confirmed",
+   "note": "OG nr. 10/2004 was repealed in full by LEGE 85 25/06/2014. The bank-insolvency ordinance was absorbed into Legea nr. 85/2014.",
+   "significance": "minor"
+  },
+  "ed82362c093b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the new planning and construction code, which says that references to repealed provisions count as references to the code.",
+   "significance": "minor"
+  },
+  "8b1444f2f28e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 48/1992 was repealed in full by LEGE 504 11/07/2002. The audiovisual law of 1992 was replaced by Legea nr. 504/2002.",
+   "significance": "minor"
+  },
+  "def16f72769d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 73/1995 was repealed in full by LEGE 477 12/11/2003. A reference to the defence-preparation law of 1995, since replaced.",
+   "significance": "minor"
+  },
+  "8a720c37cb59": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. A list of offences for the prosecutor's competence that still names the old customs code.",
+   "significance": "minor"
+  },
+  "17f6a72546f9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e9ead61916a0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e5eaf8c7f67f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "f4b75d55e2f8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "d13ec0a58e65": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 121/2006 was repealed in full by LEGE 142 18/06/2018. Legea nr. 142/2018 art. 24 says that references to OUG nr. 121/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "8a2a18f8d483": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "16fc29ecd448": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "d206537414d0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "22136b91867e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "955a7fe2013b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "628faa9d1d20": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "230990b1be29": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "cf7550e65e61": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "c25a4f2b8608": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "3a098d6b6d20": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4b8807437d49": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "f4a7ed976273": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "ebbbdbfc5937": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "923ddbc9dfba": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "af6d186a3a6e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "fa6c95207d9f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "fdf79abae9de": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "43f02592075d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "6a802d6b6d70": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "39b9142dafd4": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5e04505fb876": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "a8943fddb10e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "72322a710262": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "b320f1854685": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 4/1953 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "fba1a10942a8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 4/1953 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "46af535564f9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "b930c7e8d678": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e844354fa4a9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "02d1272841cd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "9b2ff2137e90": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0aa95b313313": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "945691d0e686": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0ddc844d855a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e518426b21d9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4d2204e7f0f3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "641cb1a1562b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "84b6564375fe": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4d291002a7d6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "bfc0bb85c6fe": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "d4fd8adffc68": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "7ad52127379a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5220ae4846ce": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "49172f459ece": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "11c5b855ddb6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "83ff0bedbce0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "8a4fe3275f21": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "94503abaaab0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5d767145e76b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "98b9fddfe326": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "122e5d5404cb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4d1acede3b57": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4bfbb46cb152": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5cebf9c17679": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5a263a5ddf08": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 146/1997 was repealed in full by OUG 80 26/06/2013. OUG nr. 80/2013 art. 54 says that references to Legea nr. 146/1997 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "bfa5bb96054a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "7be820f20a5d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 105/1992 was repealed in full by LEGE 76 24/05/2012. Legea nr. 76/2012 art. 2 says that references to provisions repealed by it count as references to the new Code of Civil Procedure. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "34ba23063bb4": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0c03a7b016e4": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "7a9f99029035": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "14d6db33ffd1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0da4682ae365": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "9a1819c7f871": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "c11e4a7c94c2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "641622924384": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 350/2001 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0ea42241a40c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0ea81869df46": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "faa15625f86f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "586dff0e01ea": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "0c14fff507ce": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 105/1992 was repealed in full by LEGE 76 24/05/2012. Legea nr. 76/2012 art. 2 says that references to provisions repealed by it count as references to the new Code of Civil Procedure. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "79e910ae78e1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "69101d315254": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "53b5561c36c0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e98526eac1f9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "c3fdf9628b99": {
+   "verdict": "confirmed",
+   "note": "OG nr. 106/1999 was repealed in full by OUG 34 04/06/2014. OUG nr. 34/2014 art. 32 says that references to the ordinances it repealed count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "1250e6aa3ee6": {
+   "verdict": "confirmed",
+   "note": "OG nr. 106/1999 was repealed in full by OUG 34 04/06/2014. OUG nr. 34/2014 art. 32 says that references to the ordinances it repealed count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "f7148b9bf6ce": {
+   "verdict": "confirmed",
+   "note": "OG nr. 130/2000 was repealed in full by OUG 34 04/06/2014. OUG nr. 34/2014 art. 32 says that references to the ordinances it repealed count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5562e18bf914": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "20a7381aa20e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "c7c10beea1a0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "8f9561ccedfe": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "451e4c92ef96": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5719318156cb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "cb1590b45306": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1991 was repealed in full by COD 05/08/2026. Repealed in August 2026 by the planning and construction code (Legea nr. 169/2026), whose final provisions say that references to provisions it repealed count as references to the code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "ba6fb649e72e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "be980014727b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "4f58ef69c20f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "90ae32f29bd9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "694987bf1ef2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "37686d16ee32": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "eeffb248892f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "c2b363d648a9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "202f1d2890f8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "5a181491956b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "9735d7b7e5dd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "e33318365a88": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "536987c6fcf0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 105/1992 was repealed in full by LEGE 76 24/05/2012. Legea nr. 76/2012 art. 2 says that references to provisions repealed by it count as references to the new Code of Civil Procedure. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "824efc500003": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "493e10fc966c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 85/2006 was repealed in full by LEGE 85 25/06/2014. Legea nr. 85/2014 art. 340 says that references to Legea nr. 85/2006 count as references to it. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "fbd2d08987cb": {
+   "verdict": "false_positive",
+   "note": "Two separate lists under points 1 and 2 of the article, each lettered from a); the parser put both in one sequence."
+  },
+  "2c9d3c5b4d01": {
+   "verdict": "false_positive",
+   "note": "Two separate lists under points 1 and 2 of the article, each lettered from a); the parser put both in one sequence."
+  },
+  "3fa767e6b595": {
+   "verdict": "false_positive",
+   "note": "The sentence cites an ordinance (Ordonanța Guvernului) of this number, which is in force; the portal's link points to the emergency ordinance with the same number, which is repealed."
+  },
+  "abe76f44cadd": {
+   "verdict": "false_positive",
+   "note": "The sentence cites an ordinance (Ordonanța Guvernului) of this number, which is in force; the portal's link points to the emergency ordinance with the same number, which is repealed."
+  },
+  "83af4898240d": {
+   "verdict": "false_positive",
+   "note": "The sentence cites an ordinance (Ordonanța Guvernului) of this number, which is in force; the portal's link points to the emergency ordinance with the same number, which is repealed."
+  },
+  "aebd48a7d364": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
+   "significance": "substantive"
+  },
+  "bad901168090": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
+   "significance": "substantive"
+  },
+  "561d302d8ffd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. Loss or suspension of the duty-free licence is tied to offences 'regulated by Legea nr. 571/2003', the old Fiscal Code; read to the letter it does not name the offences of the code that replaced it.",
+   "significance": "substantive"
+  },
+  "7e8236819dde": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The extra sanctions the supervisor may apply are defined only as those of art. 39 alin. (3) lit. d) and e) of the repealed insurance law.",
+   "significance": "substantive"
+  },
+  "bb7aa7940281": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name.",
+   "significance": "substantive"
+  },
+  "e2f30d125b8a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. A ground for excluding a bidder is money laundering 'under art. 29 of Legea nr. 656/2002'; the offence is now defined by Legea nr. 129/2019, which the clause does not name.",
+   "significance": "substantive"
+  },
+  "04f68d8c26ab": {
+   "verdict": "not_an_error",
+   "note": "The law lists the historical acts under which political convictions were handed down; the reference to a repealed act is deliberate."
+  },
+  "a9ac7fc5857e": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it repeals, to take over what was set up under it; a transitional reference."
+  },
+  "8e0c376329d7": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it repeals, to take over what was set up under it; a transitional reference."
+  },
+  "37cfc2360879": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it repeals, to take over what was set up under it; a transitional reference."
+  },
+  "4f9852cfc8dd": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it repeals, to take over what was set up under it; a transitional reference."
+  },
+  "fb9a845e28d0": {
+   "verdict": "not_an_error",
+   "note": "The repealed law appears only inside the title of another act, in a measure for the winter of 2021-2022."
+  },
+  "7b63c0d543b8": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 68/2021 was repealed in full by ORD DE URGENTA 88 20/10/2023. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "e3ef5020a077": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 38/2020 was repealed in full by LEGE 214 05/07/2024. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "620771d5233e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 170/2016 was repealed in full by ORDONANTA 16 15/07/2022. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "309f4181fd04": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 170/2016 was repealed in full by ORDONANTA 16 15/07/2022. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "a1d9a057f4c2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 170/2016 was repealed in full by ORDONANTA 16 15/07/2022. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "96fa4526f61e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 170/2016 was repealed in full by ORDONANTA 16 15/07/2022. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f976dc8ada69": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "5411f29a8d45": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f6fa7d6502a5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "8da4951c4f4d": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "a46077f4356d": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "5d48d20d337e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 416/2001 was repealed in full by LEGE 196 31/10/2016. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "4a782d1a28ef": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 277/2010 was repealed in full by LEGE 196 31/10/2016. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "97f31e009d60": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 70/2011 was repealed in full by LEGE 226 16/09/2021. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "2295ee91beea": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 75/2005 was repealed in full by LEGE 198 04/07/2023. A one-off or time-limited measure; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "cb714acdc7d2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 195/2006 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1b6e9ce7dd63": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d581be0f0f5b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 393/2004 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "76c9cd8ff27a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 67/2004 was repealed in full by LEGE 115 19/05/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c121083d76ee": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 373/2004 was repealed in full by LEGE 35 13/03/2008. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0501d970be1d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d665d8cde683": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3ff9c0463576": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "fabf0d0e9495": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a4dd31f3f5f8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c8758c3054ee": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "42d33f199f04": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cae6655112f1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1b153301dd6c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ca9a4734a9ea": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2839d5deaace": {
+   "verdict": "confirmed",
+   "note": "OG nr. 32/1998 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a82ab7cc12b0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cd0d297f0966": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "56e9ac4f5a96": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e7c17b2e3023": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "dd377b510c9f": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5a7de9f6641f": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d0d0040932f0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1214aa3f96ba": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 38/2020 was repealed in full by LEGE 214 05/07/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "db7c5b8f3bff": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 38/2020 was repealed in full by LEGE 214 05/07/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5b14d71728d5": {
+   "verdict": "confirmed",
+   "note": "OG nr. 15/2002 was repealed in full by LEGE 226 14/07/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cf75f4ad6ab8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "01c65677d015": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 304/2003 was repealed in full by OUG 111 14/12/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3bd4e65b97b4": {
+   "verdict": "confirmed",
+   "note": "OG nr. 34/2002 was repealed in full by OUG 111 14/12/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3fda22188c31": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "89c7c6ccff58": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "59a1e47b9b60": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 136/1995 was repealed in full by ORD DE URGENTA 54 14/09/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "642c4248805e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "515f4073bec5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 42/1990 was repealed in full by LEGE 341 12/07/2004. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "aab4b325da97": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "283718263971": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 113/2009 was repealed in full by LEGE 209 08/11/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "097ac94981e5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "71bfb2982c99": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 152/2005 was repealed in full by LEGE 278 24/10/2013. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "30fc9153b391": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "da094b695533": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "43037c64b583": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ff9da49cac62": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ace853d03c12": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "822da8fe3023": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ea13e38cc1b1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0580bebeb03d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ea5079228620": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3aa02dabba02": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a712b95331bc": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "f7bb83520fdb": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "f22a14680ba4": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "48df6fbf88a4": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "aaf5e4a78a6f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 72/2002 was repealed in full by LEGE 32 16/01/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "60fdd4fc2368": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 103/2006 was repealed in full by LEGE 51 28/04/2025. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "dc851d8ecded": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 38/2020 was repealed in full by LEGE 214 05/07/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "dd250fe98cec": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 34/2017 was repealed in full by ORD DE URGENTA 4 12/02/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "02f3f439e3b6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 359/2004 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "bfbda5b71854": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e65c9094daa7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "bf436875c86e": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "17bd74e5a92f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d2a6f0eb8431": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "99f126306a79": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c1b676fe638b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "6f0bd19ae4cd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7b0bcf392387": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7df15604c0f6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2e493ab9c418": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c8c04cbd26b0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3e881c2102fb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5ae643efda44": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 90/2008 was repealed in full by LEGE 162 06/07/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "084c114dd3ce": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 90/2008 was repealed in full by LEGE 162 06/07/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ca88d874fff7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "121581bbd8cb": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "96bd8ed57e53": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 21/1924 was repealed in full by OG 26 30/01/2000. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cf3d7bf39d9c": {
+   "verdict": "confirmed",
+   "note": "OG nr. 48/1997 was repealed in full by LEGE 67 22/03/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "23072f372e55": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 32/1998 was repealed in full by OUG 52 29/03/2001. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1dcff76bcd40": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 69/1991 was repealed in full by LEGE 286 06/07/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ae8e6b8c9162": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 137/1995 was repealed in full by OUG 195 22/12/2005. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "089a48b4c22d": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 108/2001 was repealed in full by LEGE 37 11/03/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0d5ec7cf20a5": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 108/2001 was repealed in full by LEGE 37 11/03/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "97a25a8f04ce": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7e6c38b63f94": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7838a978b120": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "789b5185b038": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 393/2004 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1ff4ce6cb61b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 67/2004 was repealed in full by LEGE 115 19/05/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "19901a5f03c3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3b3c7de5fe6f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 34/2017 was repealed in full by ORD DE URGENTA 4 12/02/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1c004d43878d": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 221/2000 was repealed in full by LEGE 72 28/04/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2f2298fb286d": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 90/2008 was repealed in full by LEGE 162 06/07/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "100d7e872c0e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1646b76c1c9e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e8056c739011": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 103/2006 was repealed in full by LEGE 51 28/04/2025. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "527bd2ad02ef": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 103/2006 was repealed in full by LEGE 51 28/04/2025. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ac26f734e103": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/2000 was repealed in full by LEGE 236 05/10/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ba5bdc46d9e1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3af1f3a6974f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c5c87a030a79": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "bd3933b1a046": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8a81eaf13969": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cdeea8fa149c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e657796ff15e": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0c9158aa77a7": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "6de9ee90bf2d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 359/2004 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a2cfb2d808f1": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "73ffe230a57d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "928c1caeba35": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "223343da11cf": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "747dfefc0581": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0d65e41a1728": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d2089a5f7412": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ffc35e3509c7": {
+   "verdict": "confirmed",
+   "note": "OG nr. 85/2004 was repealed in full by ORD DE URGENTA 18 19/03/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "667495e9a43a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
   }
  }
 }

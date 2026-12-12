@@ -373,6 +373,22 @@ def parse_title(den_text, page_title):
     return tip, nr, year
 
 
+def act_repeal(ops):
+    """The act-level repeal that stands, or None. A repeal followed by a later
+    reinstatement ("REPUS IN VIGOARE") does not count."""
+    def when(op):
+        m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
+        return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
+    act = [o for o in ops if o["section"].lower() == "actul"]
+    rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
+    if not rep:
+        return None
+    last = max(rep, key=when)
+    back = [o for o in act if re.match(r"REPUS\s+IN\s+VIGOARE", o["op"])]
+    if back and max(when(o) for o in back) >= when(last):
+        return None
+    return last
+
 def parse_act(base):
     with gzip.open(DATA / "html" / (base + ".html.gz"), "rt", encoding="utf-8") as fh:
         page = fh.read()
@@ -402,9 +418,9 @@ def parse_act(base):
     if ops is None:
         status = "unknown"
     else:
-        for op in ops:
-            if op["section"].lower() == "actul" and re.match(r"ABROGAT\s+DE", op["op"]):
-                status, repealed_by = "repealed", op["by"]
+        rep = act_repeal(ops)
+        if rep:
+            status, repealed_by = "repealed", rep["by"]
     ap.preamble["text"] = clean(ap.preamble["text"])
     carries = None
     if not ap.articles and ap.refs:

@@ -13339,16 +13339,14 @@
   "year": "1999"
  },
  "189": {
-  "alias_of": "46045",
-  "articles": 0,
+  "articles": 10,
   "carries": null,
-  "form": "189",
+  "form": "316778",
   "nr": "2",
-  "repealed_by": "LEGE 2 18/04/1989",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "LEGE",
-  "title": "﻿ LEGE nr. 2 din 16 februarie 1968 privind organizarea administrativă a teritoriului Republicii Socialiste România*) EMITENT: MAREA ADUNARE NAŢIONALĂ PUBLICAT Î",
+  "title": "LEGE nr. 2 din 16 februarie 1968 (**republicată**) privind organizarea administrativă a teritoriului României",
   "year": "1968"
  },
  "18903": {
@@ -13485,19 +13483,6 @@
   "tip": "LEGE",
   "title": "LEGE nr. 59 din 1 mai 1934 asupra CECULUI",
   "year": "1934"
- },
- "190": {
-  "alias_of": "46045",
-  "articles": 0,
-  "carries": null,
-  "form": "190",
-  "nr": "2",
-  "repealed_by": "LEGE 2 18/04/1989",
-  "status": "repealed",
-  "stub": true,
-  "tip": "LEGE",
-  "title": "﻿ LEGE nr. 2 din 16 februarie 1968 *** Republicată privind organizarea administrativă a teritoriului Republicii Socialiste România EMITENT: MAREA ADUNARE NAŢION",
-  "year": "1968"
  },
  "190016": {
   "articles": 1,
@@ -17762,19 +17747,6 @@
   "title": "ORDONANTA nr. 12 din 17 august 1992",
   "year": "1992"
  },
- "21410": {
-  "alias_of": "2364",
-  "articles": 0,
-  "carries": null,
-  "form": "21410",
-  "nr": "94",
-  "repealed_by": "OUG 43 14/06/2006",
-  "status": "repealed",
-  "stub": true,
-  "tip": "LEGE",
-  "title": "﻿ LEGE nr. 94 din 8 septembrie 1992 (*republicată*) privind organizarea şi funcţionarea Curţii de Conturi EMITENT: PARLAMENTUL PUBLICAT ÎN: MONITORUL OFICIAL nr",
-  "year": "1992"
- },
  "214122": {
   "articles": 9,
   "carries": null,
@@ -21970,8 +21942,8 @@
   "carries": null,
   "form": "269783",
   "nr": "94",
-  "repealed_by": "OUG 43 14/06/2006",
-  "status": "repealed",
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "LEGE",
   "title": "LEGE nr. 94 din 8 septembrie 1992 (**republicată**) privind organizarea și funcționarea Curții de Conturi**)",
   "year": "1992"
@@ -29619,15 +29591,14 @@
   "year": "2001"
  },
  "29184": {
-  "articles": 0,
+  "articles": 4,
   "carries": null,
-  "form": "29184",
+  "form": "149438",
   "nr": "88",
-  "repealed_by": "OUG 101 06/12/2006",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "OUG",
-  "title": "﻿ ORDONANŢA DE URGENTA nr. 88 din 14 iunie 2001 privind înfiinţarea Oficiului Participaţiilor Statului şi Privatizării în Industrie EMITENT: GUVERNUL PUBLICAT Î",
+  "title": "ORDONANŢĂ DE URGENŢĂ nr. 88 din 14 iunie 2001 (*actualizată*)",
   "year": "2001"
  },
  "292": {
@@ -33159,15 +33130,14 @@
   "year": "2001"
  },
  "3217": {
-  "articles": 0,
+  "articles": 27,
   "carries": null,
-  "form": "3217",
+  "form": "140002",
   "nr": "66",
-  "repealed_by": "OUG 49 22/04/1999",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "LEGE",
-  "title": "﻿ LEGE nr. 66 din 7 octombrie 1993 legea contractului de management EMITENT: Parlamentul României PUBLICAT ÎN: MONITORUL OFICIAL nr. 244 din 13 octombrie 1993",
+  "title": "LEGE Nr. 66 din 7 octombrie 1993 (*actualizată*)",
   "year": "1993"
  },
  "32190": {
@@ -35638,15 +35608,14 @@
   "year": "2002"
  },
  "36756": {
-  "articles": 0,
+  "articles": 2,
   "carries": null,
-  "form": "36756",
+  "form": "149641",
   "nr": "399",
-  "repealed_by": "OUG 101 06/12/2006",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "LEGE",
-  "title": "﻿ LEGE nr. 399 din 14 iunie 2002 pentru asigurarea condiţiilor de finanţare a organizării şi funcţionarii activităţilor legate de privatizările derulate prin Of",
+  "title": "LEGE nr. 399 din 14 iunie 2002 (*actualizată*)",
   "year": "2002"
  },
  "36778": {
@@ -36566,15 +36535,14 @@
   "year": "2002"
  },
  "38378": {
-  "articles": 0,
+  "articles": 19,
   "carries": null,
-  "form": "38378",
+  "form": "153243",
   "nr": "104",
-  "repealed_by": "OUG 48 28/06/2006",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "OUG",
-  "title": "﻿ ORDONANŢA DE URGENTA nr. 104 din 5 septembrie 2002 privind regimul vamal al mărfurilor comercializate în regim duty-free EMITENT: GUVERNUL PUBLICAT ÎN: MONITO",
+  "title": "ORDONANŢĂ DE URGENŢĂ nr. 104 din 5 septembrie 2002 (*actualizată*)",
   "year": "2002"
  },
  "3838": {
@@ -39863,18 +39831,6 @@
   "tip": "LEGE",
   "title": "LEGE nr. 982 din 4 iulie 1865",
   "year": "1865"
- },
- "46045": {
-  "articles": 0,
-  "carries": null,
-  "form": "46045",
-  "nr": "2",
-  "repealed_by": "LEGE 2 18/04/1989",
-  "status": "repealed",
-  "stub": true,
-  "tip": "LEGE",
-  "title": "﻿ LEGE nr. 2 din 16 februarie 1968 (*republicată*) privind organizarea administrativă a teritoriului Republicii Socialiste România EMITENT: MAREA ADUNARE NAŢION",
-  "year": "1968"
  },
  "46064": {
   "articles": 0,
@@ -44857,15 +44813,14 @@
   "year": "2005"
  },
  "62431": {
-  "articles": 0,
+  "articles": 17,
   "carries": null,
-  "form": "62431",
+  "form": "226248",
   "nr": "49",
-  "repealed_by": "OUG 3 11/02/2009",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "OUG",
-  "title": "﻿ ORDONANŢĂ DE URGENŢĂ nr. 49 din 1 iunie 2005 privind stabilirea unor măsuri de reorganizare în cadrul administraţiei publice centrale EMITENT: GUVERNUL PUBLIC",
+  "title": "ORDONANȚĂ DE URGENȚĂ nr. 49 din 1 iunie 2005 privind stabilirea unor măsuri de reorganizare în cadrul administrației publice centrale",
   "year": "2005"
  },
  "62540": {
@@ -49115,15 +49070,14 @@
   "year": "2007"
  },
  "8112": {
-  "articles": 0,
+  "articles": 17,
   "carries": null,
-  "form": "8112",
+  "form": "155185",
   "nr": "31",
-  "repealed_by": "OUG 23 25/03/1999",
-  "status": "repealed",
-  "stub": true,
+  "repealed_by": null,
+  "status": "inForce",
   "tip": "LEGE",
-  "title": "﻿ LEGE nr. 31 din 6 mai 1996 privind regimul monopolului de stat EMITENT: PARLAMENTUL PUBLICAT ÎN: MONITORUL OFICIAL NR. 96 din 13 mai 1996",
+  "title": "LEGE nr. 31 din 6 mai 1996 (*actualizată*)",
   "year": "1996"
  },
  "81172": {

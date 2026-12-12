@@ -1,40 +1,40 @@
 {
- "acts": 3508,
- "acts_in_force": 3498,
- "articles": 78634,
- "refs_proved": 73733,
- "findings": 1728,
+ "acts": 3515,
+ "acts_in_force": 3506,
+ "articles": 78730,
+ "refs_proved": 73789,
+ "findings": 1721,
  "by_verdict": {
-  "confirmed": 462,
-  "false_positive": 13,
-  "not_an_error": 10,
-  "unreviewed": 1243
+  "confirmed": 767,
+  "false_positive": 20,
+  "not_an_error": 29,
+  "unreviewed": 905
  },
  "by_kind": {
   "danglingRef": 61,
-  "duplicateNum": 50,
+  "duplicateNum": 52,
   "numberingGap": 19,
-  "refToInactive": 1598
+  "refToInactive": 1589
  },
  "confirmed_by_significance": {
-  "minor": 363,
-  "substantive": 43,
+  "minor": 650,
+  "substantive": 61,
   "typo": 56
  },
  "citations": {
-  "citations_seen": 118118,
-  "targets_checked": 76052,
-  "citations_skipped_other_act_unlinked": 786,
-  "articles_skipped_transitional": 3886,
-  "citations_outside_corpus": 16740,
-  "citations_without_article": 20526,
+  "citations_seen": 118202,
+  "targets_checked": 76108,
+  "citations_skipped_other_act_unlinked": 787,
+  "articles_skipped_transitional": 3890,
+  "citations_outside_corpus": 16744,
+  "citations_without_article": 20560,
   "citations_relative_without_context": 2402,
-  "citations_skipped_old_law_sentence": 5303,
-  "articles_skipped_amending": 3898,
+  "citations_skipped_old_law_sentence": 5304,
+  "articles_skipped_amending": 3906,
   "targets_not_decidable": 615,
   "citations_to_superseded_republication": 178,
   "targets_in_act_carried_in_part": 2,
-  "acts_skipped_not_in_force": 9,
+  "acts_skipped_not_in_force": 8,
   "acts_with_restarting_numbers": 6,
   "citations_into_act_with_restarting_numbers": 7,
   "targets_in_article_dropped_by_portal": 1

@@ -56,50 +56,50 @@ def faults : List Fault := [
   { kind := .refToInactive, act := "78079", dstAct := "83989", site := "OUG nr. 128/2006 art. 1 alin. (6)", quote := "(6) Eventualele diferenţe din control, stabilite ca urmare a activităţii de inspecţie fiscală ulterior punerii în aplicare a măsurilor prevăzute la alin. (1)-(3), vor fi achitate conform Ordonanţei Gu", detail := "Cites OG nr. 92/2003, which the portal records as repealed in full (by LEGE 207 20/07/2015).",
     evidence := .repealedAct "83989" RoLaw.catalog },
   -- F1126
-  { kind := .refToInactive, act := "103010", dstAct := "36756", site := "OUG nr. 13/2009 art. 1 alin. (1)", quote := "(1) Suma de 8.197 mii lei, constituită ca disponibil în conformitate cu prevederile Legii nr. 399/2002 pentru asigurarea condiţiilor de finanţare a organizării şi funcţionării activităţilor legate de ", detail := "Cites Legea nr. 399/2002, which the portal records as repealed in full (by OUG 101 06/12/2006).",
-    evidence := .repealedAct "36756" RoLaw.catalog },
-  -- F1127
   { kind := .refToInactive, act := "116660", dstAct := "21690", site := "OUG nr. 13/2010 art. 5 alin. (4)", quote := "(4) Pentru stabilirea şi calculul drepturilor prevăzute de Legea nr. 19/2000 privind sistemul public de pensii şi alte drepturi de asigurări sociale, cu modificările şi completările ulterioare, se uti", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1128
+  -- F1127
   { kind := .refToInactive, act := "39222", dstAct := "36971", site := "OUG nr. 132/2002 art. 1", quote := "Termenul de aplicare a Ordonanței de urgenta a Guvernului nr. 95/2002 privind industria de apărare, publicată în Monitorul Oficial al României, Partea I, nr. 463 din 28 iunie 2002, se prorogă până la ", detail := "Cites OUG nr. 95/2002, which the portal records as repealed in full (by ORD DE URGENTA 47 30/06/2017).",
     evidence := .repealedAct "36971" RoLaw.catalog },
-  -- F1129
+  -- F1128
   { kind := .refToInactive, act := "249345", dstAct := "215973", site := "OUG nr. 132/2021 art. 8 alin. (1)", quote := "Pentru perioada rămasă din sezonul rece 1 noiembrie 2021-31 martie 2022, majorările prevăzute de Ordonanța de urgență a Guvernului nr. 125/2021 pentru modificarea și completarea Legii nr. 127/2019 pri", detail := "Cites Legea nr. 127/2019, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
     evidence := .repealedAct "215973" RoLaw.catalog },
-  -- F1130
+  -- F1129
   { kind := .refToInactive, act := "249731", dstAct := "18637", site := "OUG nr. 133/2021 art. 30 alin. (2)", quote := "Prin derogare de la prevederile Ordonanței Guvernului nr. 119/1999 privind controlul intern/managerial și controlul financiar preventiv, republicată, cu modificările și completările ulterioare, contro", detail := "Cites OUG nr. 119/1999, which the portal records as repealed in full (by LEGE 95 14/04/2006).",
     evidence := .repealedAct "18637" RoLaw.catalog },
-  -- F1131
+  -- F1130
   { kind := .refToInactive, act := "24298", dstAct := "18829", site := "OUG nr. 136/2000 art. 1", quote := "Sumele reprezentând plăţile compensatorii prevăzute la art. 7, 8 şi 11 din Ordonanţa Guvernului nr. 7/1998, la art. 6 şi 7 din Ordonanţa de urgenta a Guvernului nr. 100/1999, precum şi ajutoarele prev", detail := "Cites 'art. 32 alin. (1) din ': art. 32 of Legea nr. 138/1999 is repealed.",
     evidence := .inactiveSub RoLaw.Acts.A18829.a_32 "" },
-  -- F1132
+  -- F1131
   { kind := .refToInactive, act := "24298", dstAct := "19109", site := "OUG nr. 136/2000 art. 2", quote := "Baremul lunar de impozitare este cel prevăzut de Ordonanţa Guvernului nr. 73/1999 privind impozitul pe venit.", detail := "Cites OG nr. 73/1999, which the portal records as repealed in full (by LEGE 493 11/07/2002).",
     evidence := .repealedAct "19109" RoLaw.catalog },
-  -- F1133
+  -- F1132
   { kind := .refToInactive, act := "39345", dstAct := "46244", site := "OUG nr. 136/2002 art. 2 alin. (2)", quote := "(2) Prin derogare de la prevederile art. 16 alin. (2) din Legea nr. 345/2002*) privind taxa pe valoarea adăugată, pentru livrarea imobilelor prevăzute la art. 1 exigibilitatea taxei pe valoarea adăuga", detail := "Cites Legea nr. 345/2002, which the portal records as repealed in full (by LEGE 571 22/12/2003).",
     evidence := .repealedAct "46244" RoLaw.catalog },
-  -- F1134
+  -- F1133
   { kind := .refToInactive, act := "87424", dstAct := "48697", site := "OUG nr. 136/2007 art. 2 alin. (1)", quote := "(1) În cazul nerestituirii împrumutului prevăzut la art. 1, societăţile comerciale vor suporta, pentru primele 30 de zile, penalităţi de întârziere de 1% din valoarea produsului prevăzută în contractu", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1135
+  -- F1134
   { kind := .refToInactive, act := "98694", dstAct := "89262", site := "OUG nr. 136/2008 art. 1 lit. a)", quote := "a) 266,026 lei pentru funcţia prevăzută la art. 1 alin. (1) lit. a) din Ordonanţa Guvernului nr. 15/2008 privind creşterile salariale ce se vor acorda în anul 2008 personalului din învăţământ, aprobat", detail := "Cites OG nr. 15/2008, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
     evidence := .repealedAct "89262" RoLaw.catalog },
-  -- F1136
+  -- F1135
   { kind := .refToInactive, act := "98694", dstAct := "89262", site := "OUG nr. 136/2008 art. 1 lit. b)", quote := "b) 299,933 lei pentru funcţiile didactice prevăzute la art. 1 alin. (1) lit. c) din Ordonanţa Guvernului nr. 15/2008, aprobată cu modificări prin Legea nr. 221/2008.", detail := "Cites OG nr. 15/2008, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
     evidence := .repealedAct "89262" RoLaw.catalog },
-  -- F1137
+  -- F1136
   { kind := .refToInactive, act := "98694", dstAct := "89262", site := "OUG nr. 136/2008 art. 2", quote := "Valoarea coeficientului de multiplicare 1,000 a salariilor personalului didactic din învăţământ, stabilită prin Legea nr. 221/2008 pentru aprobarea Ordonanţei Guvernului nr. 15/2008 privind creşterile", detail := "Cites OG nr. 15/2008, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
     evidence := .repealedAct "89262" RoLaw.catalog },
-  -- F1138
+  -- F1137
   { kind := .refToInactive, act := "19325", dstAct := "8400", site := "OUG nr. 138/1999 art. 1 alin. (3)", quote := "(3) În vederea asigurării acoperirii cheltuielilor, fiecare unitate de învăţământ preuniversitar de stat va întocmi anual buget de venituri şi cheltuieli, care se aproba şi se executa potrivit prevede", detail := "Cites Legea nr. 72/1996, which the portal records as repealed in full (by LEGE 500 11/07/2002).",
     evidence := .repealedAct "8400" RoLaw.catalog },
-  -- F1139
+  -- F1138
   { kind := .refToInactive, act := "31926", dstAct := "21438", site := "OUG nr. 139/2001 art. 1", quote := "Prin derogare de la prevederile Ordonanţei de urgenta a Guvernului nr. 17/2000 privind taxa pe valoarea adăugată, cu modificările ulterioare, obligaţiile datorate bugetului de stat, înregistrate la da", detail := "Cites OUG nr. 17/2000, which the portal records as repealed in full (by LEGE 345 01/06/2002).",
     evidence := .repealedAct "21438" RoLaw.catalog },
-  -- F1140
+  -- F1139
   { kind := .refToInactive, act := "89887", dstAct := "41969", site := "OUG nr. 14/2008 art. 1 alin. (1)", quote := "(1) Se constituie Fondul social pentru acordarea unui ajutor suplimentar familiilor şi persoanelor singure care utilizează gaze naturale pentru încălzirea locuinţei şi sunt beneficiare ale ajutorului ", detail := "Cites OUG nr. 5/2003, which the portal records as repealed in full (by OUG 70 31/08/2011).",
-    evidence := .repealedAct "41969" RoLaw.catalog }
+    evidence := .repealedAct "41969" RoLaw.catalog },
+  -- F1140
+  { kind := .refToInactive, act := "89887", dstAct := "48697", site := "OUG nr. 14/2008 art. 2 alin. (3)", quote := "(3) Sumele prevăzute la alin. (1) sunt cheltuieli cu deductibilitate limitată pentru respectivele societăţi, prin derogare de la prevederile art. 21 alin. (4) lit. p) din Legea nr. 571/2003 privind Co", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
+    evidence := .repealedAct "48697" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

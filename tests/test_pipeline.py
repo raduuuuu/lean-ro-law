@@ -104,3 +104,14 @@ def test_article_part_of_a_link_that_names_the_act():
     assert article_part("art. 58 li se aplică dispozițiile Ordonanței Guvernului nr. 2/2001") == ""
     assert article_part("art. 25-27 din respectiva lege, precum și cele ale Legii nr. 11/1991") == ""
     assert article_part("art. 7 alin. (1)") == "art. 7 alin. (1)"
+
+
+def test_repeal_followed_by_reinstatement_does_not_count():
+    from parse_html import act_repeal
+    rep = {"section": "Actul", "op": "ABROGAT DE", "by": "OUG 43 14/06/2006"}
+    back = {"section": "Actul", "op": "REPUS IN VIGOARE", "by": "DECIZIE 544 28/06/2006"}
+    later = {"section": "Actul", "op": "ABROGAT DE", "by": "LEGE 85 25/06/2014"}
+    assert act_repeal([rep]) is rep
+    assert act_repeal([rep, back]) is None
+    assert act_repeal([rep, back, later]) is later
+    assert act_repeal([{"section": "ART. 1", "op": "ABROGAT DE", "by": "LEGE 1 01/01/2000"}]) is None

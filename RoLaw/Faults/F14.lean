@@ -11,35 +11,35 @@ namespace RoLaw.Faults.F14
 
 def faults : List Fault := [
   -- F0421
+  { kind := .refToInactive, act := "124540", dstAct := "79638", site := "Legea nr. 255/2010 art. 5 alin. (2)", quote := "Documentația tehnico-economică aferentă lucrărilor prevăzute de prezenta lege se elaborează și se aprobă în condițiile Legii nr. 500/2002 privind finanțele publice, cu modificările și completările ult", detail := "Cites Legea nr. 215/2001, which the portal records as repealed in full (by ORD DE URGENTA 57 03/07/2019).",
+    evidence := .repealedAct "79638" RoLaw.catalog },
+  -- F0422
   { kind := .refToInactive, act := "35", dstAct := "29", site := "Legea nr. 260/1945 art. 34", quote := "Ridicarea măsurilor de asigurare şi anularea actelor de urmărire, precum şi rezilierea contractelor de închiriere se vor face pe cale de ordonanţa, data potrivit art. 67 din legea Nr. 394 din 23 Iunie", detail := "Cites Legea nr. 394/1943, which the portal records as repealed in full (by LEGE 18 12/02/1948).",
     evidence := .repealedAct "29" RoLaw.catalog },
-  -- F0422
+  -- F0423
   { kind := .refToInactive, act := "99019", dstAct := "21754", site := "Legea nr. 260/2008 art. 24 alin. (1)", quote := "În vederea gestionării asigurării obligatorii împotriva dezastrelor naturale a locuințelor se constituie societatea de asigurare/reasigurare, denumită PAID, potrivit dispozițiilor Legii nr. 32/2000, c", detail := "Cites Legea nr. 32/2000, which the portal records as repealed in full (by LEGE 236 05/10/2018).",
     evidence := .repealedAct "21754" RoLaw.catalog },
-  -- F0423
+  -- F0424
   { kind := .refToInactive, act := "83945", dstAct := "793", site := "Legea nr. 262/2007 art. II alin. (1)", quote := "Prin excepţie, punerea în executare a hotărârilor definitive şi irevocabile pronunţate în temeiul Legii nr. 29/1990 şi neexecutate la data intrării în vigoare a Legii nr. 554/2004 se face în conformit", detail := "Cites Legea nr. 29/1990, which the portal records as repealed in full (by LEGE 554 02/12/2004).",
     evidence := .repealedAct "793" RoLaw.catalog },
-  -- F0424
+  -- F0425
   { kind := .refToInactive, act := "275016", dstAct := "155917", site := "Legea nr. 266/2023 art. 8 alin. (1) lit. f)", quote := "autorităților competente române care au acces la bazele de date ale Interpol privind documentele de călătorie, potrivit Ordonanței de urgență a Guvernului nr. 103/2006 privind unele măsuri pentru faci", detail := "Cites OUG nr. 103/2006, which the portal records as repealed in full (by LEGE 51 28/04/2025).",
     evidence := .repealedAct "155917" RoLaw.catalog },
-  -- F0425
+  -- F0426
   { kind := .refToInactive, act := "28841", dstAct := "32908", site := "Legea nr. 268/2001 art. 21^1 alin. (4)", quote := "Prevederile alin. (1) și (2) se aplică și în cazul bunurilor prevăzute de Ordonanța de urgență a Guvernului nr. 168/2001privind punerea în valoare a construcțiilor zootehnice dezafectate, destinate cr", detail := "Cites OUG nr. 168/2001, which the portal records as repealed in full (by LEGE 281 24/12/2010).",
     evidence := .repealedAct "32908" RoLaw.catalog },
-  -- F0426
+  -- F0427
   { kind := .refToInactive, act := "28841", dstAct := "71663", site := "Legea nr. 268/2001 art. 21^4", quote := "Autoritatea Națională pentru Administrarea Domeniilor Statului, Pescuit și Acvacultură va concesiona prin atribuire directă bunurile imobile - clădiri și terenuri aferente - proprietate privată a stat", detail := "Cites OUG nr. 34/2006, which the portal records as repealed in full (by LEGE 98 19/05/2016).",
     evidence := .repealedAct "71663" RoLaw.catalog },
-  -- F0427
+  -- F0428
   { kind := .refToInactive, act := "125284", dstAct := "32733", site := "Legea nr. 271/2010 art. 44 alin. (1)", quote := "(1) Drepturile persoanei vizate în contextul prelucrării datelor cu caracter personal în SNIV sau VIS se exercită potrivit prevederilor Legii nr. 677/2001 pentru protecţia persoanelor cu privire la pr", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
     evidence := .repealedAct "32733" RoLaw.catalog },
-  -- F0428
+  -- F0429
   { kind := .refToInactive, act := "125284", dstAct := "32733", site := "Legea nr. 271/2010 art. 44 alin. (2)", quote := "(2) Prin derogare de la prevederile Legii nr. 677/2001, cu modificările şi completările ulterioare, cererile care privesc exercitarea drepturilor persoanei vizate în contextul prelucrării datelor cu c", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
     evidence := .repealedAct "32733" RoLaw.catalog },
-  -- F0429
+  -- F0430
   { kind := .refToInactive, act := "52909", dstAct := "125150", site := "Legea nr. 272/2004 art. 129 alin. (7)", quote := "Cuantumul limitelor minime de cheltuieli stabilite în condițiile alin. (5) și cuantumul alocației de hrană stabilit în condițiile alin. (6) sunt aplicabile și în cazul copiilor și tinerilor cu cerințe", detail := "Cites 'art. 51 alin. (2) din ': art. 51 of Legea nr. 1/2011 is repealed (since 2023-09-03).",
     evidence := .inactiveSub RoLaw.Acts.A125150.a_51 "" },
-  -- F0430
-  { kind := .refToInactive, act := "73527", dstAct := "2364", site := "Legea nr. 273/2006 art. 49 alin. (15)", quote := "Curtea de Conturi, potrivit prevederilor art. 21 și 22 din Legea nr. 94/1992 privind organizarea și funcționarea Curții de Conturi, republicată, efectuează audit la unitățile/subdiviziunile administra", detail := "Cites Legea nr. 94/1992, which the portal records as repealed in full (by OUG 43 14/06/2006).",
-    evidence := .repealedAct "2364" RoLaw.catalog },
   -- F0431
   { kind := .refToInactive, act := "152286", dstAct := "156810", site := "Legea nr. 278/2013 art. 11 lit. d)", quote := "se previne generarea deșeurilor, potrivit prevederilor Legii nr. 211/2011, ale Ordonanței de urgență a Guvernului nr. 195/2005 privind protecția mediului, aprobată cu modificări și completări prin Leg", detail := "Cites Legea nr. 211/2011, which the portal records as repealed in full (by ORD DE URGENTA 92 19/08/2021).",
     evidence := .repealedAct "156810" RoLaw.catalog },
