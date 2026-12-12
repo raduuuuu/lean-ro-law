@@ -4084,6 +4084,904 @@
    "verdict": "confirmed",
    "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
+  },
+  "ca6ae0ad68eb": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "d89a168a176c": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "5b009ec81a81": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "a1334a545349": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "dd1ef852f62c": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "db6258c2dbf9": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "d0b2d266ab39": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "3f0757c2e628": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "e8ec0f3f4661": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "a8a0e5354707": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "ae97d587b037": {
+   "verdict": "not_an_error",
+   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
+  },
+  "66b0a208bfe1": {
+   "verdict": "not_an_error",
+   "note": "A definition: the law says what it means by 'the Penal Code of 1969'. The reference to the repealed code is deliberate."
+  },
+  "b2013599a019": {
+   "verdict": "not_an_error",
+   "note": "An amending article: it names the act it amends as it stood then. The amendments were absorbed and the act was later replaced."
+  },
+  "1006791576b1": {
+   "verdict": "not_an_error",
+   "note": "An amending article: it names the act it amends as it stood then. The amendments were absorbed and the act was later replaced."
+  },
+  "533b269a9df0": {
+   "verdict": "not_an_error",
+   "note": "A definition that lists the laws under which companies were set up in the past; the reference to repealed laws is deliberate."
+  },
+  "10406d3fb53b": {
+   "verdict": "not_an_error",
+   "note": "A definition that lists the laws under which companies were set up in the past; the reference to repealed laws is deliberate."
+  },
+  "cbf8bb76e2ff": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 26/1990 was repealed in full by LEGE 265 22/07/2022. The consequence of a breach is set only by reference to art. 44 and 46 of the repealed trade-register law; no clause redirecting references was found in the law that replaced it.",
+   "significance": "substantive"
+  },
+  "f273325f1fd6": {
+   "verdict": "not_an_error",
+   "note": "An instruction to republish the two laws as amended; it names the trade-register law as it stood in 2006."
+  },
+  "f14764826814": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "d2ba01cf4772": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "d3c7746a341a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "ba59d1174b52": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "ba722bb6ca90": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "fe8ec9511899": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "64376989a904": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "0ee0b5fee07a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "159c6c18ac99": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "4a7d523abe7b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "03bdd5ea460c": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "9fb3c8599d30": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "fedb9ae63764": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 79/2001 was repealed in full by OUG 79 18/06/2008. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "b8bf62b30d0f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 81/1999 was repealed in full by LEGE 313 28/06/2004. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "d72360e2d6de": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 313/2004 was repealed in full by OUG 64 27/06/2007. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "0e87c6dab220": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "5362a148e5ca": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "66f21388cefb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "56207df564e9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "4e701002f114": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "07f63745f582": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 123/2003 was repealed in full by LEGE 330 05/11/2009. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f9142c807d10": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 50/1996 was repealed in full by OG 8 24/01/2007. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "baa6ad6d7e57": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "0d578047ae41": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "0828bd90eee5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "3ffd0b9dbd07": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "e5bd986cba6e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "24c0bb4ea120": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f94d5d7b88cb": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 123/2003 was repealed in full by LEGE 330 05/11/2009. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "a49db5f4509b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "db94f794b2c8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "e27529438d7b": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f20cf632e2ae": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "836037ca6af0": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "6427c08c4c34": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "c5c626add115": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "f6c65f925ab3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "3fe232cd2a51": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "3b23ee6f6e2f": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "1965cc9e3e26": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "a9b228e8fd7f": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "44a374469ed9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 198/2004 was repealed in full by LEGE 255 14/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "cbcbba0e360f": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 177/2002 was repealed in full by OUG 27 29/03/2006. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "35c4c26f0330": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "b684793ca60f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "7f3ea23e4287": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 5/2003 was repealed in full by OUG 70 31/08/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "831475f52f82": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 5/2003 was repealed in full by OUG 70 31/08/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "35cfa30fde0a": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 5/2003 was repealed in full by OUG 70 31/08/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "40025bacf182": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 5/2003 was repealed in full by OUG 70 31/08/2011. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "fc5feb1dee15": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 416/2001 was repealed in full by LEGE 196 31/10/2016. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "2c5bc488652e": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "1ec790c96eaf": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "eb08296104c8": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "4600b837b565": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "11499872b905": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. A one-off or time-limited measure (a pay, pension or budget rule for a given year, or a single operation); the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "b6f24b046a66": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 31/2006 was repealed in full by LEGE 158 27/07/2020. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7cb9c00a6b87": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 113/2009 was repealed in full by LEGE 209 08/11/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c843665d520c": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1cc5026dbd0b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "154d0d7b2da4": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 503/2004 was repealed in full by LEGE 17 12/01/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8a54d84e7948": {
+   "verdict": "confirmed",
+   "note": "OG nr. 10/2004 was repealed in full by LEGE 85 25/06/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5d262e084cc3": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 230/2007 was repealed in full by LEGE 196 20/07/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c9f3dadbdc8b": {
+   "verdict": "confirmed",
+   "note": "OG nr. 16/2002 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ee36e4f6aee2": {
+   "verdict": "confirmed",
+   "note": "OG nr. 9/1992 was repealed in full by LEGE 226 05/06/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5d23097a95df": {
+   "verdict": "confirmed",
+   "note": "OG nr. 9/1992 was repealed in full by LEGE 226 05/06/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "f8041ed340b8": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0645b8a44be3": {
+   "verdict": "confirmed",
+   "note": "OG nr. 92/2003 was repealed in full by LEGE 207 20/07/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7def798beaa0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ffe10aaa6f5d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "855dbb800744": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 62/2011 was repealed in full by LEGE 367 19/12/2022. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "147ffe03c38f": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3709a8d020cc": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "9ba5189dccf9": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8a6b20c12cf7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "270c24c8dbfc": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "9a2e3d3cccc2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ab356ec40c8c": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0f6a81bf2cf5": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 455/2001 was repealed in full by LEGE 214 05/07/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "99ec46197834": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "84884ca65997": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 330/2009 was repealed in full by LEGE 284 28/12/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c34eb448edf8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2b201eb5153f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2fdb778aa733": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "4542280dc53e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 215/2001 was repealed in full by ORD DE URGENTA 57 03/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "afa9d278cc82": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e7440f38b269": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "eb83f6b48d20": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 85/2006 was repealed in full by COD SILVIC 20/12/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8cedf8cfe7c2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a81ca46318ff": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "92803bc49687": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "19dc8cfad32b": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 108/2001 was repealed in full by LEGE 37 11/03/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "156b00db9b93": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "9cb503253aaf": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "533fed632f35": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7617b18bc00f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7136f883764a": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c1dded825c44": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ac488157f893": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 211/2011 was repealed in full by ORD DE URGENTA 92 19/08/2021. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "182632fa86b0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "cc41878a241f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 141/1997 was repealed in full by CODUL VAMAL 10/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "12c74c970358": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 90/2008 was repealed in full by LEGE 162 06/07/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e7e938487c09": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8232e5d665a7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 19/2000 was repealed in full by LEGE 263 16/12/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "834fd2acbf91": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 24/2000 was repealed in full by LEGE 330 05/11/2009. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d41e59dfdc6a": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 5/2003 was repealed in full by OUG 70 31/08/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "19c111d4e31e": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1fed6182d1e6": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "329d964ffc9f": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d79b04378e83": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "23e1f6a8d178": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "f4b6841107b0": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "500f5e3c84e7": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "258efa1c2f2c": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0f9b66b3a237": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "3fc3efb23f32": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 60/2001 was repealed in full by OUG 34 19/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "56a01b851ea8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 64/1995 was repealed in full by LEGE 85 05/04/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7075f667e099": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d00d51125ec2": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 48/2012 was repealed in full by LEGE 351 27/12/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e8da1986de24": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "a203b4e82b38": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 46/2008 was repealed in full by COD SILVIC 20/12/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "00221fbd3d7f": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c55a2b8b02a6": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "9480f31dde12": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1a3b347cf78e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "49ab99fd9d51": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "fd465ccd7e63": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "b512c35949cd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ff97e352348e": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 109/2005 was repealed in full by OG 27 31/08/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e86651bb77c7": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 109/2005 was repealed in full by OG 27 31/08/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "5dbc9c26356c": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 109/2005 was repealed in full by OG 27 31/08/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "0b3d59cff107": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 109/2005 was repealed in full by OG 27 31/08/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2db85b0935bf": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 34/2017 was repealed in full by ORD DE URGENTA 4 12/02/2026. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e2eb510f52b7": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 113/2009 was repealed in full by LEGE 209 08/11/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "60d02b67383d": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 113/2009 was repealed in full by LEGE 209 08/11/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "23e0af6f4815": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1d75e8a7d5a8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "06d34e0fcf0d": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 263/2010 was repealed in full by LEGE 360 29/11/2023. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "b233ac795dd0": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 231/2005 was repealed in full by OG 14 29/01/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "d08505ef1aaf": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 231/2005 was repealed in full by OG 14 29/01/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "c07d83caeb6e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 571/2003 was repealed in full by COD FISCAL 08/09/2015. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e4e957d4c9aa": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 608/2001 was repealed in full by OG 20 18/08/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "036c2760e0a3": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "8191143163a4": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "168768d4f288": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "68b4946d5673": {
+   "verdict": "confirmed",
+   "note": "OG nr. 79/2003 was repealed in full by OUG 66 29/06/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "be3a3d5d4310": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 46/2008 was repealed in full by COD SILVIC 20/12/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "197c12abd9e7": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "4efbee348bf9": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 284/2010 was repealed in full by LEGE 153 28/06/2017. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "dbc0b26aa994": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "4357fc5bd2cd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "7affd36a9e58": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "fe112166eb69": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 677/2001 was repealed in full by LEGE 129 15/06/2018. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "6a9bb03389fc": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 656/2002 was repealed in full by LEGE 129 11/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "315538c5c4b8": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 293/2004 was repealed in full by LEGE 145 22/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e99abd7535dc": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 293/2004 was repealed in full by LEGE 145 22/07/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "267cd7dce6ba": {
+   "verdict": "confirmed",
+   "note": "OG nr. 7/2006 was repealed in full by OUG 28 10/04/2013. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "978f7f87ab8f": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "1971d33766e9": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "98b1e2497969": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 117/2006 was repealed in full by OUG 77 03/12/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "ca3c0f7af50b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 103/1996 was repealed in full by LEGE 407 09/11/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e90ff62c4353": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 103/1996 was repealed in full by LEGE 407 09/11/2006. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e79353148c70": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "2eca4b934dfd": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "85683b7f6cc8": {
+   "verdict": "confirmed",
+   "note": "OG nr. 37/2002 was repealed in full by LEGE 43 11/04/2014. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
+  },
+  "e2c2f26cdf90": {
+   "verdict": "confirmed",
+   "note": "OUG nr. 34/2006 was repealed in full by LEGE 98 19/05/2016. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
+   "significance": "minor"
   }
  }
 }
