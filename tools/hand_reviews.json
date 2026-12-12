@@ -1,5 +1,5 @@
 {
- "note": "One review per finding, by an AI assistant (Claude), reading the citing and the cited provision in full as parsed from the portal, with the portal's amendment notes. Single review: no independent re-check, and nothing was traced to the Monitorul Oficial.",
+ "note": "One review per finding, by an AI assistant (Claude). The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps (December 2026, full corpus) were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note; their notes follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. Single review: no independent re-check, and nothing was traced to the Monitorul Oficial.",
  "reviews": {
   "666b0ee6a63b": {
    "verdict": "confirmed",
@@ -590,6 +590,1871 @@
   "4cf201a2b791": {
    "verdict": "false_positive",
    "note": "'alin. (1) lit. i) și n)' refers to alin. (1) of the citing article (art. 132^1), not to art. 27^2 named just before it. Detector attached it to the wrong article."
+  },
+  "0405be32912a": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 86 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "226101fd14f8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 14 of OUG nr. 40/1999 (since 2011-10-01) was repealed by litera v), Articolul 230, Capitolul X din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d1d924daec71": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 of Legea nr. 227/2006 (since 2021-12-30) was repealed by Alineatul (1), Articolul 158, Titlul III din LEGEA nr. 310 din 23 decembrie 2021; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a5174cdb4cb8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 114 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b1a62aa95921": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 31 of Legea nr. 114/1996 (since 2011-06-13) was repealed by lit. s) a art. 230 din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a34df963dc10": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 24 of Legea nr. 114/1996 (since 2011-06-13) was repealed by lit. s) a art. 230 din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7212284ab212": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with agreements already running under the old art. 78 of Legea 76/2002 when it was repealed; the reference to the repealed article is deliberate."
+  },
+  "d5d2b93357a4": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 148 alin. (3) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 176, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "89a9ca13b798": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 151 alin. (4) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 179, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "a47b428fd07b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 58 alin. (3) of Legea nr. 123/2012 (since 2021-12-31) was repealed by Punctul 91, Articolul I din ORDONANȚA DE URGENȚĂ nr. 143 din 28 decembrie 2021; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cd402296f94d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 169 of Legea nr. 126/2018 (since 2022-07-03) was repealed by Punctul 37, Articolul I din LEGEA nr. 188 din 22 iunie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "808859185e00": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 alin. (1^2) of Legea nr. 137/2002 was repealed by art. 17 din ORDONANȚA DE URGENȚĂ nr. 37 din 19 mai 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "539875d63061": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 alin. (5) lit. a) of Legea nr. 137/2002 was repealed by art. 17 din ORDONANȚA DE URGENȚĂ nr. 37 din 19 mai 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "84ea38862ea1": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 8 of Legea nr. 148/2000 (since 2008-07-27) was repealed by pct. 5 al art. 23, Cap. IV din LEGEA nr. 158 din 18 iulie 2008, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "66f0bc05c26c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1300e2a1cf1d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 46 of Legea nr. 500/2002 (since 2013-10-21) was repealed by pct. 61 al art. I din LEGEA nr. 270 din 15 octombrie 2013; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "5bbec97a392f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "edd60405029d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5240d6baa787": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 54 of Legea nr. 161/2003 (since 2014-02-01) was repealed by art. 62 din LEGEA nr. 255 din 19 iulie 2013 publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. ); the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "66559ccbcc9d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 4 of Legea nr. 161/2003 (since 2016-01-01) was repealed by lit. e) a art. 354 din LEGEA nr. 207 din 20 iulie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "6f19c58eb813": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of Legea nr. 161/2003 (since 2016-01-01) was repealed by lit. e) a art. 354 din LEGEA nr. 207 din 20 iulie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1e34f0d2b5a9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 49 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cae037d992d0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 56 of Legea nr. 161/2003 (since 2014-02-01) was repealed by art. 62 din LEGEA nr. 255 din 19 iulie 2013 publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. ); the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0b3dc99ce538": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "af099181f60a": {
+   "verdict": "not_an_error",
+   "note": "The provision speaks of securities already issued under art. 30 of Legea 10/2001 before the new law; the reference to the repealed article is deliberate."
+  },
+  "64e6f83e1a31": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 60 of Legea nr. 18/1991 (since 2005-07-25) was repealed by pct. 11 al art. I din Titlul IV din LEGEA nr. 247 din 19 iulie 2005; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "15b76296fad5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 60 of Legea nr. 18/1991 (since 2005-07-25) was repealed by pct. 11 al art. I din Titlul IV din LEGEA nr. 247 din 19 iulie 2005; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "24b5c70a0d84": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 35 of Legea nr. 10/1995 (since 2026-08-25) was repealed by Litera c) , Alineatul (3) , Articolul 576 , PARTEA VIII , CARTEA II din CODUL AMENAJĂRII TERITORIULUI, URBANIS; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "f981f889ef5b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 23 of Legea nr. 186/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c6ad935a5adf": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 27 of Legea nr. 535/2004 (since 2023-04-01) was repealed by Punctul 14, Articolul I din LEGEA nr. 68 din 28 martie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2c1628bf3a46": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 99 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "4b109d2420df": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 of OG nr. 80/2001 (since 2018-09-03) was repealed by Punctul 7, Articolul I din ORDONANȚA nr. 16 din 29 august 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "04546581938e": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 108 of Legea nr. 198/2023 (since 2025-09-01) was repealed by Articolul LV din LEGEA nr. 141 din 25 iulie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "ab234a70f6d2": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 200/2004 (since 2007-10-18) was repealed by pct. 5 al art. I din ORDONANȚA DE URGENȚĂ nr. 109 din 10 octombrie 2007; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e58fc8cf4b3b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 200/2004 (since 2007-10-18) was repealed by pct. 5 al art. I din ORDONANȚA DE URGENȚĂ nr. 109 din 10 octombrie 2007; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c96ab3ab3197": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 200/2004 (since 2007-10-18) was repealed by pct. 5 al art. I din ORDONANȚA DE URGENȚĂ nr. 109 din 10 octombrie 2007; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c049ca27fd9a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 116 alin. (4) of Legea nr. 204/2006 (since 2008-10-31) was repealed by pct. 8 al art. I din LEGEA nr. 201 din 21 octombrie 2008; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "71365e7fa706": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 56 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "54da87f3df39": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 47 alin. (9) of Legea nr. 21/1996 (since 2023-12-06) was repealed by Punctul 49., Articolul I din ORDONANȚA DE URGENȚĂ nr. 108 din 29 noiembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "83244eb7b179": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1cb74bc302a6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 220/2008 (since 2022-12-06) was repealed by Punctul 4, Articolul 32, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 163 din 29 noiembrie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "41a8b501ea5b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 19 of Legea nr. 220/2008 (since 2022-12-06) was repealed by Punctul 4, Articolul 32, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 163 din 29 noiembrie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "817a4ed382d2": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 24^1 of Legea nr. 220/2008 (since 2022-12-06) was repealed by Punctul 6, Articolul 32, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 163 din 29 noiembrie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "83507aa183fd": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 52 alin. (7) of Legea nr. 500/2002 (since 2026-11-24) was repealed by Punctul 44. , Articolul 19 din ORDONANȚA DE URGENȚĂ nr. 45 din 24 noiembrie 2026; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "da3c8cb0c5fc": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 33. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "07bed37add11": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2fd89e7bf92d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 26 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e9bd9d4235fe": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 26 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7fd085642e4f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 28 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0dfe6318529c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 28 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7d4fbf08a7e5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 30 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "bff8cfe5c815": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 38 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0b6f42ef5663": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 17 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "12a0904ba078": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 17 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "eb466d8f947a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 17 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cd3c127c3468": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7a839c88bfa5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "3917cd4b3e1e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "835e8b19f2e0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 217 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "3e9a2facc075": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (5) of Legea nr. 249/2020 (since 2023-09-04) was repealed by Punctul 11., Articolul I din ORDONANȚA nr. 39 din 31 august 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5bd3577b44bc": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "97fd63d01209": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 51 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "699868063a2b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 of Legea nr. 290/2003 (since 2014-12-18) was repealed by pct. 6 al art. 20 din LEGEA nr. 164 din 11 decembrie 2014; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "909d5ffdb9ad": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 52 of Legea nr. 292/2011 (since 2024-04-21) was repealed by Punctul 53. , Articolul III din LEGEA nr. 100 din 16 aprilie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d0bda9e79f40": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "c5a903ba3e85": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 48 of Legea nr. 297/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "5518bd166087": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 258 of Legea nr. 297/2004 (since 2020-01-23) was repealed by Alineatul (5), Articolul 81, Titlul IV din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "996094423ca9": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 286^1 of Legea nr. 297/2004 (since 2020-07-23) was repealed by Litera b) a alin. (1) al art. 81 din LEGEA nr. 243 din 20 decembrie 2019, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "b2dc04d00008": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 272 alin. (1) lit. a) of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "af6f3447f798": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 272 alin. (1) lit. f) of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "bdef05db7035": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 273^2 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "aaa73bec3874": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 30 of Legea nr. 303/2004 (since 2018-10-18) was repealed by Punctul 41, Articolul I din LEGEA nr. 242 din 12 octombrie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5db0eec17b4d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 48 alin. (6^1) of Legea nr. 303/2004 (since 2019-02-20) was repealed by Punctul 5, Articolul 13 din ORDONANȚA DE URGENȚĂ nr. 7 din 19 februarie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "428a0e0db36e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 211 alin. (2) of Legea nr. 303/2022 (since 2024-01-01) was repealed by Punctul 2., Articolul I din LEGEA nr. 282 din 19 octombrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "24e9396e5522": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 11. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "24d759766817": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 alin. (2) of OUG nr. 30/2007 (since 2013-04-01) was repealed by lit. a) a art. III din LEGEA nr. 71 din 28 martie 2013; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2cb59406df2f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 alin. (3) of OUG nr. 30/2007 (since 2013-04-01) was repealed by lit. a) a art. III din LEGEA nr. 71 din 28 martie 2013; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "81d0e79f3ac1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 34 alin. (5) of Legea nr. 33/2007 (since 2014-02-13) was repealed by pct. 6 al art. IV din ORDONANȚA DE URGENȚĂ nr. 4 din 5 februarie 2014; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2d5de2bc3520": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 32^6 of OUG nr. 88/1997 was repealed by alin. (1) al art. 56 din LEGEA nr. 137 din 28 martie 2002; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "76f577012d1f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 lit. k^1) of Legea nr. 349/2002 (since 2016-12-10) was repealed by Punctul 3, Articolul I din LEGEA nr. 201 din 4 noiembrie 2016; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "590eb0b36d08": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 17 alin. (3) of Legea nr. 350/2006 (since 2026-01-01) was repealed by Punctul 52. , Articolul XII din LEGEA nr. 239 din 15 decembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "169eeca02e42": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 alin. (1^1) of Legea nr. 360/2002 (since 2024-06-28) was repealed by Punctul 1. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "67d511f58dff": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "07df85218728": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "54ac8a4a6c35": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cbf09bdea47e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1acaeec482ab": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a39c1e9f7dce": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "31693fa7785b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "fc7524900b3c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8f85f5030936": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "45c01a9b6541": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "854bb4ca4fe0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "800f2d6366d3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 12 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "3faf8432639c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b1dd539ce392": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 41 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c0a3a24068b8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d1c1b6689007": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 35 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "dd199337a633": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 35 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0f8c25ded7bc": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cf8ced2fa86d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 of Legea nr. 362/2018 (since 2024-12-31) was repealed by Litera a) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9a233702d07d": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 12 of Legea nr. 370/2004 was repealed, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "dc166aa21674": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of Legea nr. 4/1990 (since 1991-08-08) was repealed by art. 30 din LEGEA nr. 53 din 31 iulie 1991; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cc24f07a17d0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 of Legea nr. 495/2004 (since 2010-01-01) was repealed by pct. 10 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8f43cb808029": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 109 alin. (5) of OUG nr. 195/2002 (since 2018-08-24) was repealed by Punctul 2, Articolul 19, Capitolul V din LEGEA nr. 203 din 20 iulie 2018; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "2fd31c568ae2": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 61 alin. (4) of Legea nr. 500/2002 (since 2026-11-24) was repealed by Punctul 53. , Articolul 19 din ORDONANȚA DE URGENȚĂ nr. 45 din 24 noiembrie 2026; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "466cef07853c": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 70 of Legea nr. 500/2002 (since 2026-11-24) was repealed by Punctul 56. , Articolul 19 din ORDONANȚA DE URGENȚĂ nr. 45 din 24 noiembrie 2026, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "f4fee1ed7703": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 28 alin. (7) of Legea nr. 504/2002 (since 2009-11-22) was repealed by pct. 16 al articolului unic din LEGEA nr. 333 din 11 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "484d49ea6af6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 28 alin. (7) of Legea nr. 504/2002 (since 2009-11-22) was repealed by pct. 16 al articolului unic din LEGEA nr. 333 din 11 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5cae34741405": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 14 of OUG nr. 79/2002 was repealed by lit. b) a alin. (2) al art. 160 din ORDONANŢA DE URGENŢĂ nr. 111 din 14 decembrie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "780200619dc5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of Legea nr. 535/2004 (since 2019-04-13) was repealed by Punctul 2, Articolul I din LEGEA nr. 58 din 8 aprilie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "02240ac69127": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 18 of Legea nr. 78/2000 (since 2014-02-01) was repealed by pct. 10 al art. 79 din LEGEA nr. 187 din 24 octombrie 2012 publicată în MONITORUL OFICIAL nr. 757 din 12 noiem; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "86928cfaf8d9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 43 of Legea nr. 10/2001 (since 2009-02-06) was repealed by pct. 9 al art. I din LEGEA nr. 1 din 30 ianuarie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b8231b73af55": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 43 alin. (3) of Legea nr. 550/2004 (since 2014-02-01) was repealed by art. 160 din LEGEA nr. 187 din 24 octombrie 2012 publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "fd3055c5a720": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "244a35e08817": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 57 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "960bbc59be20": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 1/2000 (since 2005-07-25) was repealed by pct. 19 al art. I, Titlul VI din LEGEA nr. 247 din 19 iulie 2005; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7fef6698bc42": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 70 alin. (1) lit. c) of Legea nr. 69/2000 (since 2018-12-29) was repealed by Articolul 96, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d4b1ede116eb": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 70 alin. (1) lit. g) of Legea nr. 69/2000 (since 2009-06-26) was repealed by litera f) a art. 32 din ORDONANȚA DE URGENȚĂ nr. 77 din 24 iunie 2009, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "bd4c429712e9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 alin. (8) of Legea nr. 7/1996 (since 2018-07-26) was repealed by Punctul 7, Articolul I din LEGEA nr. 185 din 18 iulie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "77c736c55310": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 alin. (1) of Legea nr. 71/1995 (since 1997-04-23) was repealed by Articolul 4 din LEGEA nr. 64 din 21 aprilie 1997; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "55967a39418d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 115 of Legea nr. 297/2004 (since 2020-07-23) was repealed by Litera b) a alin. (1) al art. 81 din LEGEA nr. 243 din 20 decembrie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "52b04ac63178": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2921afeeb7b0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 203 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5e0a96050e95": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 11. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "14248857f9e3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 11. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "bffa83840587": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 228 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8e49c09e59a3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 125 of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2661f0a0dd0e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 14. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "72b652f4c7d2": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 113 lit. c) of Legea nr. 76/2002 (since 2018-01-01) was repealed by Punctul 49, Articolul I din ORDONANȚA DE URGENȚĂ nr. 95 din 6 decembrie 2017, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "049b5941859a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 93 of Legea nr. 76/2002 (since 2018-01-01) was repealed by Punctul 45, Articolul I din ORDONANȚA DE URGENȚĂ nr. 95 din 6 decembrie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d6f882e00de3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0d68162345e7": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 205 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "35aaa6ca0bd5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 17 of Legea nr. 246/2015 (since 2024-01-19) was repealed by Litera b), Alineatul (2), Articolul V din LEGEA nr. 17 din 12 ianuarie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a68b206770f6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 125 of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "f323ab498662": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 26. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e95f3d02c902": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) lit. a) of Legea nr. 9/1998 (since 2023-07-03) was repealed by Articolul 12, Capitolul IV din LEGEA nr. 188 din 28 iunie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "937f57543029": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "88c59141038b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 23 of Legea nr. 535/2004 (since 2023-04-01) was repealed by Punctul 14, Articolul I din LEGEA nr. 68 din 28 martie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d2c778d5399e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 27 of Legea nr. 535/2004 (since 2023-04-01) was repealed by Punctul 14, Articolul I din LEGEA nr. 68 din 28 martie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "cd48e5a5e4ee": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 2 alin. (3) of Legea nr. 93/2009 (since 2016-09-30) was repealed by art. 131, Cap. XXIII din ORDONANȚA DE URGENȚĂ nr. 52 din 14 septembrie 2016, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "e051844cae36": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 37 of Legea nr. 535/2004 (since 2019-04-13) was repealed by Punctul 43, Articolul I din LEGEA nr. 58 din 8 aprilie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "810617eb4ffd": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 of OUG nr. 72/1997 (since 2000-11-20) was repealed by Punctul 2, Articolul UNIC din ORDONANȚA DE URGENȚĂ nr. 196 din 9 noiembrie 2000; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9a90bb9099cb": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 alin. (1) of OG nr. 18/2009 (since 2025-08-03) was repealed by Alineatul (1) , Articolul 34 , Capitolul IV , Anexa nr. 1 din ORDINUL nr. 1.066 din 3 aprilie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8baf07fb8a8a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 alin. (1) of OG nr. 18/2009 (since 2025-08-03) was repealed by Alineatul (1) , Articolul 34 , Capitolul IV , Anexa nr. 1 din ORDINUL nr. 1.066 din 3 aprilie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "eb2c9131c661": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 58 alin. (3) of Legea nr. 273/2006 (since 2010-07-02) was repealed by pct. 29 al art. I din ORDONANȚA DE URGENȚĂ nr. 63 din 30 iunie 2010; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "e63ef9b47a9f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 84 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "81f4ed063a9f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 71 of Legea nr. 18/1991 (since 1998-06-02) was repealed by alin. (2) al art. 19 din LEGEA nr. 54 din 2 martie 1998; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "019c30d61635": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. IV of OG nr. 29/2004 was repealed by pct. 9 al art. VIII din ORDONANŢA DE URGENŢĂ nr. 71 din 31 august 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "18ebbd001ada": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) lit. c) of OG nr. 40/2006 (since 2013-04-22) was repealed by lit. c) a art. 17 din ORDONANȚA DE URGENȚĂ nr. 28 din 10 aprilie 2013; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c4e63db8f37a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 40 of Legea nr. 10/1995 (since 2026-08-25) was repealed by Litera c) , Alineatul (3) , Articolul 576 , PARTEA VIII , CARTEA II din CODUL AMENAJĂRII TERITORIULUI, URBANIS; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e15102930f23": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 29 alin. (1) lit. a) of OG nr. 38/2007 (since 2025-10-02) was repealed by Litera c) , Articolul 73 , Capitolul XI din ORDONANȚA DE URGENȚĂ nr. 53 din 2 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "6a348ba835a6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of OG nr. 38/2007 (since 2025-10-02) was repealed by Litera c) , Articolul 73 , Capitolul XI din ORDONANȚA DE URGENȚĂ nr. 53 din 2 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a6ef6bf6eced": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 alin. (1) lit. f) of OG nr. 39/2005 (since 2009-06-26) was repealed by lit. d) a art. 32 din ORDONANȚA DE URGENȚĂ nr. 77 din 24 iunie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7144c0b7571b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 13 alin. (1) lit. f) of OG nr. 39/2005 (since 2009-06-26) was repealed by lit. d) a art. 32 din ORDONANȚA DE URGENȚĂ nr. 77 din 24 iunie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "33507bcebde1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) lit. c) of OG nr. 40/2006 (since 2013-04-22) was repealed by lit. c) a art. 17 din ORDONANȚA DE URGENȚĂ nr. 28 din 10 aprilie 2013; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8ded986c98bd": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 143 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c38f9d779315": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 4 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "454fb079037d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 18 of Legea nr. 137/2002 (since 2005-04-08) was repealed by pct. 1 al art. I din ORDONANȚA DE URGENȚĂ nr. 26 din 31 martie 2005; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "34e4e4cb04f1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 18 of Legea nr. 137/2002 (since 2005-04-08) was repealed by pct. 1 al art. I din ORDONANȚA DE URGENȚĂ nr. 26 din 31 martie 2005; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "32545d5a24e1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 alin. (6) of OG nr. 80/2001 (since 2006-06-30) was repealed by lit. c) a art. 305, Cap. XI din ORDONANȚA DE URGENȚĂ nr. 34 din 19 aprilie 2006; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "36c48b3f9fa9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 40 of Legea nr. 10/1995 (since 2026-08-25) was repealed by Litera c) , Alineatul (3) , Articolul 576 , PARTEA VIII , CARTEA II din CODUL AMENAJĂRII TERITORIULUI, URBANIS; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9255b3248026": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 197 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "fa184e39e968": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 39 of Legea nr. 227/2006 (since 2021-12-30) was repealed by Alineatul (1), Articolul 158, Titlul III din LEGEA nr. 310 din 23 decembrie 2021; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "ca56e4060d4a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 of Legea nr. 227/2006 (since 2021-12-30) was repealed by Alineatul (1), Articolul 158, Titlul III din LEGEA nr. 310 din 23 decembrie 2021; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "bb5d4baba0c0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 40 of Legea nr. 10/1995 (since 2026-08-25) was repealed by Litera c) , Alineatul (3) , Articolul 576 , PARTEA VIII , CARTEA II din CODUL AMENAJĂRII TERITORIULUI, URBANIS; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "89b29bca6428": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 40 of Legea nr. 10/1995 (since 2026-08-25) was repealed by Litera c) , Alineatul (3) , Articolul 576 , PARTEA VIII , CARTEA II din CODUL AMENAJĂRII TERITORIULUI, URBANIS; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "86d245a40bfa": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 29 alin. (1) of OG nr. 64/2006 (since 2010-01-01) was repealed by pct. 27 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0c7275384282": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 6 of OG nr. 69/1997 (since 2002-04-04) was repealed by Articolul 2 din ORDONANȚA DE URGENȚĂ ORDONANȚA DE URGENȚĂ nr. 25 din 13 martie 2002; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9d932821896e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 174 of Legea nr. 95/2006 (since 2017-07-29) was repealed by Articolul 21, Capitolul IV din LEGEA nr. 185 din 24 iulie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "78def592a7ca": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 alin. (2) of Legea nr. 290/2003 (since 2014-12-18) was repealed by pct. 4 al art. 20 din LEGEA nr. 164 din 11 decembrie 2014; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "68e25b42ae9e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 of Legea nr. 9/1998 (since 2023-07-03) was repealed by Articolul 12, Capitolul IV din LEGEA nr. 188 din 28 iunie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "f9159c44c131": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 361 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "3760a94eb121": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 27 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "f14ea9d770d5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 19 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "e3c97b4a7f12": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 12 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "b4bd77987bbe": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 29 of OUG nr. 109/2008 (since 2012-03-20) was repealed by pct. 18 al art. I din ORDONANȚA DE URGENȚĂ nr. 5 din 13 martie 2012; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "f96fc144e490": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "f473a35c2988": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "6f57352880a1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 48 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "951091f000c6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 48 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b29729fd561a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 48 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "88573110983f": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "4e899cf21211": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "628134e8554d": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "d63c9d8a287e": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "43a1600c145b": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 47 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "4c0098782357": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "b9d4bc2da1a0": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "b42af0f17b92": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "3bb7c408638b": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 49 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "99247b64e55f": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "f1bbcb9968e9": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 46 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "090a64659f5e": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 49^1 of OUG nr. 111/2011 (since 2024-12-31) was repealed by Litera b) , Alineatul (1) , Articolul 66 , Capitolul X din ORDONANȚA DE URGENȚĂ nr. 155 din 30 decembrie 2024, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "474aa326c4b5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 47 of Legea nr. 223/2007 (since 2010-12-23) was repealed by lit. i) a art. 196 din LEGEA nr. 263 din 16 decembrie 2010; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d46436eaa1cd": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 114/2018 (since 2020-01-09) was repealed by Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 1 din 6 ianuarie 2020; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d19ca0c12ace": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 68 of OUG nr. 114/2018 (since 2023-10-30) was repealed by Litera a), Articolul IX, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "3537c12c233a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "4831d064acf1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 115/2011 (since 2025-10-17) was repealed by Punctul 10. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 55 din 16 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "f9102f4bf282": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 115/2011 (since 2025-10-17) was repealed by Punctul 10. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 55 din 16 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "39ff0baad4be": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 115/2011 (since 2025-10-17) was repealed by Punctul 10. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 55 din 16 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "26a7084ffe03": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 115/2011 (since 2025-10-17) was repealed by Punctul 10. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 55 din 16 octombrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9f83c4ca383d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 of Legea nr. 165/2013 (since 2017-05-29) was repealed by Punctul 4, ARTICOLUL UNIC din LEGEA nr. 111 din 19 mai 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "dcddcda0d48a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 of OG nr. 39/1996 was repealed by art. 130 din LEGEA nr. 311 din 4 decembrie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "be5013c38d86": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 alin. (2) lit. b) of OUG nr. 118/2021 (since 2022-02-01) was repealed by Alineatul (2), Articolul II din ORDONANȚA DE URGENȚĂ nr. 3 din 26 ianuarie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "5afee0d55349": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 alin. (5) of OUG nr. 118/2021 (since 2022-02-01) was repealed by Alineatul (2), Articolul II din ORDONANȚA DE URGENȚĂ nr. 3 din 26 ianuarie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d13a28ed27be": {
+   "verdict": "false_positive",
+   "note": "The sentence cites art. 2 lit. aa) of Regulation (EC) 1370/2007, not art. 2 of this ordinance; the detector attached it to the wrong act."
+  },
+  "0d764e777a64": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "2d9df009c9d0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "94d0c413095f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "3a1c06539e7c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 32 of Legea nr. 138/1999 was repealed by pct. 8 al alin. (1) al art. 48, Cap. VI, Partea a II-a din LEGEA nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "dcf6736633b8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 112 of Legea nr. 76/2002 (since 2014-02-01) was repealed by art. 102 din LEGEA nr. 187 din 24 octombrie 2012; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "86bfb4d6fed9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "dc23fd910c12": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2396591ba710": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "79606df0c1cf": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "ad1398463986": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 57 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "2ac0508aff59": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 alin. (3) of OUG nr. 88/1997 was repealed by art. 2 din ORDONANŢA DE URGENŢĂ nr. 38 din 20 aprilie 2000; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7d523b0fc627": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 28 of Legea nr. 138/1999 was repealed by pct. 8 al alin. (1) al art. 48, Cap. VI, Partea a II-a din LEGEA nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "60c64f16b5d3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 1 of OUG nr. 111/2003 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8ee1cf1b2a53": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 20 alin. (1) lit. e) of OUG nr. 18/2009 (since 2015-07-04) was repealed by pct. 12 al art. unic din LEGEA nr. 180 din 30 iunie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "dea82cc3ba8f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 alin. (3) of OUG nr. 88/1997 was repealed by art. 2 din ORDONANŢA DE URGENŢĂ nr. 38 din 20 aprilie 2000; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a5e65975566b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 30 of OG nr. 10/2008 was repealed by pct. 12 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "21bc8d89b68e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 30 of OG nr. 10/2008 was repealed by pct. 12 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "6770e809ff0f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 30 of OG nr. 10/2008 was repealed by pct. 12 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "af556b842aed": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 101 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1e18f7e159ba": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 49 alin. (1) lit. a) of OUG nr. 194/2002 (since 2011-07-31) was repealed by pct. 71 al art. I din LEGEA nr. 157 din 11 iulie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "40f7ab0f276c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 81 alin. (2) lit. e) of OUG nr. 194/2002 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "fb2c8df31921": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 of Legea nr. 138/2004 (since 2011-09-30) was repealed by pct. 5 al art. 19 din ORDONANȚA DE URGENȚĂ nr. 82 din 29 septembrie 2011; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "2fb93ccb535a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 of OUG nr. 20/2014 (since 2019-07-31) was repealed by Punctul 2, Articolul 8 din ORDONANȚA DE URGENȚĂ nr. 30 din 14 mai 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "ec6d498cee72": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 of OUG nr. 20/2014 (since 2019-07-31) was repealed by Punctul 2, Articolul 8 din ORDONANȚA DE URGENȚĂ nr. 30 din 14 mai 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e226a2138d51": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 alin. (2) of Legea nr. 82/1992 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "bfa4a74f2660": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 112 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "60505140047b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 14 alin. (11) of OUG nr. 23/2023 (since 2023-12-15) was repealed by Punctul 18., Articolul I din ORDONANȚA DE URGENȚĂ nr. 113 din 14 decembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "871ec3806f32": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of OG nr. 39/1996 was repealed by art. 130 din LEGEA nr. 311 din 4 decembrie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7d5fac2b47a0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 6 of OG nr. 39/1996 was repealed by art. 130 din LEGEA nr. 311 din 4 decembrie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b3abca49e9e1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 31^1 alin. (1) of OUG nr. 27/2006 (since 2010-01-01) was repealed by pct. 7 al alin. (1) al art. 48, Cap. VI din LEGEA-CADRU nr. 330 din 5 noiembrie 2009; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "31f6029e478d": {
+   "verdict": "confirmed",
+   "significance": "substantive",
+   "note": "Art. 23^3 of OUG nr. 27/2022 (since 2025-02-28) was repealed by Punctul 3. , Articolul 23 din ORDONANȚA DE URGENȚĂ nr. 6 din 27 februarie 2025, but the citing provision still makes a breach of it a sanctionable act (or builds a sanction on it). The sanction has no rule behind it."
+  },
+  "1d5cdcd05080": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 14 alin. (5) of OUG nr. 27/2022 was repealed by Punctul 20, Articolul I din LEGEA nr. 357 din 13 decembrie 2022; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "38442ba41899": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (2) of OUG nr. 27/2022 (since 2023-07-14) was repealed by Punctul 1., ARTICOLUL UNIC din LEGEA nr. 206 din 7 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d35c8e6ae510": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 5 alin. (2) of Legea nr. 82/1992 was repealed; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "ff64286471ca": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 4 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d8fe2786072a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 3 of OG nr. 22/1992 was repealed by art. 369 din Titlul XI din LEGEA nr. 95 din 14 aprilie 2006; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "686c03ddc47a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 alin. (1) pct. 11. of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "436c77a2917a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 244 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2049b8018b17": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 246 of Legea nr. 297/2004 (since 2017-04-01) was repealed by Alineatul (1), Articolul 155, Titlul VII din LEGEA nr. 24 din 21 martie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "212f2322d183": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 125 of Legea nr. 297/2004 (since 2018-07-06) was repealed by Alineatul (1), Articolul 286, Titlul XI din LEGEA nr. 126 din 11 iunie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a49b4613eec9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 258 of Legea nr. 297/2004 (since 2020-01-23) was repealed by Alineatul (5), Articolul 81, Titlul IV din LEGEA nr. 243 din 20 decembrie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "ef3f768f39af": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 46 of Legea nr. 500/2002 (since 2013-10-21) was repealed by pct. 61 al art. I din LEGEA nr. 270 din 15 octombrie 2013; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "48dc01d068b5": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 lit. d^1) of OUG nr. 40/2015 (since 2023-11-17) was repealed by Punctul 1., Articolul I din ORDONANȚA DE URGENȚĂ nr. 101 din 16 noiembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "4917c2bdebc3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 lit. d^1) of OUG nr. 40/2015 (since 2023-11-17) was repealed by Punctul 1., Articolul I din ORDONANȚA DE URGENȚĂ nr. 101 din 16 noiembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9de8634254f8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 lit. d^2) of OUG nr. 40/2015 (since 2023-11-17) was repealed by Punctul 1., Articolul I din ORDONANȚA DE URGENȚĂ nr. 101 din 16 noiembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7e53d6e51663": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 lit. d^3) of OUG nr. 40/2015 (since 2023-11-17) was repealed by Punctul 1., Articolul I din ORDONANȚA DE URGENȚĂ nr. 101 din 16 noiembrie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "350369eaa7e4": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "08a913bdd255": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8^1 of Legea nr. 78/2000 (since 2014-02-01) was repealed by pct. 5 al art. 79 din LEGEA nr. 187 din 24 octombrie 2012 publicată în MONITORUL OFICIAL nr. 757 din 12 noiemb; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0a2215b10f2b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 57 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "5c6b6641f760": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 alin. (6) of Legea nr. 208/2015 was repealed by Punctul 9, Articolul I din LEGEA nr. 202 din 16 septembrie 2020; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "c41036b107eb": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 34 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "f07f611a1ed9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 94 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "c4fb8c828c88": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 of OUG nr. 51/1998 (since 2010-01-27) was repealed by litera a) a art. 14 din ORDONANȚA DE URGENȚĂ nr. 1 din 25 ianuarie 2010; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "b26e0065aec8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 50 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "357764fc3f88": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 84 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c4a8c0076150": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 7 of OG nr. 7/2013 was repealed; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "3b13c7a13bd3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 58 alin. (3) of Legea nr. 273/2006 (since 2010-07-02) was repealed by pct. 29 al art. I din ORDONANȚA DE URGENȚĂ nr. 63 din 30 iunie 2010; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "cf87c33c0bfe": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 8 of OUG nr. 51/1998 (since 2004-04-23) was repealed by pct. 6 al art. 13 din ORDONANȚA DE URGENȚĂ nr. 23 din 15 aprilie 2004; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0b9d177c024f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of OUG nr. 40/1999 (since 2011-10-01) was repealed by litera v), Articolul 230, Capitolul X din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "52b48f499200": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of OUG nr. 40/1999 (since 2011-10-01) was repealed by litera v), Articolul 230, Capitolul X din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "90137320db96": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 14 of OUG nr. 40/1999 (since 2011-10-01) was repealed by litera v), Articolul 230, Capitolul X din LEGEA nr. 71 din 3 iunie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "54da6d7a753c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 370 of Legea nr. 95/2006 (since 2018-12-29) was repealed by Articolul 56, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "ec2caabf4ea0": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (10) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "509602d667c1": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (10) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "d55141eb112b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (10) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1c4e36b4eb41": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (10) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "82d39dad72e8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (10) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "1aace053c2a8": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "55c5e3ca32c6": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a1368dc4c1ce": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "4adaccf27bed": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a4af76216c3d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e164cb2ca234": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (4) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "47414e17ccf3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (6) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "47594cef557a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 11 alin. (9) of OUG nr. 80/2018 (since 2025-11-07) was repealed by Punctul 7. , Articolul III din ORDONANȚA DE URGENȚĂ nr. 59 din 6 noiembrie 2025; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "66984400604d": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 alin. (6) of OUG nr. 80/2018 (since 2023-06-01) was repealed by Punctul 10, Articolul I din ORDONANȚA DE URGENȚĂ nr. 33 din 12 mai 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "18dcb443bd9c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 of Legea nr. 138/2004 (since 2011-09-30) was repealed by pct. 5 al art. 19 din ORDONANȚA DE URGENȚĂ nr. 82 din 29 septembrie 2011; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "84df3994dcb3": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 10 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "028eca9f8237": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 42 of Legea nr. 138/2004 (since 2011-09-30) was repealed by pct. 5 al art. 19 din ORDONANȚA DE URGENȚĂ nr. 82 din 29 septembrie 2011; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "718e4f5c4497": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 18 of OUG nr. 103/2013 was repealed; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "0a45d35bab8c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 101 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "adfc4cda95b7": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 101 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e6b531585bda": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "554cfb1355ca": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 9 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "e1b6aeee439e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 361 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "7d019f311139": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 27 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "becc062f9d5b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 15 of Legea nr. 213/1998 (since 2019-07-05) was repealed by Litera m), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "d2c6c61de944": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 361 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "986651e6139b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 92 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "76ae0010c5db": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 16 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "db76a4d7c73a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. VII alin. (2) of OUG nr. 90/2023 (since 2023-11-24) was repealed by Punctul 4., ARTICOLUL UNIC din ORDONANȚA DE URGENȚĂ nr. 103 din 23 noiembrie 2023; the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "a859cea92769": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 6 alin. (2) of OUG nr. 158/2005 (since 2017-12-19) was repealed by Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 99 din 14 decembrie 2017; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8d0b301c28a7": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of OG nr. 39/1996 was repealed by art. 130 din LEGEA nr. 311 din 4 decembrie 2015; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "8629440de24a": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 2 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "7bb2d002c11e": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 95 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "2bc4c3304ae9": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 94 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "de58fe9d1b4b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 58 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "6ac1ca41b704": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 97 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "a64d836c6d90": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 31 of Legea nr. 188/1999 (since 2019-07-05) was repealed by Litera b), Alineatul (2), Articolul 597, PARTEA a IX-a din ORDONANȚA DE URGENȚĂ nr. 57 din 3 iulie 2019; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "9aca6e80ed6b": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 361 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "c2d7e7f2cd5c": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 111 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (1), Articolul 250, Titlul V din LEGEA nr. 198 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "687b8d49354f": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 154 of Legea nr. 1/2011 (since 2023-09-03) was repealed by Litera a), Alineatul (5), Articolul 260, Titlul VI din LEGEA nr. 199 din 4 iulie 2023; the citing provision still refers to it. A stale reference; what was meant is clear from the context."
+  },
+  "aaa03f920fb2": {
+   "verdict": "confirmed",
+   "significance": "minor",
+   "note": "Art. 58 of OUG nr. 51/1998 (since 2013-02-15) was repealed by pct. 3 al art. 31 din LEGEA nr. 76 din 24 mai 2012 publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. ); the citing provision still refers to it. The citing provision is a derogation or a time-limited measure, so the stale reference has little effect today."
+  },
+  "31c7e6a387be": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "c0647548c9a2": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "888f9cae6db2": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "9d0d9134af59": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "a316503a6d27": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "ca6c359bf0d5": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "89f644efd1ed": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "b13a243c2fdd": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "0bca22050943": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "62d3f1edbbf1": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "25be595aa61f": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "ff91b6f87884": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "1fcd9a7c9a99": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "cf978503b9c2": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "aa430bff7b39": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "94e4b6faf515": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "b2dcf19925a1": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text prints this unit twice, with the same or nearly the same wording (an earlier and a later version side by side). A defect of the consolidation; the enacted text was not checked."
+  },
+  "c9cb2fd6034e": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "a8176fe61ff2": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "535d61a78e1a": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "8240d61d0e7b": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "4988e68ead7a": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "7872b4bd5145": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items of one list carry the same letter, where the sequence shows which letter was meant (for example a) b) e) d) e) for a) to e)). A mislabelled letter; whether it is in the enacted text or only in the portal's transcription was not checked."
+  },
+  "1b8be1318d0f": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "eb4d9126dcaf": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "2e2e00833718": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "23c9ffa517a4": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "740f0e477550": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "ac40ae6d67dc": {
+   "verdict": "not_an_error",
+   "note": "The list runs through the Romanian alphabet: s), ș), t), ț). The portal's text of this act has lost the diacritics, so ș) and ț) look like second s) and t)."
+  },
+  "f405ecef4555": {
+   "verdict": "false_positive",
+   "note": "Two separate sub-lists aa) to dd) with different content; the parser put both under the same letter b). Not a duplicate in the text."
+  },
+  "5ff3bac3c68e": {
+   "verdict": "false_positive",
+   "note": "Two separate sub-lists aa) to dd) with different content; the parser put both under the same letter b). Not a duplicate in the text."
+  },
+  "1526f34a4e83": {
+   "verdict": "false_positive",
+   "note": "Two separate sub-lists aa) to dd) with different content; the parser put both under the same letter b). Not a duplicate in the text."
+  },
+  "4cb8d0a550b2": {
+   "verdict": "false_positive",
+   "note": "Two separate sub-lists aa) to dd) with different content; the parser put both under the same letter b). Not a duplicate in the text."
+  },
+  "a4c34b49b843": {
+   "verdict": "false_positive",
+   "note": "The alineat numbers start again inside the article as the portal prints it (most likely a following article printed without its own heading, or a list item read as an alineat). The parser cannot tell the two sequences apart; not shown to be a duplicate."
+  },
+  "3c989c72c0e3": {
+   "verdict": "false_positive",
+   "note": "The alineat numbers start again inside the article as the portal prints it (most likely a following article printed without its own heading, or a list item read as an alineat). The parser cannot tell the two sequences apart; not shown to be a duplicate."
+  },
+  "3ba2a9d0643d": {
+   "verdict": "false_positive",
+   "note": "The alineat numbers start again inside the article as the portal prints it (most likely a following article printed without its own heading, or a list item read as an alineat). The parser cannot tell the two sequences apart; not shown to be a duplicate."
+  },
+  "1bbe31ccbe21": {
+   "verdict": "false_positive",
+   "note": "The alineat numbers start again inside the article as the portal prints it (most likely a following article printed without its own heading, or a list item read as an alineat). The parser cannot tell the two sequences apart; not shown to be a duplicate."
+  },
+  "07e298a306ed": {
+   "verdict": "false_positive",
+   "note": "The alineat numbers start again inside the article as the portal prints it (most likely a following article printed without its own heading, or a list item read as an alineat). The parser cannot tell the two sequences apart; not shown to be a duplicate."
+  },
+  "3953eecc2c67": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items carry the same letter in the portal's text. Probably one of them has lost a superscript or is mislabelled; not resolved from the page and not checked against the Monitorul Oficial."
+  },
+  "90289cfa57ce": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different items carry the same letter in the portal's text. Probably one of them has lost a superscript or is mislabelled; not resolved from the page and not checked against the Monitorul Oficial."
+  },
+  "a141113ad252": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different articles carry the same number in the portal's text of this act; the second is evidently the next article in sequence. Whether the slip is in the enacted text or in the portal's transcription was not checked."
+  },
+  "faeb3b3017f5": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different articles carry the same number in the portal's text of this act; the second is evidently the next article in sequence. Whether the slip is in the enacted text or in the portal's transcription was not checked."
+  },
+  "1821f18e2278": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Two different articles carry the same number in the portal's text of this act; the second is evidently the next article in sequence. Whether the slip is in the enacted text or in the portal's transcription was not checked."
+  },
+  "b38fa9e3bb59": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal prints the article twice, one of the two as 'Abrogat'. A defect of the consolidation (a repealed article left beside its replacement, or a wrong number in the heading)."
+  },
+  "7f94e5241cda": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal prints the article twice, one of the two as 'Abrogat'. A defect of the consolidation (a repealed article left beside its replacement, or a wrong number in the heading)."
+  },
+  "2b35f13341a6": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal prints the article twice, one of the two as 'Abrogat'. A defect of the consolidation (a repealed article left beside its replacement, or a wrong number in the heading)."
+  },
+  "2082c6959638": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal prints the article twice, one of the two as 'Abrogat'. A defect of the consolidation (a repealed article left beside its replacement, or a wrong number in the heading)."
+  },
+  "13d8d058a754": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal prints the article twice, one of the two as 'Abrogat'. A defect of the consolidation (a repealed article left beside its replacement, or a wrong number in the heading)."
+  },
+  "9b906db50270": {
+   "verdict": "false_positive",
+   "note": "Art. 2 is there, printed as a paragraph inside art. 1 ('Art. 2. - Universitatea se înființează ...') instead of under its own heading; the parser did not see it as an article."
+  },
+  "606cd7f02b0d": {
+   "verdict": "false_positive",
+   "note": "The portal carries only four articles of Legea 40/1991 and its notes report art. 24 and the following ones as repealed; the gap is explained."
+  },
+  "a03d3276394c": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "Same slip as the duplicate art. 5 of OG 25/2002: the portal gives two articles the number 5, so number 6 seems to be missing."
+  },
+  "197709655504": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 33 to art. 35 with no art. 34 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "998ad6a07fee": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 45 to art. 47 with no art. 46 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "9398b0a852ef": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 81 to art. 85 with no art. 82 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "caa8c9a96fab": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 79 to art. 81 with no art. 80 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "b5d6c6018c6e": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 49 to art. 51 with no art. 50 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "d2eb97bbdd36": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 34 to art. 36 with no art. 35 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "29e5b311b6cb": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 5 to art. 7 with no art. 6 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "7a4dbfea6229": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 4 to art. 6 with no art. 5 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "57edc5f0e234": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 1 to art. 3 with no art. 2 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "780ce9e31a65": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 32 to art. 34 with no art. 33 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "b40cdc339ea0": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 6 to art. 10 with no art. 7 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "1faef348eb35": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 16 to art. 18 with no art. 17 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "5b5847b468ea": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 25 to art. 27 with no art. 26 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "3d696d763baf": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 28 to art. 30 with no art. 29 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "742cb952da96": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 88 to art. 91 with no art. 89 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
+  },
+  "f18c313b3c23": {
+   "verdict": "confirmed",
+   "significance": "typo",
+   "note": "The portal's consolidated text goes from art. 9 to art. 11 with no art. 10 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
   }
  }
 }
