@@ -348,7 +348,7 @@ def a_114 : Art :=
   { id := "142722 art. 114", act := "142722", num := "114", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_115 : Art :=
-  { id := "142722 art. 115", act := "142722", num := "115", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "142722 art. 115", act := "142722", num := "115", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_116 : Art :=
   { id := "142722 art. 116", act := "142722", num := "116", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce), ("5.", .inForce), ("6.", .inForce), ("7.", .inForce)] }
@@ -528,7 +528,7 @@ def a_174 : Art :=
   { id := "142722 art. 174", act := "142722", num := "174", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_175 : Art :=
-  { id := "142722 art. 175", act := "142722", num := "175", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "142722 art. 175", act := "142722", num := "175", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_176 : Art :=
   { id := "142722 art. 176", act := "142722", num := "176", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce), ("5.", .inForce), ("6.", .inForce), ("7.", .inForce), ("8.", .inForce)] }
@@ -609,7 +609,7 @@ def a_201 : Art :=
   { id := "142722 art. 201", act := "142722", num := "201", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce)] }
 
 def a_202 : Art :=
-  { id := "142722 art. 202", act := "142722", num := "202", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce), ("5.", .inForce), ("6.", .inForce), ("7.", .inForce), ("8.", .inForce)] }
+  { id := "142722 art. 202", act := "142722", num := "202", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce), ("5.", .inForce), ("6.", .inForce), ("7.", .inForce), ("8.", .repealed)] }
 
 def a_203 : Art :=
   { id := "142722 art. 203", act := "142722", num := "203", status := .inForce, parsedSubs := true, subs := [("1.", .inForce), ("2.", .inForce), ("3.", .inForce), ("4.", .inForce)] }

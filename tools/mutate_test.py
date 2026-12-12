@@ -71,10 +71,10 @@ def main():
     for r in rng.sample(refs, PER_KIND):
         src = ref_src(r)
         mutants.append(("ref-dst-missing", header([r[0], r[3]]) +
-                        'example : Ref.ok { src := %s, dst := { art := %s, path := "(999)", idx := some 0 } } = true := by decide\n' % (src, A(r[3], r[4]))))
+                        'example : Ref.ok { src := %s, dst := { art := %s, path := "(999)", idx := some 0 } } = true := by decide +kernel\n' % (src, A(r[3], r[4]))))
     for r, (b, n) in zip(rng.sample(refs, PER_KIND), rng.sample(repealed_arts, min(PER_KIND, len(repealed_arts)))):
         mutants.append(("ref-dst-repealed", header([r[0], b]) +
-                        'example : Ref.ok { src := %s, dst := { art := %s, path := "", idx := none } } = true := by decide\n' % (ref_src(r), A(b, n))))
+                        'example : Ref.ok { src := %s, dst := { art := %s, path := "", idx := none } } = true := by decide +kernel\n' % (ref_src(r), A(b, n))))
 
     def fault_term(f, kind=None, dst=None):
         e = f["evidence"]
@@ -95,23 +95,23 @@ def main():
                   "duplicateNum": "numberingGap", "numberingGap": "duplicateNum"}
     for f in rng.sample(faults, min(PER_KIND, len(faults))):
         mutants.append(("fault-wrong-kind", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) +
-                        "example : Fault.ok %s = true := by decide\n" % fault_term(f, kind=other_kind[f["kind"]])))
+                        "example : Fault.ok %s = true := by decide +kernel\n" % fault_term(f, kind=other_kind[f["kind"]])))
         mutants.append(("fault-wrong-act", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) +
-                        "example : Fault.ok %s = true := by decide\n" % fault_term(f, dst="0")))
+                        "example : Fault.ok %s = true := by decide +kernel\n" % fault_term(f, dst="0")))
     for b, n in rng.sample(live_arts, PER_KIND):
         mutants.append(("missing-art-exists", header([b]) +
-                        "example : (Evidence.missingArt %s RoLaw.Acts.A%s.idx).check = true := by decide\n" % (lstr(n), b)))
+                        "example : (Evidence.missingArt %s RoLaw.Acts.A%s.idx).check = true := by decide +kernel\n" % (lstr(n), b)))
         mutants.append(("inactive-is-live", header([b]) +
-                        'example : (Evidence.inactiveSub %s "").check = true := by decide\n' % A(b, n)))
+                        'example : (Evidence.inactiveSub %s "").check = true := by decide +kernel\n' % A(b, n)))
     active = [b for b, c in catalog.items() if c["status"] == "inForce"]
     for b in rng.sample(active, min(PER_KIND, len(active))):
         mutants.append(("repealed-act-active", header([]) +
-                        "example : (Evidence.repealedAct %s RoLaw.catalog).check = true := by decide\n" % lstr(b)))
+                        "example : (Evidence.repealedAct %s RoLaw.catalog).check = true := by decide +kernel\n" % lstr(b)))
 
     # control: an unmutated certificate must still compile, or "rejected" means nothing
-    controls = [("control-ref", header([r[0], r[3]]) + "example : Ref.ok { src := %s, dst := %s } = true := by decide\n" % (
+    controls = [("control-ref", header([r[0], r[3]]) + "example : Ref.ok { src := %s, dst := %s } = true := by decide +kernel\n" % (
         ref_src(r), ref_src([r[3], r[4], r[5]]))) for r in rng.sample(refs, 3)]
-    controls += [("control-fault", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) + "example : Fault.ok %s = true := by decide\n" % fault_term(f))
+    controls += [("control-fault", header([f["evidence"]["act"]] if f["evidence"]["type"] != "repealedAct" else []) + "example : Fault.ok %s = true := by decide +kernel\n" % fault_term(f))
                  for f in rng.sample(faults, min(3, len(faults)))]
 
     results, bad = [], 0

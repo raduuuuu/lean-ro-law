@@ -1,0 +1,49 @@
+import RoLaw.Kernel.Basic
+import RoLaw.Kernel.Index
+
+/-! ORDONANŢA DE URGENŢĂ nr. 30 din 16 iunie 1997 -/
+
+namespace RoLaw.Acts.A11164
+
+def a_1 : Art :=
+  { id := "11164 art. 1", act := "11164", num := "1", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce)] }
+
+def a_2 : Art :=
+  { id := "11164 art. 2", act := "11164", num := "2", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce)] }
+
+def a_3 : Art :=
+  { id := "11164 art. 3", act := "11164", num := "3", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
+
+def a_4 : Art :=
+  { id := "11164 art. 4", act := "11164", num := "4", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce)] }
+
+def a_5 : Art :=
+  { id := "11164 art. 5", act := "11164", num := "5", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .inForce), ("(1)/c)", .inForce), ("(2)", .inForce)] }
+
+def a_6 : Art :=
+  { id := "11164 art. 6", act := "11164", num := "6", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(2)/a)", .inForce), ("(2)/b)", .inForce), ("(2)/c)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(6)", .inForce), ("(6)/a)", .inForce), ("(6)/b)", .inForce), ("(6)/c)", .inForce), ("(6)/d)", .inForce), ("(7)", .inForce), ("(8)", .inForce)] }
+
+def a_7 : Art :=
+  { id := "11164 art. 7", act := "11164", num := "7", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
+
+def a_8 : Art :=
+  { id := "11164 art. 8", act := "11164", num := "8", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
+
+def a_9 : Art :=
+  { id := "11164 art. 9", act := "11164", num := "9", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
+
+def a_10 : Art :=
+  { id := "11164 art. 10", act := "11164", num := "10", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce)] }
+
+def a_11 : Art :=
+  { id := "11164 art. 11", act := "11164", num := "11", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .inForce), ("(1)/c)", .inForce), ("(1)/d)", .inForce), ("(2)", .inForce), ("(2)/a)", .inForce), ("(2)/b)", .inForce), ("(3)", .inForce), ("(4)", .inForce)] }
+
+def a_12 : Art :=
+  { id := "11164 art. 12", act := "11164", num := "12", status := .inForce, parsedSubs := false, subs := [] }
+
+def a_13 : Art :=
+  { id := "11164 art. 13", act := "11164", num := "13", status := .inForce, parsedSubs := false, subs := [] }
+
+def idx : ActIndex := { act := "11164", articles := ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13"] }
+
+end RoLaw.Acts.A11164

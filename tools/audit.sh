@@ -8,11 +8,29 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.elan/bin:$PATH"
 
-if grep -rnE '\b(sorry|admit|native_decide|unsafe)\b|^\s*axiom\b' RoLaw RoLaw.lean; then
-  echo "FAIL: forbidden construct found" >&2; exit 1
-fi
+# String literals and comments are removed first: a quoted provision may well contain
+# the Romanian word "admit".
+python3 - <<'PY'
+import pathlib, re, sys
+bad = []
+for p in [pathlib.Path("RoLaw.lean")] + sorted(pathlib.Path("RoLaw").rglob("*.lean")):
+    code = re.sub(r'"(?:[^"\\]|\\.)*"', '""', p.read_text(encoding="utf-8"))
+    code = re.sub(r"/-.*?-/", "", code, flags=re.S)
+    code = re.sub(r"--.*", "", code)
+    for n, line in enumerate(code.split("\n"), 1):
+        if re.search(r"\b(sorry|admit|native_decide|unsafe)\b|^\s*axiom\b", line):
+            bad.append("%s:%d: %s" % (p, n, line.strip()[:120]))
+print("\n".join(bad))
+sys.exit(1 if bad else 0)
+PY
 echo "ok: no sorry / admit / native_decide / axiom / unsafe"
 
+# The fault modules are built one at a time: each checks its findings against the whole
+# catalogue in the kernel and needs about 3.5 GB, so sixteen at once exhaust the memory.
+lake build RoLaw.Catalog 2>&1 | tail -1
+for f in RoLaw/Faults/F*.lean; do
+  lake build "RoLaw.Faults.$(basename "$f" .lean)" 2>&1 | grep -v "^✔" | grep -v "^Build completed" || true
+done
 lake build 2>&1 | tail -3
 
 cat > .audit_axioms.lean <<'LEAN'

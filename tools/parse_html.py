@@ -107,6 +107,13 @@ def child(node, cls):
     return None
 
 
+GONE_ART = re.compile(r"\bArt(?:icolul|icolele|\.)\s*(\d+(?:\^\d+)?)\s*(?:[-–]\s*(\d+)\s*)?"
+                      r"(?:din\s+[^.;]{0,60}?)?\s*(?:a|au)\s+fost\s+abroga", re.I)
+INLINE_ART = re.compile(r"^\s*Art\.\s*(\d+(?:\^\d+)?)\.?\s*[-–]\s")
+OLD_NOTE = re.compile(r"MONITORUL\s+OFICIAL|\ba(?:u)?\s+fost\b|^\*+\)|^Not[ăa]\b|^NOT[ĂA]\b|^Conform\b|^Potrivit\b|"
+                      r"^Decizia\b|^A se vedea\b|^Reproducem\b", re.I)
+
+
 class ActParser:
     def __init__(self, base):
         self.base = base
@@ -115,6 +122,8 @@ class ActParser:
         self.part = ""
         self.annex_n = 0
         self.last_alin = None
+        self.after_repealed_heading = False
+        self.gone = set()    # article numbers the page does not carry as articles of their own
         self.refs = []       # documents an article-less carrier law points to
         self.preamble = self.new_unit("", "preamble")
         self.art = None
@@ -124,6 +133,14 @@ class ActParser:
     def new_unit(path, kind):
         return {"path": path, "kind": kind, "text": "", "status": "inForce", "cites": [], "amended": []}
 
+    def see_note(self, text):
+        """Remember articles a note reports as repealed: the portal often drops them."""
+        for m in GONE_ART.finditer(text):
+            lo = m.group(1)
+            self.gone.add(norm_art(lo))
+            if m.group(2) and lo.isdigit() and 0 < int(m.group(2)) - int(lo) < 200:
+                self.gone.update(str(k) for k in range(int(lo), int(m.group(2)) + 1))
+
     def cur_unit(self):
         return self.units[-1] if self.units else self.preamble
 
@@ -132,11 +149,29 @@ class ActParser:
 
     # --- tree walk -----------------------------------------------------------
     def walk(self, node):
+        in_note = False
         for c in node.children:
             if isinstance(c, str):
+                if c.strip():
+                    in_note = False
                 self.add_text(c)
-            else:
-                self.element(c)
+                continue
+            if c.cls == "S_PAR":
+                # Older consolidations write editorial notes as plain paragraphs under a
+                # line of dashes: "Abrogat. / -------- / Art. 56 a fost abrogat de ...".
+                text = clean(flat(c))
+                if re.fullmatch(r"[-–—_*\s]{4,}", text):
+                    in_note = True
+                    continue
+                if in_note and OLD_NOTE.search(text):
+                    self.cur_unit().setdefault("notes", []).append(text[:400])
+                    self.see_note(text)
+                    m = re.match(r"Art\.\s*(\d+(?:\^\d+)?)\s+a\s+fost\b", text)
+                    if m and self.art is not None and len(self.units) == 1:
+                        self.art["note_num"] = norm_art(m.group(1))
+                    continue
+            in_note = False
+            self.element(c)
 
     def element(self, n):
         cls = n.cls
@@ -162,6 +197,10 @@ class ActParser:
             name = clean((flat(ttl) if ttl else "") + " " + (flat(den) if den else ""))
             self.headings.append(name)
             self.art, self.units = None, None
+            if bdy and re.match(r"\s*Abrogat", clean(flat(bdy))) and not re.search(r'class="?S_ART\b', "") :
+                # a chapter repealed as a whole: the portal drops its articles, so the
+                # numbers of the next article do not follow on
+                self.after_repealed_heading = True
             self.walk(bdy if bdy else n)
             self.headings.pop()
             self.art, self.units = None, None
@@ -178,7 +217,11 @@ class ActParser:
             if m:
                 self.cur_unit()["amended"].append("%s-%s-%s" % (m.group(3), m.group(2), m.group(1)))
                 self.cur_unit().setdefault("notes", []).append(clean(text)[:400])   # kept for review
+                self.see_note(clean(text))
                 return
+            m = INLINE_ART.match(text)
+            if m:           # an article written as a plain paragraph inside another one
+                self.gone.add(norm_art(m.group(1)))
             if self.art is not None and len(self.units) == 1:
                 sniff = SNIFF_ALIN.match(text)
                 if sniff:      # older markup: an alineat written as a plain paragraph
@@ -234,9 +277,11 @@ class ActParser:
             "num": num.rstrip("."), "label": label, "den": clean(flat(den)) if den else "",
             "part": self.part, "headings": list(self.headings), "status": "inForce",
             "transitional": any(TRANSITIONAL.search(h) for h in self.headings),
+            "after_repealed_heading": self.after_repealed_heading,
             "units": [self.new_unit("", "art")],
         }
         art = self.art
+        self.after_repealed_heading = False
         self.units = [art["units"][0]]
         self.last_alin = None
         if bdy:
@@ -253,6 +298,14 @@ class ActParser:
         elif subs and all(u["status"] == "repealed" for u in subs if u["path"].count("/") == 0):
             art["status"] = "repealed"
         art["parsed_subs"] = bool(subs)
+        # The portal sometimes repeats the previous article's number in the title of a
+        # repealed article while its own note names the right one ("Articolul 11 ... Art. 12
+        # a fost abrogat"). The note wins; this is a slip of the portal, not of the law.
+        note_num = art.pop("note_num", None)
+        if (note_num and note_num != art["num"] and self.articles
+                and self.articles[-1]["num"] == art["num"] and self.articles[-1]["part"] == art["part"]):
+            art["relabelled_from"] = art["num"]
+            art["num"] = note_num
         self.articles.append(art)
 
     def open_unit(self, lab, kind, sniffed=False):
@@ -330,6 +383,9 @@ def parse_act(base):
     if start < 0:
         return None
     body = page[page.find(">", start) + 1:end if end > start else len(page)]
+    # A bare "<" in the text ("pct. e </= pct. b", "a < b") would be read as the start of
+    # a tag and swallow the real tags after it.
+    body = re.sub(r"<(?![A-Za-z!]|/[A-Za-z])", "&lt;", body)
     tb = TreeBuilder()
     tb.feed(body)
     den = child(tb.root, "S_DEN")
@@ -360,7 +416,7 @@ def parse_act(base):
     return {
         "base": base, "form": form.group(1) if form else None, "title": title[:300],
         "tip": tip, "nr": nr, "year": year, "status": status, "repealed_by": repealed_by, "carries": carries,
-        "consolidations": hist[:3], "preamble": ap.preamble, "articles": ap.articles,
+        "consolidations": hist[:3], "preamble": ap.preamble, "articles": ap.articles, "gone": sorted(ap.gone),
     }
 
 

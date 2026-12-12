@@ -1,4 +1,5 @@
 import RoLaw.Kernel.Basic
+import RoLaw.Acts.A202368
 import RoLaw.Acts.A216157
 import RoLaw.Acts.A257835
 
@@ -84,7 +85,10 @@ def refs_0 : List Ref := [
   { src := { art := RoLaw.Acts.A257835.a_85, path := "(2)", idx := some 1 }, dst := { art := RoLaw.Acts.A257835.a_74, path := "(2)", idx := some 8 } },
   { src := { art := RoLaw.Acts.A257835.a_90, path := "", idx := none }, dst := { art := RoLaw.Acts.A257835.a_90, path := "", idx := none } },
   { src := { art := RoLaw.Acts.A257835.a_91, path := "", idx := none }, dst := { art := RoLaw.Acts.A257835.a_89, path := "", idx := none } },
-  { src := { art := RoLaw.Acts.A257835.a_93, path := "", idx := none }, dst := { art := RoLaw.Acts.A257835.a_89, path := "", idx := none } }
+  { src := { art := RoLaw.Acts.A257835.a_93, path := "", idx := none }, dst := { art := RoLaw.Acts.A257835.a_89, path := "", idx := none } },
+  { src := { art := RoLaw.Acts.A257835.a_94, path := "", idx := none }, dst := { art := RoLaw.Acts.A202368.a_16, path := "(1)/a)", idx := some 1 } },
+  { src := { art := RoLaw.Acts.A257835.a_94, path := "", idx := none }, dst := { art := RoLaw.Acts.A202368.a_16, path := "(1)/j)", idx := some 10 } },
+  { src := { art := RoLaw.Acts.A257835.a_94, path := "", idx := none }, dst := { art := RoLaw.Acts.A202368.a_16, path := "(1)/n)", idx := some 14 } }
 ]
 theorem refs_0_ok : refs_0.all Ref.ok = true := by decide
 theorem refs_0_sound : ∀ r ∈ refs_0, r.src.art.live r.src.path = true ∧ r.dst.art.live r.dst.path = true :=

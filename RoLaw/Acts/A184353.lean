@@ -90,7 +90,7 @@ def a_24_i1 : Art :=
   { id := "184353 art. 24^1", act := "184353", num := "24^1", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
 
 def a_25 : Art :=
-  { id := "184353 art. 25", act := "184353", num := "25", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "184353 art. 25", act := "184353", num := "25", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_26 : Art :=
   { id := "184353 art. 26", act := "184353", num := "26", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .inForce), ("(1)/c)", .inForce), ("(1)/d)", .inForce), ("(1)/e)", .inForce), ("(1)/f)", .inForce), ("(1)/g)", .inForce), ("(1)/h)", .inForce), ("(1)/i)", .inForce), ("(1)/j)", .inForce), ("(1)/k)", .inForce), ("(1)/l)", .inForce), ("(1)/m)", .repealed), ("(1)/n)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(6)", .inForce)] }
@@ -108,7 +108,7 @@ def a_30 : Art :=
   { id := "184353 art. 30", act := "184353", num := "30", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce)] }
 
 def a_30_i1 : Art :=
-  { id := "184353 art. 30^1", act := "184353", num := "30^1", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "184353 art. 30^1", act := "184353", num := "30^1", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_31 : Art :=
   { id := "184353 art. 31", act := "184353", num := "31", status := .inForce, parsedSubs := false, subs := [] }
@@ -162,7 +162,7 @@ def a_45 : Art :=
   { id := "184353 art. 45", act := "184353", num := "45", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .repealed), ("(1)/c)", .inForce), ("(1)/d)", .inForce), ("(1^1)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(3^1)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(5)/a)", .inForce), ("(5)/b)", .inForce), ("(5)/c)", .inForce), ("(6)", .inForce)] }
 
 def a_46 : Art :=
-  { id := "184353 art. 46", act := "184353", num := "46", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "184353 art. 46", act := "184353", num := "46", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_47 : Art :=
   { id := "184353 art. 47", act := "184353", num := "47", status := .inForce, parsedSubs := false, subs := [] }

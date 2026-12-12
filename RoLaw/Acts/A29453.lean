@@ -135,7 +135,7 @@ def a_35 : Art :=
   { id := "29453 art. 35", act := "29453", num := "35", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce)] }
 
 def a_35_i1 : Art :=
-  { id := "29453 art. 35^1", act := "29453", num := "35^1", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(2)/a)", .inForce), ("(2)/b)", .inForce), ("(3)", .inForce), ("(4)", .inForce)] }
+  { id := "29453 art. 35^1", act := "29453", num := "35^1", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(2)/a)", .inForce), ("(2)/b)", .inForce), ("(3)", .inForce), ("(4)", .repealed)] }
 
 def a_36 : Art :=
   { id := "29453 art. 36", act := "29453", num := "36", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(6)", .inForce), ("(7)", .inForce), ("(8)", .repealed), ("(9)", .inForce), ("(10)", .inForce), ("(11)", .inForce), ("(12)", .inForce), ("(12)/a)", .inForce), ("(12)/b)", .inForce), ("(12)/c)", .inForce), ("(12)/d)", .inForce), ("(12)/e)", .inForce), ("(12)/e^1)", .inForce), ("(12)/f)", .inForce), ("(12)/g)", .inForce), ("(12)/h)", .inForce), ("(12)/i)", .inForce)] }

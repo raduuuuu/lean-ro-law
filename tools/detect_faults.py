@@ -48,10 +48,37 @@ CONNECT = re.compile(r"^[\s,]*(?:și|şi|sau|ori|precum și|precum şi|respectiv
                      r"\s*(?:(?:prevederil|dispozițiil|dispoziţiil)\w+)?\s*(?:de la|la|din)?\s*$", re.I)
 # "... la art. 161 și 161^1 și, respectiv, la art. 234 din Legea nr. 85/2014": the act is
 # named once, after the last article of the list, so the earlier ones are not ours either.
+LATER_ARTICLE = re.compile(
+    r"^\s*(?:(?:,|-|–|și|şi|sau|ori)\s*(?:alin\.\s*|lit\.\s*|pct\.\s*)?\(?[\d^]+\)?\.?\s*|(?:,|și|şi|sau|ori)\s*[a-z]{1,2}\)\s*)*"
+    r"(?:din|al|ale|a)\s+(?:art|prezentul(?:ui)?\s+articol|acest(?:ui)?\s+articol)", re.I)
 LIST_ENDS_IN_OTHER_ACT = re.compile(
     r"^[\s,]*(?:(?:și|şi|sau|ori|precum și|precum şi|respectiv)[\s,]*)*(?:la\s+|ale\s+|a\s+|cu\s+)?"
     r"art\.[^;]{0,90}?\b(?:din|al|ale)\s+(?:Leg|Ordonan|Cod|Hot[ăa]r|Regulament|Directiv|acee|acela|O\.U\.G|O\.G)", re.I)
 KIND_OF = [(re.compile(r"^\(\d"), "alin"), (re.compile(r"^[a-z]{1,2}(\^\d+)?\)$"), "lit"), (re.compile(r"^\d"), "pct")]
+
+
+# Words that may stand between "art. 5 alin. (2)" and the act it is said to belong to.
+CITE_WORD = re.compile(
+    r"\b(?:art(?:icol\w*)?|alin(?:eat\w*)?|lit(?:er\w*)?|pct|punct\w*|și|şi|sau|ori|precum|respectiv|inclusiv|"
+    r"tez\w+|prima|final\w*|paragraf\w*|par|introductiv\w*|unic|nr|cu|până|pana|la|de|din|a|al|ale|"
+    r"[ivxlIVXL]+|[a-z]{1,2})\b")
+ACT_WORD = re.compile(r"\b(?:Leg\w+|LEG\w+|Ordonan\w+|ORDONAN\w+|Cod\w+|COD\w+|Decret\w+|Constitu\w+|Hot[ăa]r\w+|"
+                      r"Regulament\w+|Statut\w+|O\.?U\.?G\.?|O\.?G\.?)")
+
+
+def article_part(phrase):
+    """The citation at the start of a link that also names the act: "art. 5 alin. (2) din
+    Legea nr. 1/2000" gives "art. 5 alin. (2)". A link such as "art. 58 li se aplică
+    dispozițiile Ordonanței Guvernului nr. 2/2001" gives "": that article belongs to the
+    citing act, the ordinance is only named after it."""
+    m = ACT_WORD.search(phrase)
+    if not m:
+        return phrase
+    head = phrase[:m.start()]
+    rest = CITE_WORD.sub(" ", head)
+    if re.search(r"[^\W\d_]", rest) or not re.search(r"\b(?:din|al|ale|a)\s*$", head.strip() + " "):
+        return ""
+    return head
 
 
 def seg_kind(seg):
@@ -86,6 +113,10 @@ class Corpus:
         self.idmap = json.loads((DATA / "idmap.json").read_text(encoding="utf-8"))
         self.acts = {}
         self.index = {}
+        # Acts whose article numbers start again at 1 (one sequence per title, or a ratified
+        # agreement printed in the body): "art. 5" is not one place there.
+        self.restarts = set()
+        self.span = {}
         for base, c in self.catalog.items():
             if c.get("stub"):
                 self.index[base] = {}
@@ -97,6 +128,14 @@ class Corpus:
                 if not a["part"] and a["num"]:
                     idx.setdefault(a["num"], a)
             self.index[base] = idx
+            if sum(1 for a in act["articles"] if not a["part"] and a["num"] == "1") >= 2:
+                self.restarts.add(base)
+            ints = {k[0] for k in (art_sort_key(n) for n in idx) if k}
+            gone = {k[0] for k in (art_sort_key(n) for n in act.get("gone", ())) if k}
+            # (lowest, highest, whole): `whole` when the page carries every number from 1 up,
+            # apart from those its notes report as repealed. Some pages carry a few articles only.
+            self.span[base] = (min(ints), max(ints), min(ints) == 1 and all(
+                n in ints or n in gone for n in range(1, max(ints) + 1))) if ints else None
         self.labels = {b: act_label(c) for b, c in self.catalog.items()}
 
     def resolve(self, doc_id):
@@ -260,8 +299,10 @@ def main():
                             continue
                     else:
                         dst_base, superseded = corpus.resolve(cite["id"])
-                        phrase = cite["text"]
-                        if not parse_citation(phrase):
+                        phrase = article_part(cite["text"])
+                        if not phrase:
+                            pass
+                        elif not parse_citation(phrase):
                             m = re.search(r"(\bart(?:icol\w*|\.)\s*[^;]{0,70}?)\s+(?:din|al|ale|a)\s+$",
                                           text[:cite["pos"]], re.I)
                             phrase = m.group(1) if m else ""
@@ -282,12 +323,24 @@ def main():
                             stats["citations_to_superseded_republication"] += 1
                             ctx.update(act=None, own=False)
                             continue
-                    if re.match(r"\d", phrase) and re.search(r"\bart\.\s*$", text[:cite["pos"]], re.I):
-                        phrase = "art. " + phrase      # the markup left "art." outside the tag
+                    if re.match(r"\d", phrase) and (re.search(r"\bart\.\s*$", text[:cite["pos"]], re.I)
+                                                    or re.match(r"\d+(?:\^\d+)?\s+(?:alin|lit|pct)", phrase)):
+                        phrase = "art. " + phrase      # the markup left "art." outside the tag,
+                        #                                or "art. 7 alin. (2) și 10 alin. (5)"
                     targets = parse_citation(phrase)
                     if not targets:
                         stats["citations_without_article"] += 1
                         continue
+                    if targets[0]["art"] is None:
+                        tail = text[cite["end"]:cite["end"] + 80]
+                        before = text[s_start:cite["pos"]]
+                        if (LATER_ARTICLE.match(tail)
+                                or before.lower().rfind("anex") > before.lower().rfind("art")):
+                            # "alin. (8) și (9) ale art. 44", "din prezentul articol", or a
+                            # point of an annex: not a subdivision of the article named before
+                            stats["citations_relative_without_context"] += 1
+                            ctx.update(act=None, own=False)
+                            continue
                     if targets[0]["art"] is not None:
                         ctx.update(act=dst_base, art=targets[-1]["art"], alin=None, own=False)
                         first_alin = [sg for sg in targets[-1]["path"] if seg_kind(sg) == "alin"]
@@ -307,6 +360,9 @@ def main():
                     else:
                         dst_base = ctx["act"]
                     didx = corpus.index[dst_base]
+                    if dst_base in corpus.restarts:
+                        stats["citations_into_act_with_restarting_numbers"] += 1
+                        continue
                     if not didx:
                         stats["citations_target_has_no_articles"] += 1
                         continue
@@ -332,6 +388,15 @@ def main():
                         dart = didx.get(art_num)
                         if dart is None:
                             if art_sort_key(art_num) is None or not any(art_sort_key(n) for n in didx):
+                                continue
+                            if art_num[0].isdigit() and not any(n[0].isdigit() for n in didx):
+                                continue      # an act of roman-numbered articles (it amends others)
+                            if art_num in corpus.acts[dst_base].get("gone", ()):
+                                stats["targets_in_article_dropped_by_portal"] += 1
+                                continue
+                            span, n = corpus.span.get(dst_base), art_sort_key(art_num)[0]
+                            if not span or n < span[0] or (n > span[1] and not span[2]):
+                                stats["targets_in_act_carried_in_part"] += 1
                                 continue
                             add_fault("danglingRef", base, art, u["path"], dst_base, sentence,
                                       "Cites '%s': article %s does not exist in %s." % (
@@ -363,7 +428,9 @@ def main():
         # ---------------- numbering ----------------
         main = [a for a in act["articles"] if not a["part"] and a["num"]]
         keys = [art_sort_key(a["num"]) for a in main]
-        if main and all(k is not None for k in keys) and all(re.match(r"\d", a["num"]) for a in main):
+        if base in corpus.restarts:
+            stats["acts_with_restarting_numbers"] += 1
+        elif main and all(k is not None for k in keys) and all(re.match(r"\d", a["num"]) for a in main):
             counts = Counter(a["num"] for a in main)
             for num, n in counts.items():
                 if n >= 2:
@@ -374,6 +441,8 @@ def main():
             mains = {k[0] for k in keys}
             for prev, cur in zip(main, main[1:]):
                 kp, kc = art_sort_key(prev["num"]), art_sort_key(cur["num"])
+                if cur.get("after_repealed_heading") or str(kp[0] + 1) in act.get("gone", ()):
+                    continue      # repealed and dropped by the portal, or printed inside another article
                 if kc[0] > kp[0] + 1 and (kp[0] + 1) not in mains and str(kp[0]) in idx:
                     add_fault("numberingGap", base, cur, "", base, cur["units"][0]["text"][:200],
                               "Article %s follows article %s: number %d is skipped." % (

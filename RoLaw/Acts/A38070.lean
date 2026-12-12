@@ -201,13 +201,13 @@ def a_55_i2 : Art :=
   { id := "38070 art. 55^2", act := "38070", num := "55^2", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_56 : Art :=
-  { id := "38070 art. 56", act := "38070", num := "56", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 56", act := "38070", num := "56", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_57 : Art :=
   { id := "38070 art. 57", act := "38070", num := "57", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_58 : Art :=
-  { id := "38070 art. 58", act := "38070", num := "58", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 58", act := "38070", num := "58", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_59 : Art :=
   { id := "38070 art. 59", act := "38070", num := "59", status := .inForce, parsedSubs := false, subs := [] }
@@ -717,7 +717,7 @@ def a_199 : Art :=
   { id := "38070 art. 199", act := "38070", num := "199", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_200 : Art :=
-  { id := "38070 art. 200", act := "38070", num := "200", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 200", act := "38070", num := "200", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_201 : Art :=
   { id := "38070 art. 201", act := "38070", num := "201", status := .inForce, parsedSubs := false, subs := [] }
@@ -741,7 +741,7 @@ def a_206 : Art :=
   { id := "38070 art. 206", act := "38070", num := "206", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_207 : Art :=
-  { id := "38070 art. 207", act := "38070", num := "207", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 207", act := "38070", num := "207", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_208 : Art :=
   { id := "38070 art. 208", act := "38070", num := "208", status := .inForce, parsedSubs := false, subs := [] }
@@ -834,13 +834,13 @@ def a_236 : Art :=
   { id := "38070 art. 236", act := "38070", num := "236", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_236_i1 : Art :=
-  { id := "38070 art. 236^1", act := "38070", num := "236^1", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 236^1", act := "38070", num := "236^1", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_237 : Art :=
   { id := "38070 art. 237", act := "38070", num := "237", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_238 : Art :=
-  { id := "38070 art. 238", act := "38070", num := "238", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 238", act := "38070", num := "238", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_239 : Art :=
   { id := "38070 art. 239", act := "38070", num := "239", status := .inForce, parsedSubs := false, subs := [] }
@@ -1074,7 +1074,7 @@ def a_303 : Art :=
   { id := "38070 art. 303", act := "38070", num := "303", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_304 : Art :=
-  { id := "38070 art. 304", act := "38070", num := "304", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 304", act := "38070", num := "304", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_305 : Art :=
   { id := "38070 art. 305", act := "38070", num := "305", status := .inForce, parsedSubs := true, subs := [("a)", .inForce), ("b)", .inForce), ("c)", .inForce)] }
@@ -1146,7 +1146,7 @@ def a_326 : Art :=
   { id := "38070 art. 326", act := "38070", num := "326", status := .inForce, parsedSubs := false, subs := [] }
 
 def a_327 : Art :=
-  { id := "38070 art. 327", act := "38070", num := "327", status := .inForce, parsedSubs := false, subs := [] }
+  { id := "38070 art. 327", act := "38070", num := "327", status := .repealed, parsedSubs := false, subs := [] }
 
 def a_328 : Art :=
   { id := "38070 art. 328", act := "38070", num := "328", status := .inForce, parsedSubs := false, subs := [] }

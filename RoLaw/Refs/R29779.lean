@@ -1,5 +1,4 @@
 import RoLaw.Kernel.Basic
-import RoLaw.Acts.A138484
 import RoLaw.Acts.A29779
 
 set_option maxRecDepth 8192
@@ -28,8 +27,7 @@ def refs_0 : List Ref := [
   { src := { art := RoLaw.Acts.A29779.a_42, path := "", idx := none }, dst := { art := RoLaw.Acts.A29779.a_39, path := "(2)", idx := some 3 } },
   { src := { art := RoLaw.Acts.A29779.a_9, path := "(2)", idx := some 1 }, dst := { art := RoLaw.Acts.A29779.a_9, path := "(1)", idx := some 0 } },
   { src := { art := RoLaw.Acts.A29779.a_9, path := "(3)", idx := some 2 }, dst := { art := RoLaw.Acts.A29779.a_39, path := "(2)/a)", idx := some 4 } },
-  { src := { art := RoLaw.Acts.A29779.a_9, path := "(5)", idx := some 4 }, dst := { art := RoLaw.Acts.A29779.a_9, path := "(4)", idx := some 3 } },
-  { src := { art := RoLaw.Acts.A29779.a_9, path := "(6)", idx := some 5 }, dst := { art := RoLaw.Acts.A138484.a_41, path := "", idx := none } }
+  { src := { art := RoLaw.Acts.A29779.a_9, path := "(5)", idx := some 4 }, dst := { art := RoLaw.Acts.A29779.a_9, path := "(4)", idx := some 3 } }
 ]
 theorem refs_0_ok : refs_0.all Ref.ok = true := by decide
 theorem refs_0_sound : ∀ r ∈ refs_0, r.src.art.live r.src.path = true ∧ r.dst.art.live r.dst.path = true :=

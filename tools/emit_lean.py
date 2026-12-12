@@ -45,11 +45,21 @@ def main():
 
     active = sorted(b for b, c in catalog.items() if c["status"] == "inForce")
     repealed = sorted(b for b, c in catalog.items() if c["status"] == "repealed")
+    # One list literal of several thousand strings is too deep for the elaborator: the
+    # lists are written in pieces and appended.
+    def pieces(name, ids):
+        chunks = [ids[i:i + 200] for i in range(0, len(ids), 200)] or [[]]
+        defs = ["def %s%d : List String :=\n  [%s]\n" % (name, k, ", ".join(lstr(b) for b in ch))
+                for k, ch in enumerate(chunks)]
+        return "\n".join(defs), " ++ ".join("%s%d" % (name, k) for k in range(len(chunks)))
+
+    a_defs, a_expr = pieces("activeActs", active)
+    r_defs, r_expr = pieces("repealedActs", repealed)
     (OUT / "Catalog.lean").write_text(
-        "import RoLaw.Kernel.Index\n\nnamespace RoLaw\n\n"
+        "import RoLaw.Kernel.Index\n\nnamespace RoLaw\n\n%s\n%s\n"
         "/-- Acts of the corpus by status (portal ids of their base forms). -/\n"
-        "def catalog : Catalog :=\n  { active := [%s],\n    repealed := [%s] }\n\nend RoLaw\n" % (
-            ", ".join(lstr(b) for b in active), ", ".join(lstr(b) for b in repealed)), encoding="utf-8")
+        "def catalog : Catalog :=\n  { active := %s,\n    repealed := %s }\n\nend RoLaw\n" % (
+            a_defs, r_defs, a_expr, r_expr), encoding="utf-8")
 
     subs_of = {}     # (base, num) -> list of sub paths, for Loc indexes
     counts = {"acts": 0, "articles": 0}
@@ -133,7 +143,7 @@ def main():
             "  -- %s\n  { kind := .%s, act := %s, dstAct := %s, site := %s, quote := %s, detail := %s,\n    evidence := %s }" % (
                 f["id"], f["kind"], lstr(f["act"]), lstr(f["evidence"]["act"]), lstr(f["site"]),
                 lstr(f["quote"][:200]), lstr(f["detail"]), evidence(f["evidence"])) for f in chunk))
-        lines += ["]", "theorem faults_ok : faults.all Fault.ok = true := by decide",
+        lines += ["]", "theorem faults_ok : faults.all Fault.ok = true := by decide +kernel",
                   "theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=",
                   "  Fault.all_ok faults_ok", "", "end RoLaw.Faults.F%d" % n, ""]
         (OUT / "Faults" / ("F%d.lean" % n)).write_text("\n".join(lines), encoding="utf-8")

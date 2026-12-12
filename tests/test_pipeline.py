@@ -61,7 +61,8 @@ def test_detector_findings():
         ("inactiveSub", "1", "2", "(2)"),        # art. 1 (2) cites repealed art. 2 alin. (2)
         ("missingSub", "1", "2", "(7)"),         # ... and art. 2 alin. (7), which does not exist
         ("missingSub", "2", "2", "(1)/z)"),      # relative: alin. (1) lit. z) of the same article
-        ("missingArt", "2", "99", ""),           # art. 99 does not exist
+        # art. 99 of the same act is not reported: the act has an unexplained hole (art. 4),
+        # so the page may carry it only in part and numbers past the last article are unsure
         ("repealedAct", "3", "", ""),            # Legea 30/2012 is repealed in full
         ("missingArt", "5", "8", ""),            # external: Legea 20/2011 has no art. 8
         ("duplicateArt", "5", "5", ""),
@@ -91,3 +92,15 @@ def test_review_keys_are_stable_and_unique():
     _, f2, _ = run()
     assert [f["key"] for f in f1] == [f["key"] for f in f2]
     assert len({f["key"] for f in f1}) == len(f1)
+
+
+def test_article_part_of_a_link_that_names_the_act():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+    from detect_faults import article_part
+    assert article_part("art. 5 alin. (2) din Legea nr. 1/2000").strip() == "art. 5 alin. (2) din"
+    # the article belongs to the citing act; the ordinance is only named after it
+    assert article_part("art. 58 li se aplică dispozițiile Ordonanței Guvernului nr. 2/2001") == ""
+    assert article_part("art. 25-27 din respectiva lege, precum și cele ale Legii nr. 11/1991") == ""
+    assert article_part("art. 7 alin. (1)") == "art. 7 alin. (1)"
