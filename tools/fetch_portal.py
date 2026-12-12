@@ -214,7 +214,7 @@ def search(numar=None, an=None, titlu=None, page=0, per_page=20):
 
 SEARCH_CATALOG = DATA / "search_catalog.json"
 STUBS = DATA / "stubs.json"
-QUERIES = ["LEGE nr.", "ORDONANȚĂ DE URGENȚĂ", "ORDONANȚĂ"]
+QUERIES = ["LEGE nr.", "ORDONANȚĂ DE URGENȚĂ nr.", "ORDONANȚĂ nr."]
 WANTED = re.compile(r"^(LEGE|ORDONAN[ȚŢT][ĂA]( DE URGEN[ȚŢT][ĂA])?)$", re.I)
 # Acts with no standing text of their own: they amend, approve, reject or ratify something
 # else, or are spent by nature (annual budgets, enabling laws). The detectors skip amending
@@ -245,59 +245,115 @@ class Breaker:
             time.sleep(600)
 
 
+TITLE_YEAR = re.compile(r"\bdin\s+\d{1,2}\s+\w+\s+(\d{4})")
+
+
+def _kind(tip):
+    t = tip.upper()
+    return "LEGE" if t.startswith("LEGE") else ("OUG" if "URGEN" in t else "OG")
+
+
+def _add(cat, r):
+    m = TITLE_YEAR.search(r["titlu"])
+    if not (WANTED.match(r["tip"]) and r["id"].isdigit() and m):
+        return False
+    cat["acts"][r["id"]] = {"tip": r["tip"], "numar": r["numar"], "year": int(m.group(1)),
+                            "titlu": r["titlu"]}
+    return True
+
+
+def _search_retry(breaker, what, **kw):
+    """One search with two quick retries; None if the page cannot be had."""
+    for attempt in range(3):
+        try:
+            rows = search(**kw)
+            breaker.ok()
+            return rows
+        except (RuntimeError, AttributeError) as exc:
+            _token.clear()
+            if attempt == 2:
+                breaker.fail("search %s: %s" % (what, str(exc)[-80:]))
+                return None
+            time.sleep(20 * (attempt + 1))
+
+
 def build_search_catalog(year_from, year_to):
     """List every law, emergency ordinance and ordinance through the title search.
 
-    Resumable: finished (year, query) pairs are remembered in the catalog file."""
-    cat = json.loads(SEARCH_CATALOG.read_text(encoding="utf-8")) if SEARCH_CATALOG.exists() else {"done": [], "acts": {}}
+    The service ignores the year when a title is given, so each of the three lists is
+    read once from start to end. Resumable: the next page of each list is remembered.
+    A second step looks at the numbering of each year and searches for missing numbers."""
+    cat = json.loads(SEARCH_CATALOG.read_text(encoding="utf-8")) if SEARCH_CATALOG.exists() else {}
+    if cat.get("version") != 2:
+        old = cat.get("acts", {})
+        cat = {"version": 2, "acts": {}, "next": {}, "gaps": [], "filled": [], "missing": []}
+        for i, a in old.items():
+            _add(cat, dict(a, id=i))
     breaker = Breaker()
-    for year in range(year_to, year_from - 1, -1):
-        for q in QUERIES:
-            mark = "%d|%s" % (year, q)
-            if mark in cat["done"]:
-                continue
-            bad_pages, last_bad, empty_pages = 0, -5, 0
-            page, n, retried = 0, 0, 0
-            while True:
-                try:
-                    rows = search(an=year, titlu=q, page=page)
-                    breaker.ok()
-                    retried = 0
-                except (RuntimeError, AttributeError) as exc:
-                    _token.clear()
-                    retried += 1
-                    if retried <= 2:
-                        time.sleep(20 * retried)
-                        continue
-                    # The service answers HTTP 500 for some pages, every time. Skip the
-                    # page, record the gap, and stop the query after three such pages in a row.
-                    cat.setdefault("gaps", []).append("%s|page %d" % (mark, page))
-                    print("  gap: %s page %d (%s)" % (mark, page, str(exc)[-60:]), flush=True)
-                    retried = 0
-                    bad_pages = bad_pages + 1 if page == last_bad + 1 else 1
-                    last_bad = page
-                    if bad_pages >= 3:
-                        break
-                    page += 1
-                    continue
-                hits = 0
+
+    def save():
+        SEARCH_CATALOG.write_text(json.dumps(cat, ensure_ascii=False), encoding="utf-8")
+
+    for q in QUERIES:
+        page = cat["next"].get(q, 0)
+        empty = 0
+        while page >= 0:
+            rows = _search_retry(breaker, "%s page %d" % (q, page), titlu=q, page=page)
+            if rows is None:
+                cat["gaps"].append("%s|page %d" % (q, page))
+                rows = [None]            # unknown, not the end of the list
+            elif rows:
                 for r in rows:
-                    if WANTED.match(r["tip"]) and r["id"].isdigit():
-                        cat["acts"][r["id"]] = {"tip": r["tip"], "numar": r["numar"], "year": year,
-                                                "titlu": r["titlu"]}
-                        hits += 1
-                n += hits
-                if page and page % 20 == 0:
-                    print("  .. %s page %d, %d hits so far" % (mark, page, n), flush=True)
-                # Results come best match first: after the acts whose own title matches, the
-                # service goes on with acts that merely mention the words. Stop there.
-                empty_pages = 0 if hits else empty_pages + 1
-                if len(rows) < 10 or empty_pages >= 3 or page > 400:
-                    break
-                page += 1
-            cat["done"].append(mark)
-            SEARCH_CATALOG.write_text(json.dumps(cat, ensure_ascii=False), encoding="utf-8")
-            print("catalog %s: %d acts (total %d)" % (mark, n, len(cat["acts"])), flush=True)
+                    _add(cat, r)
+            empty = empty + 1 if not rows else 0
+            page += 1
+            if empty >= 3 or page > 4000:
+                page = -1
+            cat["next"][q] = page
+            if page % 10 == 0 or page < 0:
+                save()
+            if page > 0 and page % 50 == 0:
+                print("  .. %s page %d, %d acts listed" % (q, page, len(cat["acts"])), flush=True)
+        print("catalog %s: done (total %d)" % (q, len(cat["acts"])), flush=True)
+
+    # Completeness: within one year, laws are numbered 1..max, and so are ordinances
+    # (ordinary and emergency ones separately). Search each missing number by number and year.
+    have = {}
+    for a in cat["acts"].values():
+        if a["numar"].isdigit():
+            have.setdefault((_kind(a["tip"]), a["year"]), set()).add(int(a["numar"]))
+    wanted = [(k, y, n) for (k, y), nums in sorted(have.items()) if year_from <= y <= year_to
+              for n in range(1, max(nums) + 1) if n not in nums]
+    done = set(cat["filled"])
+    todo = [w for w in wanted if "%s|%d|%d" % w not in done]
+    print("catalog: %d acts; %d numbers missing in their year, %d still to search" % (
+        len(cat["acts"]), len(wanted), len(todo)), flush=True)
+    for n_done, (kind, year, num) in enumerate(todo):
+        found = False
+        for page in range(8):
+            rows = _search_retry(breaker, "%s %d/%d" % (kind, num, year), numar=num, an=year, page=page)
+            if not rows:
+                break
+            later = False
+            for r in rows:
+                m = TITLE_YEAR.search(r["titlu"])
+                if m and int(m.group(1)) > year:
+                    later = True
+                if (m and int(m.group(1)) == year and r["numar"] == str(num)
+                        and WANTED.match(r["tip"]) and _kind(r["tip"]) == kind):
+                    found = _add(cat, r) or found
+            if found or later or len(rows) < 10:
+                break
+        cat["filled"].append("%s|%d|%d" % (kind, year, num))
+        if not found:
+            cat["missing"].append("%s %d/%d" % (kind, num, year))
+        if n_done % 10 == 0:
+            save()
+        if n_done % 50 == 0:
+            print("  .. gap search %d/%d, %d not found so far" % (n_done, len(todo), len(cat["missing"])), flush=True)
+    save()
+    print("catalog: complete, %d acts, %d numbers not found, %d pages skipped" % (
+        len(cat["acts"]), len(cat["missing"]), len(cat["gaps"])), flush=True)
     return cat
 
 
