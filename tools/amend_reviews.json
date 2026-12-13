@@ -1,1839 +1,2655 @@
 {
- "note": "Hand review of the differences in results/amend_check.json (13 December 2026). Classes: slip = the consolidated text is wrong; amending_act_error = the portal's copy of the amending act has the error and the consolidated text is right; later_change = a later change explains the difference; renamed = an institution or term was renamed; spelling; unresolved = not explained with the pages held; artifact = the tool compared the wrong passage.",
+ "note": "Review of the differences in results/amend_check.json (13 December 2026). Each was read twice by AI: 'first' is the first reader's class, 'second' the class of an independent reader who could not see it, 'class' the settled result. Classes: slip = the consolidated page is wrong (kind: wording; change_not_applied = an approval law or rectification was not carried over; renaming_misapplied = a renaming or act-wide replacement was applied twice, half or to the wrong form; stale_duplicate = a superseded copy of the provision is shown next to the new one); amending_act_error = the portal's copy of the amending act has the error and the consolidated text is right; later_change = a later change explains the difference; renamed = only an institution's name differs (the note says whether the renaming act was found); spelling; artifact = the tool compared the wrong passage.",
  "reviews": {
-  "2b5f7ba87004": {
+  "7b79de82a2f6": {
    "class": "slip",
-   "note": "Art. 2 reads 'art. l' and 'stagiu miliar'; the amending law has 'art. 1' and 'stagiu militar'.",
-   "act": "36468",
-   "art": "2",
-   "path": ""
-  },
-  "e20a2a37ba56": {
-   "class": "slip",
-   "note": "'contractantate' for 'contractante'.",
-   "act": "29296",
-   "art": "1",
-   "path": "f)"
-  },
-  "4883f3b77ad4": {
-   "class": "slip",
-   "note": "'responsabilității' for 'responsabilități'.",
-   "act": "77924",
-   "art": "28",
-   "path": "(3)/d)"
-  },
-  "b6af83a05fe4": {
-   "class": "slip",
-   "note": "'responsabilității' for 'responsabilități'.",
-   "act": "77924",
-   "art": "40",
-   "path": "(2)"
-  },
-  "be0d81e5ef4e": {
-   "class": "slip",
-   "note": "'responsabilității' for 'responsabilități'.",
-   "act": "77924",
-   "art": "44",
-   "path": "(2)"
-  },
-  "15b5525d76c0": {
-   "class": "slip",
-   "note": "The words 'și județene' after 'curse regulate locale' in point 60 of Legea 328/2018 are missing; no later change is recorded.",
-   "act": "81267",
-   "art": "31",
-   "path": ""
-  },
-  "9c7639a222c5": {
-   "class": "slip",
-   "note": "Legea 155/2022 (the approval law) changed this paragraph in OG 10/2021 to 'emise de către organismele de control'; the consolidated text still has 'emise către' and cites only the ordinance.",
-   "act": "21942",
-   "art": "5",
-   "path": "(2)"
-  },
-  "6f75677af92a": {
-   "class": "slip",
-   "note": "The page carries letter d) twice, once with 60% and once with 50% (the 2006 law says 50%); the parser read the first.",
+   "note": "Consolidated reads 'ministrului culturii si culturii si identitatii nationale' (doubled words, not a real title) where Law 303/2008 pt. 4 (page 100847) enacted 'ministrului culturii si cultelor'; it looks like a botched automatic renaming (alin. (1) now says 'Ministerul Culturii si Identitatii Nationale'), and no note in page 63969 explains it.",
    "act": "63969",
-   "art": "30",
-   "path": "d)"
+   "art": "50",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "renaming_misapplied"
   },
-  "8e0dea9c2e2e": {
-   "class": "amending_act_error",
-   "note": "The amending text on the portal has 'Regulamentul (UE) nr. 575/3013'; the consolidated text has 575/2013.",
-   "act": "78313",
-   "art": "165",
-   "path": ""
+  "a0e668850b1c": {
+   "class": "renamed",
+   "note": "Only the ministry name differs (Ministerul Dezvoltarii, Lucrarilor Publice si Locuintelor -> Ministerul Lucrarilor Publice, Dezvoltarii si Administratiei). Traced: the footnote under art. 20 (2^1) in page 284974 cites OUG 221/2008 and art. 16 (1) d) of OUG 68/2019 (the intermediate renamings are not all listed).",
+   "act": "284974",
+   "art": "20",
+   "path": "(2^1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
-  "6b1e84f32bc1": {
-   "class": "amending_act_error",
-   "note": "The amending law cites 'Legea nr. 180/2001'; the consolidated text has the right number, 180/2002, without a note.",
-   "act": "127186",
+  "5f728b86596a": {
+   "class": "renamed",
+   "note": "Only 'Ministerului Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Ministerului Agriculturii si Dezvoltarii Rurale' differs. Not traced: no renaming note found in page 49511.",
+   "act": "49511",
+   "art": "26",
+   "path": "(7)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "03eea6f00950": {
+   "class": "renamed",
+   "note": "Only 'ministrului justitiei si libertatilor cetatenesti' -> 'ministrului justitiei' differs. Not traced: no renaming note found in page 57732.",
+   "act": "57732",
+   "art": "67^1",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "5b24b6eadc52": {
+   "class": "slip",
+   "note": "Legea 202/2009 names 'Ministerul Educației, Cercetării și Inovării' twice in this article. The consolidated text keeps the full name at the first mention and has 'Ministerului Educației' at the second, with no note. Either two words were dropped or a renaming was applied to one mention only.",
+   "act": "19077",
+   "art": "2^1",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "low",
+   "kind": "renaming_misapplied"
+  },
+  "030e15115167": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "5",
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "8fe47cd8cbf3": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "11",
+   "path": "(5)/e)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "0a85c9ba9b3f": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "11",
+   "path": "(10)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "1dadd37068a1": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "34",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "5723062d386f": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "50",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "f435644fef02": {
+   "class": "renamed",
+   "note": "Only 'comunitar(a/e)' -> '(a/ale) Uniunii Europene' differs. Traced: header note in page 83244 citing art. II of OUG 5/2020, which replaces the term 'comunitar' throughout OUG 43/2007, applied directly in the consolidated text.",
+   "act": "83244",
+   "art": "69",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "83f81fd69406": {
+   "class": "later_change",
+   "note": "No note on the provision in page 24015, but art. XI of Law 78/2021 (held page 240953) replaces throughout OG 78/2000 'vehicul' with 'vehicul rutier', 'comercializate' with 'introduse pe piata, puse la dispozitie pe piata' and 'comercializarii' with 'introducerii pe piata, punerii la dispozitie pe piata'; this explains 'comercializate' -> 'introduse pe piata, puse la dispozitie pe piata' here.",
+   "act": "24015",
    "art": "1",
-   "path": "(2^1)"
+   "path": "(1)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
   },
-  "63005c3b4df7": {
-   "class": "amending_act_error",
-   "note": "The amending text has 'alin. (1) ti (2)'; the consolidated text has 'și'.",
-   "act": "78313",
-   "art": "37",
-   "path": "(3)"
+  "a35deae33282": {
+   "class": "later_change",
+   "note": "No note on the provision in page 24015, but art. XI of Law 78/2021 (held page 240953) replaces throughout OG 78/2000 'vehicul' with 'vehicul rutier', 'comercializate' with 'introduse pe piata, puse la dispozitie pe piata' and 'comercializarii' with 'introducerii pe piata, punerii la dispozitie pe piata'; this explains 'vehicule' -> 'vehicule rutiere' and 'comercializarii' -> 'introducerii pe piata, punerii la dispozitie pe piata' here.",
+   "act": "24015",
+   "art": "1",
+   "path": "(2)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
   },
-  "72c80fa99aaf": {
-   "class": "amending_act_error",
-   "note": "The amending text has 'capitatul'; the names in guillemets are missing from the portal's copy of the amending act.",
-   "act": "11283",
-   "art": "18",
-   "path": "(3)"
+  "e16a7214ff58": {
+   "class": "later_change",
+   "note": "No note on the provision in page 24015, but art. XI of Law 78/2021 (held page 240953) replaces throughout OG 78/2000 'vehicul' with 'vehicul rutier', 'comercializate' with 'introduse pe piata, puse la dispozitie pe piata' and 'comercializarii' with 'introducerii pe piata, punerii la dispozitie pe piata'; this explains 'vehiculele' -> 'vehiculele rutiere' here.",
+   "act": "24015",
+   "art": "13",
+   "path": "(6)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "4ac20ec37fe0": {
+   "class": "later_change",
+   "note": "No note on the provision in page 24015, but art. XI of Law 78/2021 (held page 240953) replaces throughout OG 78/2000 'vehicul' with 'vehicul rutier', 'comercializate' with 'introduse pe piata, puse la dispozitie pe piata' and 'comercializarii' with 'introducerii pe piata, punerii la dispozitie pe piata'; this explains 'vehiculelor' -> 'vehiculelor rutiere' here.",
+   "act": "24015",
+   "art": "15",
+   "path": "(1)/u)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "3db273e036bc": {
+   "class": "renamed",
+   "note": "Only 'Ministerul Administratiei si Internelor / ministrului administratiei si internelor' -> 'Ministerul Afacerilor Interne / ministrului afacerilor interne' differs. Not traced: no renaming note in page 81819.",
+   "act": "81819",
+   "art": "17",
+   "path": "(5^1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "786197d00d0e": {
+   "class": "renamed",
+   "note": "Only 'Autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222 citing pt. 3 of art. I of OUG 43/2023, which replaces that phrase throughout the ordinance, applied directly in the consolidated text.",
+   "act": "38222",
+   "art": "65",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "41b8297a2345": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "7",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "da61313cbbd8": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "10",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "ef4a6bc6882e": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "10",
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "b1ab1bb7185d": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "12",
+   "path": "(6)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "156490121678": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "13",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "f0a05e513923": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "32",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "6e4670305e5b": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "34",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "1d416fd86963": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "35",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "7849a2a30356": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "40",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "cfad2bb77aa3": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "41^1",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "69885545bad9": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "51",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "17fbfd25e45f": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "51",
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "c4d9ebddec56": {
+   "class": "renamed",
+   "note": "Only 'Agriculturii, Padurilor si Dezvoltarii Rurale' -> 'Agriculturii si Dezvoltarii Rurale' (ministry/minister) differs. Traced: header note in page 90207 citing HG 30/2017 on the organisation of Ministerul Agriculturii si Dezvoltarii Rurale, saying the ministry names were replaced automatically in the consolidated text.",
+   "act": "90207",
+   "art": "52",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "aa5465f7f5a2": {
+   "class": "renamed",
+   "note": "Only 'Autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222 citing pt. 3 of art. I of OUG 43/2023, which replaces that phrase throughout the ordinance, applied directly in the consolidated text.",
+   "act": "38222",
+   "art": "47",
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "493bf478d3e8": {
+   "class": "artifact",
+   "note": "No real difference: the marginal title 'Principiul echilibrului' sits before the article heading in the amending act and inside the consolidated text.",
+   "act": "73527",
+   "art": "13",
+   "path": "",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "97aa77ab4a57": {
+   "class": "artifact",
+   "note": "No difference in the provision: page 120026 pt. 37 matches word for word; the consolidated text only carries the marginal title 'Exceptii' with a footnote marker '*)'.",
+   "act": "73527",
+   "art": "75^1",
+   "path": "",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "2b506beb2edc": {
+   "class": "artifact",
+   "note": "No real difference: art. 38 in page 32589 matches pt. 26 of Law 230/2010 (page 124159) for alin. (1)-(3); the sheet's consolidated text lost the linked act names and paragraph numbers in extraction (alin. (4) was later repealed by Law 255/2013, as noted).",
+   "act": "32589",
+   "art": "38",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "31f925bb1115": {
+   "class": "later_change",
+   "note": "Only 'Comisia' -> 'CNCAN' differs; header note in page 8583 cites pt. 82 of art. I of Law 63/2018, which replaces the term 'Comisie' with 'CNCAN' throughout the law.",
+   "act": "8583",
+   "art": "34",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "9cd87ba2a6de": {
+   "class": "renamed",
+   "note": "Only ministry names differ (Administratiei si Internelor -> Afacerilor Interne; Muncii, Familiei si Protectiei Sociale -> Muncii si Justitiei Sociale; Transporturilor si Infrastructurii -> Transporturilor, twice). Not traced: no renaming note in page 4137.",
+   "act": "4137",
+   "art": "23",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "aa54b6827ad6": {
+   "class": "renamed",
+   "note": "Only 'Autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222 citing pt. 3 of art. I of OUG 43/2023, which replaces that phrase throughout the ordinance, applied directly in the consolidated text.",
+   "act": "38222",
+   "art": "29",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "9d7e8fa4b3a0": {
+   "class": "renamed",
+   "note": "Only 'Autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222 citing pt. 3 of art. I of OUG 43/2023, which replaces that phrase throughout the ordinance, applied directly in the consolidated text.",
+   "act": "38222",
+   "art": "44",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "db2828eb79d2": {
+   "class": "renamed",
+   "note": "Only 'Autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222 citing pt. 3 of art. I of OUG 43/2023, which replaces that phrase throughout the ordinance, applied directly in the consolidated text.",
+   "act": "38222",
+   "art": "81",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "5c7a4585c1cd": {
+   "class": "artifact",
+   "note": "No real difference: the guillemets around 'Bunuri si servicii' appear as 'lt; lt; ... gt; gt;' in the amending copy.",
+   "act": "45958",
+   "art": "19",
+   "path": "(4)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "a2c451b2889d": {
+   "class": "renamed",
+   "note": "Only 'Ministerul Muncii, Familiei si Protectiei Sociale' -> 'Ministerul Muncii si Justitiei Sociale' differs. Not traced: no renaming note in page 124331.",
+   "act": "124331",
+   "art": "27",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "9c2cb2e2a0ee": {
+   "class": "renamed",
+   "note": "Only 'Ministerului Administratiei si Internelor' -> 'Ministerului Afacerilor Interne' differs. Not traced: no renaming note found in page 41005.",
+   "act": "41005",
+   "art": "15",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "d59b3bb0a7c7": {
+   "class": "slip",
+   "note": "OUG 71/2011 art. II pt. 2 (page 131261) enacts art. 5^4 as unnumbered paragraphs; the consolidated page 2330 numbers them and labels the first '(!)' instead of '(1)' (the next is '(2)'), a typing slip in the paragraph label; the wording itself is identical and no note explains it.",
+   "act": "2330",
+   "art": "5^4",
+   "path": "",
+   "first": "artifact",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "wording"
+  },
+  "c1844ba3c6ac": {
+   "class": "later_change",
+   "note": "Wording is identical (word-diffed in full) except 'sefului inspectoratului judetean al politiei de frontiera' -> 'sefului serviciului teritorial al politiei de frontiera', which pt. 8 of art. III of the same Law 280/2011 (page 133623) replaces throughout the ordinance, as the portal note itself says.",
+   "act": "29296",
+   "art": "75",
+   "path": "e)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "50fbe785bb20": {
+   "class": "later_change",
+   "note": "Wording is identical (word-diffed in full) except 'sefului inspectoratului judetean al politiei de frontiera' -> 'sefului serviciului teritorial al politiei de frontiera', which pt. 8 of art. III of the same Law 280/2011 (page 133623) replaces throughout the ordinance, as the portal note itself says.",
+   "act": "29296",
+   "art": "75",
+   "path": "f)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "3524f257a00c": {
+   "class": "artifact",
+   "note": "Wrong passage compared: art. 76 (2^1) was changed only by the phrase replacement in pt. 8 of art. III of Law 280/2011 ('seful inspectoratului judetean' -> 'seful serviciului teritorial al politiei de frontiera'); the tool matched it against art. 75 e) in pt. 7.",
+   "act": "29296",
+   "art": "76",
+   "path": "(2^1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "de64fef5a26d": {
    "class": "later_change",
    "note": "A phrase replacement of 20 May 2018 (Legea 260/2017) is noted on the paragraph.",
    "act": "24006",
    "art": "4",
-   "path": "(10)"
+   "path": "(10)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
-  "17b8da63e2e5": {
-   "class": "later_change",
-   "note": "The act replaces 'gospodărire' with 'gestionare' throughout.",
-   "act": "8583",
+  "7f0b0957e78e": {
+   "class": "artifact",
+   "note": "No real difference: the superscript in 'm2' (square metres) is rendered 'my' in the amending copy (page 136443); the rest is identical.",
+   "act": "78673",
+   "art": "10",
+   "path": "(3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "3cfaba8b1e67": {
+   "class": "renamed",
+   "note": "Only 'ministrului administratiei si internelor' -> 'ministrului afacerilor interne' differs. Not traced: no renaming note in page 81819.",
+   "act": "81819",
+   "art": "9",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "8cfbdf210a43": {
+   "class": "renamed",
+   "note": "Only 'Ministerul Educatiei, Cercetarii, Tineretului si Sportului' -> 'Ministerul Educatiei Nationale' differs. Not traced: no renaming note in page 124331.",
+   "act": "124331",
    "art": "2",
-   "path": "a)"
+   "path": "(5)/m)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
-  "7324a9f87fe1": {
-   "class": "later_change",
-   "note": "OUG 68/2013 point 41 replaces 'concurs de management' with 'concurs de proiecte de management' throughout.",
-   "act": "99863",
-   "art": "3^1",
-   "path": ""
-  },
-  "caed56acb7cf": {
-   "class": "later_change",
-   "note": "Same replacement as art. 3^1.",
-   "act": "99863",
-   "art": "33",
-   "path": "(1)"
-  },
-  "abe03cbe4662": {
-   "class": "later_change",
-   "note": "Legea 21/2019 replaces 'cooperativă' with 'cooperativă agricolă' throughout.",
-   "act": "58004",
-   "art": "15",
-   "path": "(5^1)"
-  },
-  "0ae330b40240": {
-   "class": "later_change",
-   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
-   "act": "127831",
-   "art": "4",
-   "path": "(4)"
-  },
-  "df929356e298": {
-   "class": "later_change",
-   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
-   "act": "127831",
-   "art": "4",
-   "path": "(6)"
-  },
-  "392c277fc292": {
-   "class": "later_change",
-   "note": "Point 80 of the same ordinance replaces 'asociații de întreprinderi' throughout.",
-   "act": "307731",
-   "art": "44",
-   "path": "(1)"
-  },
-  "5829b83c778e": {
-   "class": "later_change",
-   "note": "Point 16 of the same ordinance replaces 'Lista patrimoniului mondial' with 'LPM' throughout.",
-   "act": "20779",
-   "art": "17",
-   "path": ""
-  },
-  "c8ad699ddfd3": {
-   "class": "later_change",
-   "note": "OG 25/2024 moved the date from 31 July to 30 September 2024 (footnote on the page).",
-   "act": "270564",
-   "art": "35^1",
-   "path": ""
-  },
-  "c5c7b40670ee": {
-   "class": "later_change",
-   "note": "A rectification of 12 July 2024 changed the phrase.",
-   "act": "52681",
-   "art": "52",
-   "path": "(1)"
-  },
-  "186e932172fc": {
-   "class": "later_change",
-   "note": "The approval law (Legea 175/2006) changed this point of the ordinance; the note says so.",
-   "act": "53946",
-   "art": "4",
-   "path": "(1)"
-  },
-  "83f81fd69406": {
-   "class": "unresolved",
-   "note": "'comercializate' became 'introduse pe piață, puse la dispoziție pe piață'; no replacing act found among the pages held.",
-   "act": "24015",
-   "art": "1",
-   "path": "(1)"
-  },
-  "a35deae33282": {
-   "class": "unresolved",
-   "note": "Same as art. 1 alin. (1).",
-   "act": "24015",
-   "art": "1",
-   "path": "(2)"
-  },
-  "f1f453d37d86": {
-   "class": "unresolved",
-   "note": "The act was restored after OUG 91/2016 was rejected; the restored text has 'copie pozitivă', the 2006 law 'copie'.",
-   "act": "63969",
-   "art": "8",
-   "path": "(2)"
-  },
-  "166f03f0f1c1": {
-   "class": "unresolved",
-   "note": "Restored after the rejection of OUG 91/2016; the 2006 law also names the Centre and interest.",
-   "act": "63969",
-   "art": "15",
-   "path": "(1)"
-  },
-  "9e4071bf3829": {
-   "class": "unresolved",
-   "note": "Restored after the rejection of OUG 91/2016; the 2006 law has 'Dobânzile și penalitățile'.",
-   "act": "63969",
-   "art": "15",
-   "path": "(3)"
-  },
-  "c872478cf84f": {
-   "class": "unresolved",
-   "note": "Restored after the rejection of OUG 91/2016; the wording differs from the 2006 law.",
-   "act": "63969",
-   "art": "51",
-   "path": "(4)"
-  },
-  "64b7544413aa": {
-   "class": "unresolved",
-   "note": "Restored after the rejection of OUG 91/2016; two words differ from the 2006 law.",
-   "act": "63969",
-   "art": "52",
-   "path": "(1)/c)"
+  "f0c0914c4b4f": {
+   "class": "artifact",
+   "note": "No real difference: art. 5 has an introductory part and letters a)-f); a full word-diff of art. 5 in page 1440 against art. 34 of Law 187/2012 (page 142722) shows identical text.",
+   "act": "1440",
+   "art": "5",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "7f374f5b3e62": {
    "class": "spelling",
    "note": "The consolidated text keeps the older spelling ('pînă', 'săvîrșirea').",
    "act": "19",
    "art": "84",
-   "path": ""
+   "path": "",
+   "first": "spelling",
+   "second": "spelling",
+   "second_confidence": "high"
   },
-  "85c8c6151f5e": {
+  "8a3f75083dbf": {
    "class": "spelling",
-   "note": "'specificându-se' against 'specificindu-se' in the amending text.",
-   "act": "41006",
-   "art": "15",
-   "path": "(1^1)"
+   "note": "The tool compared the introductory part against the end of the list; reading art. 4 in page 218 against art. 24 pt. 2 of Law 187/2012 (page 142722), the only difference is 'savirsirea' (i-circumflex, twice) for the enacted 'savarsirea'.",
+   "act": "218",
+   "art": "4",
+   "path": "",
+   "first": "artifact",
+   "second": "spelling",
+   "second_confidence": "high"
   },
-  "a0e668850b1c": {
+  "80467fad1f46": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
+   "note": "Only 'Comisiei' -> 'A.S.F.'. Traced: header note in page 56510 says that under OUG 174/2022 the names 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' are replaced by 'Autoritatea de Supraveghere Financiara'/'A.S.F.', done automatically in the consolidated form; amending page 142722 pct. 2 reads 'Comisiei'.",
+   "act": "56510",
+   "art": "144",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "33e90225c3fd": {
+   "class": "renamed",
+   "note": "Only the ministry name differs (Ministerul Muncii, Familiei, Protectiei Sociale si Persoanelor Varstnice -> Ministerul Muncii si Solidaritatii Sociale). Not traced: no note or provision in page 71808 explains the renaming (it is the only occurrence of the new name).",
+   "act": "71808",
+   "art": "20",
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "346009e916e3": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
+   "act": "284974",
+   "art": "6",
+   "path": "(4)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "1cf14074cae4": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
+   "act": "284974",
+   "art": "10",
+   "path": "(10)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "93b2bfeacab7": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
+   "act": "284974",
+   "art": "11",
+   "path": "(8)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "509176b90151": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
    "act": "284974",
    "art": "20",
-   "path": "(2^1)"
+   "path": "(3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
-  "9cd87ba2a6de": {
+  "158791252dae": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
+   "act": "284974",
+   "art": "29",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "cd05c682f6c9": {
+   "class": "artifact",
+   "note": "Art. 50 lit. a) of Legea 165/2013 only replaces a phrase ('despagubiri acordate in conditiile prevederilor speciale...' -> 'masuri compensatorii in conditiile legii privind unele masuri pentru finalizarea procesului de restituire...'); the consolidated paragraph contains the new phrase verbatim, so the tool compared a whole paragraph with the replacement point. No real difference.",
+   "act": "284974",
+   "art": "31",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "80bce789b7ce": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
-   "act": "4137",
+   "note": "Introductory part of a list; the only wording difference is the ministry name (Ministerul Muncii, Familiei, Protectiei Sociale si Persoanelor Varstnice -> Ministerul Muncii si Justitiei Sociale). Not traced: no renaming note found in page 142677 (lit. b) of the same article still carries the old name inside a decision title).",
+   "act": "142677",
+   "art": "37",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "8ea7fbf00b7d": {
+   "class": "later_change",
+   "note": "OUG 68/2013 art. I pct. 39 (page 149309) enacted 'concurs de management'; the consolidated intro reads 'concurs de proiecte de management'. The note attached in page 99863 and pct. 29 of Legea 185/2014 (page 164303), which rewrote pct. 41 lit. a) of OUG 68/2013 to replace «concurs de management» with «concurs de proiecte de management» throughout, explain it. The tool also matched the wrong part (lit. b) rather than the intro).",
+   "act": "99863",
+   "art": "45",
+   "path": "",
+   "first": "artifact",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "eea2205b8b58": {
+   "class": "artifact",
+   "note": "No real difference: guillemets vs straight quotes and 'nr 111/2011' without the full stop in the consolidated page 146127 (punctuation only).",
+   "act": "146127",
+   "art": "5",
+   "path": "(8)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "f99da844e9c5": {
+   "class": "renamed",
+   "note": "Only the ministry/minister name differs (muncii, familiei, protectiei sociale si persoanelor varstnice -> muncii si justitiei sociale). Not traced: page 33919 has no note or replacement provision explaining the renaming near art. 107-109 or in the header notes.",
+   "act": "33919",
+   "art": "107",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "290844231ace": {
+   "class": "renamed",
+   "note": "Only the ministry/minister name differs (muncii, familiei, protectiei sociale si persoanelor varstnice -> muncii si justitiei sociale). Not traced: page 33919 has no note or replacement provision explaining the renaming near art. 107-109 or in the header notes.",
+   "act": "33919",
+   "art": "107",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "d863c4c1ca0f": {
+   "class": "renamed",
+   "note": "Only the ministry/minister name differs (muncii, familiei, protectiei sociale si persoanelor varstnice -> muncii si justitiei sociale). Not traced: page 33919 has no note or replacement provision explaining the renaming near art. 107-109 or in the header notes.",
+   "act": "33919",
+   "art": "107",
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "c53fe8cdd00d": {
+   "class": "renamed",
+   "note": "Only the ministry/minister name differs (muncii, familiei, protectiei sociale si persoanelor varstnice -> muncii si justitiei sociale). Not traced: page 33919 has no note or replacement provision explaining the renaming near art. 107-109 or in the header notes.",
+   "act": "33919",
+   "art": "109",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "f73f24b05d46": {
+   "class": "artifact",
+   "note": "The consolidated extract is the introductory part of art. 9 plus its closing paragraph with lit. a)-e) left out; page 2144 and amending page 150697 (art. 30 pct. 1) both have the same intro, list a)-e) and the same final sentence about laboratories. No real difference.",
+   "act": "2144",
+   "art": "9",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "72c80fa99aaf": {
+   "class": "amending_act_error",
+   "note": "The amending text has 'capitatul'; the names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "11283",
+   "art": "18",
+   "path": "(3)",
+   "first": "amending_act_error",
+   "second": "amending_act_error",
+   "second_confidence": "medium"
+  },
+  "a2e11f710eff": {
+   "class": "artifact",
+   "note": "Only the names in guillemets «Compania nationala de transporturi aeriene romane - TAROM» are missing from the amending copy (page 15106 pct. 15 shows them as empty <>); the rest is identical.",
+   "act": "11283",
+   "art": "19",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "17b8da63e2e5": {
+   "class": "later_change",
+   "note": "The act replaces 'gospodărire' with 'gestionare' throughout.",
+   "act": "8583",
+   "art": "2",
+   "path": "a)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "c66479148d56": {
+   "class": "renamed",
+   "note": "Only 'Comisie' -> 'CNCAN'. Traced: header note in page 8583 says pct. 82 of art. I of Legea 63/2018 replaces the term 'Comisie' with 'CNCAN' throughout the law, applied directly in the consolidated form.",
+   "act": "8583",
    "art": "23",
-   "path": ""
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "261bd4c7b9fe": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 36 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "54",
+   "path": "(1)/e)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "c271829ca16c": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 37 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "54",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "8571e7bca44e": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 62 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "89",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "8e0dea9c2e2e": {
+   "class": "amending_act_error",
+   "note": "The amending text on the portal has 'Regulamentul (UE) nr. 575/3013'; the consolidated text has 575/2013.",
+   "act": "78313",
+   "art": "165",
+   "path": "",
+   "first": "amending_act_error",
+   "second": "amending_act_error",
+   "second_confidence": "high"
+  },
+  "c32acad48f99": {
+   "class": "artifact",
+   "note": "Only the superscript rendering differs: 'alin. (2^1)' in page 78313 vs 'alin. (21)' in the amending copy (page 154066 pct. 98), plus a footnote mark '*)' in the consolidated text. No real difference.",
+   "act": "78313",
+   "art": "173",
+   "path": "(2^3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "dd81a0890742": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 133 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "198",
+   "path": "",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "f1705e9ac32e": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 134 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "200",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "dfc6e73d69b0": {
+   "class": "later_change",
+   "note": "'o societate prestatoare de servicii auxiliare' (pct. 136 of art. VIII of OUG 113/2013) vs 'o intreprindere prestatoare de servicii auxiliare'. Explained by art. IX lit. k) of the same OUG 113/2013 (read in page 154066), cited in the portal note.",
+   "act": "78313",
+   "art": "203",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "f6629dc65c4e": {
+   "class": "later_change",
+   "note": "'societate(a)-mama' in pct. 139 of art. VIII of OUG 113/2013 vs 'intreprindere(a)-mama' in the consolidated text. Explained by art. IX lit. j) of the same OUG 113/2013 (read in page 154066: \"societate-mama\" cu \"intreprindere-mama\"), which the portal note itself cites ('Totodata ... lit. j) a art. IX ... prin inlocuirea unei sintagme').",
+   "act": "78313",
+   "art": "206",
+   "path": "(1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "6b1e84f32bc1": {
+   "class": "amending_act_error",
+   "note": "The amending law cites 'Legea nr. 180/2001'; the consolidated text has the right number, 180/2002, without a note.",
+   "act": "127186",
+   "art": "1",
+   "path": "(2^1)",
+   "first": "amending_act_error",
+   "second": "amending_act_error",
+   "second_confidence": "high"
+  },
+  "033a32560cfb": {
+   "class": "artifact",
+   "note": "Pct. 21 of art. I of Legea 62/2014 (page 157929) only replaces the phrase 'presedintele autoritatii...' with 'conducatorul autoritatii administratiei publice centrale cu atributii in domeniul intreprinderilor mici si mijlocii'; the consolidated alin. (6) contains the new phrase. The tool matched an unrelated passage (pct. 3).",
+   "act": "53946",
+   "art": "25",
+   "path": "(6)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "c27180fb1f79": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
+   "note": "Only the ministry name differs. Traced: header note in page 30160 says pct. 10 of art. I of OG 16/2021 replaces 'Ministerul Dezvoltarii Regionale si Administratiei Publice' with 'Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei' throughout, done directly in the consolidated text.",
    "act": "30160",
    "art": "6",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "7324a9f87fe1": {
+   "class": "later_change",
+   "note": "OUG 68/2013 point 41 replaces 'concurs de management' with 'concurs de proiecte de management' throughout.",
+   "act": "99863",
+   "art": "3^1",
+   "path": "",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "caed56acb7cf": {
+   "class": "later_change",
+   "note": "Same replacement as art. 3^1.",
+   "act": "99863",
+   "art": "33",
+   "path": "(1)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "a056d48c2f8b": {
+   "class": "artifact",
+   "note": "Only the superscript rendering differs: 'art. 9^2 alin. (8)' in the consolidated text vs 'art. 92 alin. (8)' in the amending copy.",
+   "act": "53662",
+   "art": "9^3",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "71df0df5aa05": {
-   "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
+   "class": "slip",
+   "note": "OUG 148/2022 art. III replaces the directorate's name with 'Direcția generală permise de conducere și înmatriculări'. The consolidated text has a mix of old and new, 'Direcția generală permise de conducere și înmatriculare a vehiculelor'; the page uses both forms.",
    "act": "30395",
    "art": "11^5",
-   "path": "(1)/l)"
+   "path": "(1)/l)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "medium",
+   "kind": "renaming_misapplied"
   },
-  "f2e2e0524ffc": {
+  "cdd7e30e41c3": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
-   "act": "30395",
-   "art": "11^6",
-   "path": ""
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: header note in page 38222 says pct. 3 of art. I of OUG 43/2023 replaces 'autoritatea de stat pentru cercetare-dezvoltare' with 'Ministerul Cercetarii, Inovarii si Digitalizarii' throughout, done directly in the consolidated text.",
+   "act": "38222",
+   "art": "58",
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
-  "35ef9f133d36": {
+  "9f91a89bcd9b": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
-   "act": "8565",
-   "art": "69",
-   "path": ""
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: header note in page 38222 says pct. 3 of art. I of OUG 43/2023 replaces 'autoritatea de stat pentru cercetare-dezvoltare' with 'Ministerul Cercetarii, Inovarii si Digitalizarii' throughout, done directly in the consolidated text.",
+   "act": "38222",
+   "art": "60",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
-  "a92bf67c5f97": {
+  "a499457ce1bf": {
    "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
-   "act": "67720",
-   "art": "34^1",
-   "path": "(9)"
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: header note in page 38222 says pct. 3 of art. I of OUG 43/2023 replaces 'autoritatea de stat pentru cercetare-dezvoltare' with 'Ministerul Cercetarii, Inovarii si Digitalizarii' throughout, done directly in the consolidated text.",
+   "act": "38222",
+   "art": "68",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
-  "992a508386e9": {
-   "class": "renamed",
-   "note": "An institution was renamed after the amendment.",
-   "act": "151042",
-   "art": "13",
-   "path": "(5)"
+  "180d73e2c797": {
+   "class": "artifact",
+   "note": "The consolidated extract is the introductory part of alin. (6) plus its closing paragraph with the list a)-... left out; amending page 171011 has the same intro and the same closing sentence ('Organizatiile profesionale reprezentative ... pot prezenta Comisiei sugestii...'). No real difference.",
+   "act": "52433",
+   "art": "3",
+   "path": "(6)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
-  "6cd23b4c68c9": {
+  "218afc11cc2e": {
+   "class": "artifact",
+   "note": "The consolidated extract is the intro of lit. b) plus the closing sentence with points 1-2 left out; amending page 171011 pct. 14 and page 52433 have identical intro, points and closing sentence ('Experienta profesionala de un an nu poate fi solicitata...'). No real difference.",
+   "act": "52433",
+   "art": "22",
+   "path": "(1)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "6941226ffc91": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "24",
+   "path": "(3)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "86da748b75a5": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "26",
+   "path": "(9)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "b5b0e0c73970": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "101",
+   "path": "(2)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "949327e39b06": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "150",
+   "path": "(5)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "9f89bbc24755": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "153",
+   "path": "(3)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "a8d38ceb6938": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "154",
+   "path": "(2)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "3e66b7f06351": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "164",
+   "path": "(6)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "919f350e04f6": {
+   "class": "artifact",
+   "note": "Pct. 2 of art. III of OUG 50/2015 (page 172600) only replaces a phrase in the listed provisions (this one included) with 'ordin al ministrului dezvoltarii regionale si administratiei publice, cu avizul Ministerului Finantelor Publice'; the consolidated letter contains that phrase verbatim plus its own unchanged ending. No real difference.",
+   "act": "170007",
+   "art": "247",
+   "path": "(5)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "fb23dd0ce574": {
    "class": "later_change",
-   "note": "The threshold was updated afterwards (footnote on the page).",
-   "act": "134160",
-   "art": "136",
-   "path": "(2)/a)"
+   "note": "Legea 319/2015 (page 173893) enacted 'arme si munitii'; consolidated page 53150 has 'arme, componente esentiale si munitii'. Header note in page 53150: pct. 56 of art. I of Legea 196/2019 replaces 'arme si munitii' with 'arme, componente esentiale si munitii' throughout the law (with exceptions not covering this article), done directly in the consolidated text.",
+   "act": "53150",
+   "art": "7",
+   "path": "(1^1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
   },
-  "32cc9961eca4": {
+  "91f0a9228981": {
    "class": "later_change",
-   "note": "The threshold was updated afterwards (footnote on the page).",
-   "act": "134160",
-   "art": "136",
-   "path": "(2)/b)"
+   "note": "Legea 319/2015 (page 173893) enacted 'arme si munitii'; consolidated page 53150 has 'arme, componente esentiale si munitii'. Header note in page 53150: pct. 56 of art. I of Legea 196/2019 replaces 'arme si munitii' with 'arme, componente esentiale si munitii' throughout the law (with exceptions not covering this article), done directly in the consolidated text.",
+   "act": "53150",
+   "art": "7",
+   "path": "(1^2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "041a32c5ca92": {
+   "class": "later_change",
+   "note": "Legea 319/2015 (page 173893) enacted 'arme si munitii'; consolidated page 53150 has 'arme, componente esentiale si munitii'. Header note in page 53150: pct. 56 of art. I of Legea 196/2019 replaces 'arme si munitii' with 'arme, componente esentiale si munitii' throughout the law (with exceptions not covering this article), done directly in the consolidated text.",
+   "act": "53150",
+   "art": "28",
+   "path": "(2)/d)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "5101868d4e6f": {
+   "class": "later_change",
+   "note": "Legea 319/2015 (page 173893) enacted 'arme si munitii'; consolidated page 53150 has 'arme, componente esentiale si munitii'. Header note in page 53150: pct. 56 of art. I of Legea 196/2019 replaces 'arme si munitii' with 'arme, componente esentiale si munitii' throughout the law (with exceptions not covering this article), done directly in the consolidated text.",
+   "act": "53150",
+   "art": "44",
+   "path": "(1)/d)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "41cca0c558b8": {
+   "class": "later_change",
+   "note": "Only 'arme si munitii letale' -> 'arme, componente esentiale si munitii letale' differs; header note in page 53150: pct. 56 art. I of Legea 196/2019 replaced 'arme si munitii' throughout the law, applied directly in the consolidated text.",
+   "act": "53150",
+   "art": "59",
+   "path": "(2)/c)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "4f88f9363935": {
+   "class": "later_change",
+   "note": "Only 'armele si munitia' -> 'armele, componentele esentiale si munitia' differs; explained by the act-wide replacement of 'arme si munitii' by pct. 56 art. I of Legea 196/2019 (header note in page 53150), applied here to an inflected form; no provision-level note.",
+   "act": "53150",
+   "art": "70",
+   "path": "(1)/d)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "medium"
+  },
+  "bc2fd480b548": {
+   "class": "artifact",
+   "note": "Consolidated extract omits list items 1-2; in page 52433 the full lit. c) (items and the closing sentence 'Experienta profesionala de un an prevazuta la primul paragraf...') matches pct. 2 of Legea 74/2016 in page 178052.",
+   "act": "52433",
+   "art": "18",
+   "path": "c)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "d5a11337c954": {
+   "class": "artifact",
+   "note": "Only a comma after 'Legea nr. 31/1990' differs; no difference in wording.",
+   "act": "133685",
+   "art": "45",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "069ff8b39beb": {
+   "class": "later_change",
+   "note": "Only 'cooperativa' -> 'cooperativa agricola' differs; header note in page 58004: pct. 31 art. I of Legea 21/2019 replaced the phrase throughout the law, applied directly in the consolidated text.",
+   "act": "58004",
+   "art": "6",
+   "path": "e^1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "f902ee1ec69f": {
+   "class": "later_change",
+   "note": "Only 'cooperativa' -> 'cooperativa agricola' differs; header note in page 58004: pct. 31 art. I of Legea 21/2019 replaced the phrase throughout the law, applied directly in the consolidated text.",
+   "act": "58004",
+   "art": "9",
+   "path": "g)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "e9a8dd70726a": {
+   "class": "later_change",
+   "note": "Only 'cooperativa' -> 'cooperativa agricola' differs; header note in page 58004: pct. 31 art. I of Legea 21/2019 replaced the phrase throughout the law, applied directly in the consolidated text.",
+   "act": "58004",
+   "art": "11",
+   "path": "(3)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "abe03cbe4662": {
+   "class": "later_change",
+   "note": "Legea 21/2019 replaces 'cooperativă' with 'cooperativă agricolă' throughout.",
+   "act": "58004",
+   "art": "15",
+   "path": "(5^1)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "cba270f4863f": {
+   "class": "artifact",
+   "note": "Consolidated extract is art. 5 with the lettered and numbered items dropped; full art. 5 in page 18352 matches pct. 4 art. I of OG 22/2016 in page 181229.",
+   "act": "18352",
+   "art": "5",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "2b5f7ba87004": {
+   "class": "slip",
+   "note": "Art. 2 reads 'art. l' and 'stagiu miliar'; the amending law has 'art. 1' and 'stagiu militar'.",
+   "act": "36468",
+   "art": "2",
+   "path": "",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "wording"
+  },
+  "dd38a768e9a2": {
+   "class": "renamed",
+   "note": "Only 'Ministerul Mediului, Apelor si Padurilor' (OUG 85/2016, page 184075) -> 'Ministerul Mediului' differs. Not traced: no renaming note found in page 90207.",
+   "act": "90207",
+   "art": "25",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "4263724cf597": {
+   "class": "renamed",
+   "note": "Only 'Ministerului Mediului, Apelor si Padurilor' -> 'Ministerului Mediului' differs. Not traced: no renaming note found in page 90207.",
+   "act": "90207",
+   "art": "46",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "c506b4852c87": {
+   "class": "slip",
+   "note": "Page 90207 shows lit. b) of art. 62 twice: the stale 2009 version (note Legea 317/2009), which the tool extracted, followed by the 2016 version, which matches pct. 27 art. I of OUG 85/2016 word for word. The superseded copy is still shown as if in force; the new text itself is right.",
+   "act": "90207",
+   "art": "62",
+   "path": "b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
+  },
+  "3eeaef97957e": {
+   "class": "later_change",
+   "note": "Only 'state membre ale Uniunii Europene' -> 'state membre' differs; note right after the provision in page 53108: phrase replaced by art. II of the same Legea 247/2016.",
+   "act": "53108",
+   "art": "6",
+   "path": "(2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "949161ded96f": {
+   "class": "artifact",
+   "note": "Introductory part followed by a table; table rendered as box-drawing in the amending page 188317 and flattened in the consolidated page; values identical (0:1, I:0,9, II:0,8, III:0,7, IV:0,6, V:0,6).",
+   "act": "15222",
+   "art": "8",
+   "path": "(8)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "e75104621db2": {
+   "class": "artifact",
+   "note": "Only capitalisation of the first word ('Constituirea' vs 'constituirea') differs; wording identical.",
+   "act": "289662",
+   "art": "3",
+   "path": "c)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "689f155285bb": {
+   "class": "artifact",
+   "note": "Consolidated extract merges lit. a) with a1), a2), a3); in page 170037 lit. a) alone matches the amending point (pct. a = pct. a1 + pct. a2 + pct. a3), the rest are separate letters with their own notes.",
+   "act": "170037",
+   "art": "93",
+   "path": "(2)/a)",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "874d3c7d0a67": {
    "class": "later_change",
    "note": "The threshold was updated afterwards (footnote on the page).",
    "act": "178661",
    "art": "24",
-   "path": "(1)/a)"
+   "path": "(1)/a)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "c8b7b4719aad": {
    "class": "later_change",
    "note": "The threshold was updated afterwards (footnote on the page).",
    "act": "178667",
    "art": "19",
-   "path": "a)"
+   "path": "a)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "dfcf48b4991f": {
    "class": "later_change",
    "note": "The threshold was updated afterwards (footnote on the page).",
    "act": "178689",
    "art": "11",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "c87567bc5a03": {
    "class": "later_change",
    "note": "The threshold was updated afterwards (footnote on the page).",
    "act": "134160",
    "art": "134",
-   "path": "(2)/a)"
+   "path": "(2)/a)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "430153e00085": {
    "class": "later_change",
    "note": "The threshold was updated afterwards (footnote on the page).",
    "act": "134160",
    "art": "134",
-   "path": "(2)/b)"
-  },
-  "2b506beb2edc": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "32589",
-   "art": "38",
-   "path": ""
-  },
-  "d59b3bb0a7c7": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "2330",
-   "art": "5^4",
-   "path": ""
-  },
-  "3524f257a00c": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "29296",
-   "art": "76",
-   "path": "(2^1)"
-  },
-  "7f0b0957e78e": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "78673",
-   "art": "10",
-   "path": "(3)"
-  },
-  "f0c0914c4b4f": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "1440",
-   "art": "5",
-   "path": ""
-  },
-  "8a3f75083dbf": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "218",
-   "art": "4",
-   "path": ""
-  },
-  "346009e916e3": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "6",
-   "path": "(4)"
-  },
-  "1cf14074cae4": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "10",
-   "path": "(10)"
-  },
-  "93b2bfeacab7": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "11",
-   "path": "(8)"
-  },
-  "509176b90151": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "20",
-   "path": "(3)"
-  },
-  "158791252dae": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "29",
-   "path": "(1)"
-  },
-  "cd05c682f6c9": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "284974",
-   "art": "31",
-   "path": "(1)"
-  },
-  "8ea7fbf00b7d": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "99863",
-   "art": "45",
-   "path": ""
-  },
-  "eea2205b8b58": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "146127",
-   "art": "5",
-   "path": "(8)"
-  },
-  "f73f24b05d46": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "2144",
-   "art": "9",
-   "path": ""
-  },
-  "c32acad48f99": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "78313",
-   "art": "173",
-   "path": "(2^3)"
-  },
-  "033a32560cfb": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "53946",
-   "art": "25",
-   "path": "(6)"
-  },
-  "a056d48c2f8b": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "53662",
-   "art": "9^3",
-   "path": "(1)"
-  },
-  "180d73e2c797": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "52433",
-   "art": "3",
-   "path": "(6)"
-  },
-  "218afc11cc2e": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "52433",
-   "art": "22",
-   "path": "(1)/b)"
-  },
-  "6941226ffc91": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "24",
-   "path": "(3)/b)"
-  },
-  "86da748b75a5": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "26",
-   "path": "(9)/b)"
-  },
-  "b5b0e0c73970": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "101",
-   "path": "(2)/b)"
-  },
-  "949327e39b06": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "150",
-   "path": "(5)/b)"
-  },
-  "9f89bbc24755": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "153",
-   "path": "(3)/b)"
-  },
-  "a8d38ceb6938": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "154",
-   "path": "(2)/b)"
-  },
-  "3e66b7f06351": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "164",
-   "path": "(6)/b)"
-  },
-  "919f350e04f6": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "170007",
-   "art": "247",
-   "path": "(5)/b)"
-  },
-  "bc2fd480b548": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "52433",
-   "art": "18",
-   "path": "c)"
-  },
-  "d5a11337c954": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "133685",
-   "art": "45",
-   "path": "(1)"
-  },
-  "cba270f4863f": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "18352",
-   "art": "5",
-   "path": ""
-  },
-  "c506b4852c87": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "90207",
-   "art": "62",
-   "path": "b)"
-  },
-  "949161ded96f": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "15222",
-   "art": "8",
-   "path": "(8)"
-  },
-  "e75104621db2": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "289662",
-   "art": "3",
-   "path": "c)"
-  },
-  "9d3aa344b2d4": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "219812",
-   "art": "13",
-   "path": "(2)/b)"
-  },
-  "1a38ee61374f": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "19",
-   "art": "1",
-   "path": ""
-  },
-  "26c04aa7995a": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "19",
-   "art": "32^1",
-   "path": ""
-  },
-  "0c52da5c8230": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "19",
-   "art": "32^2",
-   "path": ""
-  },
-  "bd3c43042baa": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "19",
-   "art": "32^3",
-   "path": ""
-  },
-  "6fb3016049e1": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "19",
-   "art": "43",
-   "path": ""
-  },
-  "512701b36b09": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "22262",
-   "art": "89",
-   "path": "(1)/a)"
-  },
-  "935aa2b63d1c": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "22262",
-   "art": "89",
-   "path": "(1)/c)"
-  },
-  "43e7705b407c": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "22262",
-   "art": "89",
-   "path": "(1)/d)"
-  },
-  "ae84fe355169": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "22262",
-   "art": "89",
-   "path": "(1)/e)"
-  },
-  "016f9e106a86": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "255065",
-   "art": "17",
-   "path": "(8)"
-  },
-  "874ea2d68638": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "11269",
-   "art": "61",
-   "path": "(1)/b)"
-  },
-  "a175ca4577c7": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "271896",
-   "art": "207",
-   "path": "(3)"
-  },
-  "bf0c00afc21e": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "167383",
-   "art": "7",
-   "path": "(2)/e)"
-  },
-  "3e38ad165a2b": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "52909",
-   "art": "129",
-   "path": "(6)"
-  },
-  "c345fc5a722d": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "17739",
-   "art": "27",
-   "path": "(1)"
-  },
-  "10bf728dcd41": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "22262",
-   "art": "10",
-   "path": "(3)"
-  },
-  "c7e50365a01b": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "38222",
-   "art": "64",
-   "path": "(3)"
-  },
-  "e5579b715318": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "33",
-   "art": "11",
-   "path": ""
-  },
-  "0b847467675c": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "49511",
-   "art": "59",
-   "path": ""
-  },
-  "b7fd78e70bfa": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "43323",
-   "art": "111",
-   "path": "(2)"
-  },
-  "9ab837931191": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "63969",
-   "art": "21",
-   "path": "(1)/c)"
-  },
-  "e1cbed3cc8ec": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "57426",
-   "art": "12",
-   "path": ""
-  },
-  "241b4455f2d9": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "57426",
-   "art": "23",
-   "path": ""
-  },
-  "55df836d906f": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "5663",
-   "art": "38",
-   "path": "(1)/j)"
-  },
-  "f1172e35a4d2": {
-   "class": "artifact",
-   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
-   "act": "56510",
-   "art": "70",
-   "path": "c)"
-  },
-  "7b79de82a2f6": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "63969",
-   "art": "50",
-   "path": "(2)"
-  },
-  "5f728b86596a": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "49511",
-   "art": "26",
-   "path": "(7)"
-  },
-  "03eea6f00950": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "57732",
-   "art": "67^1",
-   "path": "(3)"
-  },
-  "5b24b6eadc52": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "19077",
-   "art": "2^1",
-   "path": ""
-  },
-  "030e15115167": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "5",
-   "path": "(5)"
-  },
-  "8fe47cd8cbf3": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "11",
-   "path": "(5)/e)"
-  },
-  "0a85c9ba9b3f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "11",
-   "path": "(10)"
-  },
-  "1dadd37068a1": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "34",
-   "path": "(3)"
-  },
-  "5723062d386f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "50",
-   "path": "(3)"
-  },
-  "f435644fef02": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "83244",
-   "art": "69",
-   "path": "(2)"
-  },
-  "e16a7214ff58": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
-   "act": "24015",
-   "art": "13",
-   "path": "(6)"
-  },
-  "4ac20ec37fe0": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
-   "act": "24015",
-   "art": "15",
-   "path": "(1)/u)"
-  },
-  "3db273e036bc": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "81819",
-   "art": "17",
-   "path": "(5^1)"
-  },
-  "786197d00d0e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "65",
-   "path": "(1)"
-  },
-  "41b8297a2345": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "7",
-   "path": ""
-  },
-  "da61313cbbd8": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "10",
-   "path": "(1)"
-  },
-  "ef4a6bc6882e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "10",
-   "path": "(4)"
-  },
-  "b1ab1bb7185d": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "12",
-   "path": "(6)"
-  },
-  "156490121678": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "13",
-   "path": "(1)"
-  },
-  "f0a05e513923": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "32",
-   "path": "(2)"
-  },
-  "6e4670305e5b": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "34",
-   "path": "(2)"
-  },
-  "1d416fd86963": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "35",
-   "path": "(3)"
-  },
-  "7849a2a30356": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "40",
-   "path": "(1)"
-  },
-  "cfad2bb77aa3": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "41^1",
-   "path": ""
-  },
-  "69885545bad9": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "51",
-   "path": "(2)"
-  },
-  "17fbfd25e45f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "51",
-   "path": "(4)"
-  },
-  "c4d9ebddec56": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "52",
-   "path": "(2)"
-  },
-  "aa5465f7f5a2": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "47",
-   "path": "(4)"
-  },
-  "493bf478d3e8": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "73527",
-   "art": "13",
-   "path": ""
-  },
-  "97aa77ab4a57": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "73527",
-   "art": "75^1",
-   "path": ""
-  },
-  "31f925bb1115": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "8583",
-   "art": "34",
-   "path": "(2)"
-  },
-  "aa54b6827ad6": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "29",
-   "path": "(2)"
-  },
-  "9d7e8fa4b3a0": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "44",
-   "path": "(1)"
-  },
-  "db2828eb79d2": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "81",
-   "path": ""
-  },
-  "5c7a4585c1cd": {
-   "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
-   "act": "45958",
-   "art": "19",
-   "path": "(4)"
-  },
-  "a2c451b2889d": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "124331",
-   "art": "27",
-   "path": ""
-  },
-  "9c2cb2e2a0ee": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "41005",
-   "art": "15",
-   "path": "(2)"
-  },
-  "c1844ba3c6ac": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "29296",
-   "art": "75",
-   "path": "e)"
-  },
-  "50fbe785bb20": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "29296",
-   "art": "75",
-   "path": "f)"
-  },
-  "3cfaba8b1e67": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "81819",
-   "art": "9",
-   "path": "(1)"
-  },
-  "8cfbdf210a43": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "124331",
-   "art": "2",
-   "path": "(5)/m)"
-  },
-  "80467fad1f46": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "56510",
-   "art": "144",
-   "path": ""
-  },
-  "33e90225c3fd": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "71808",
-   "art": "20",
-   "path": "(5)"
-  },
-  "80bce789b7ce": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "142677",
-   "art": "37",
-   "path": ""
-  },
-  "f99da844e9c5": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "33919",
-   "art": "107",
-   "path": "(2)"
-  },
-  "290844231ace": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "33919",
-   "art": "107",
-   "path": "(3)"
-  },
-  "d863c4c1ca0f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "33919",
-   "art": "107",
-   "path": "(4)"
-  },
-  "c53fe8cdd00d": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "33919",
-   "art": "109",
-   "path": ""
-  },
-  "a2e11f710eff": {
-   "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
-   "act": "11283",
-   "art": "19",
-   "path": ""
-  },
-  "c66479148d56": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "8583",
-   "art": "23",
-   "path": "(1)"
-  },
-  "261bd4c7b9fe": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "54",
-   "path": "(1)/e)"
-  },
-  "c271829ca16c": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "54",
-   "path": "(3)"
-  },
-  "8571e7bca44e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "89",
-   "path": "(3)"
-  },
-  "dd81a0890742": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "198",
-   "path": ""
-  },
-  "f1705e9ac32e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "200",
-   "path": "(3)"
-  },
-  "dfc6e73d69b0": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "203",
-   "path": "(1)"
-  },
-  "f6629dc65c4e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "78313",
-   "art": "206",
-   "path": "(1)"
-  },
-  "cdd7e30e41c3": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "58",
-   "path": "(5)"
-  },
-  "9f91a89bcd9b": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "60",
-   "path": "(2)"
-  },
-  "a499457ce1bf": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "38222",
-   "art": "68",
-   "path": "(3)"
-  },
-  "fb23dd0ce574": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "7",
-   "path": "(1^1)"
-  },
-  "91f0a9228981": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "7",
-   "path": "(1^2)"
-  },
-  "041a32c5ca92": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "28",
-   "path": "(2)/d)"
-  },
-  "5101868d4e6f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "44",
-   "path": "(1)/d)"
-  },
-  "41cca0c558b8": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "59",
-   "path": "(2)/c)"
-  },
-  "4f88f9363935": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53150",
-   "art": "70",
-   "path": "(1)/d)"
-  },
-  "069ff8b39beb": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "58004",
-   "art": "6",
-   "path": "e^1)"
-  },
-  "f902ee1ec69f": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "58004",
-   "art": "9",
-   "path": "g)"
-  },
-  "e9a8dd70726a": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "58004",
-   "art": "11",
-   "path": "(3)"
-  },
-  "dd38a768e9a2": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "25",
-   "path": ""
-  },
-  "4263724cf597": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "90207",
-   "art": "46",
-   "path": ""
-  },
-  "3eeaef97957e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "53108",
-   "art": "6",
-   "path": "(2)"
-  },
-  "689f155285bb": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
-   "act": "170037",
-   "art": "93",
-   "path": "(2)/a)"
+   "path": "(2)/b)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "6cd23b4c68c9": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "136",
+   "path": "(2)/a)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "32cc9961eca4": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "136",
+   "path": "(2)/b)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "849460e62af6": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Ministerul Muncii si Justitiei Sociale' (pct. 22 art. I Legea 167/2018, page 202657) -> 'Ministerul Muncii si Protectiei Sociale' differs. Not traced: no renaming note found in page 139677.",
    "act": "139677",
    "art": "102",
-   "path": "n)"
+   "path": "n)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "2ef287b88b5d": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "Only 'neuman' -> 'nonuman' differs; header note in page 157944 and art. II of the same Legea 199/2018 (page 203294) replace 'neuman' with 'nonuman' throughout the law.",
    "act": "157944",
    "art": "30",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "ae37e7f3cba0": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "Only 'neumane' -> 'nonumane' differs; header note in page 157944 and art. II of the same Legea 199/2018 (page 203294) replace 'neuman' with 'nonuman' throughout the law.",
    "act": "157944",
    "art": "33",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "d3eabb5afcb3": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "2",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "20d59d97c57b": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "49",
-   "path": "(6)"
+   "path": "(6)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "2bccda3c47be": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "70^1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "76c837624c07": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "75",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "ea12b9d14114": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "33",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "f1ce1dcedae0": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "33",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "f16d1704bb5c": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii' differs. Traced: header note in page 38222, pct. 3 art. I of OUG 43/2023 replaced the phrase throughout the ordinance, applied directly in the consolidated text.",
    "act": "38222",
    "art": "67",
-   "path": "(1^1)"
+   "path": "(1^1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "7dbee970f1f9": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'bugetul Comunitatii Europene' -> 'bugetul Uniunii Europene' (first occurrence; the second is left as 'Comunitatii Europene') differs. Traced: note after the provision in page 18165, phrase replaced by pct. 7 art. II of the same Legea 322/2018.",
    "act": "18165",
    "art": "5",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "15b5525d76c0": {
+   "class": "slip",
+   "note": "The words 'și județene' after 'curse regulate locale' in point 60 of Legea 328/2018 are missing; no later change is recorded.",
+   "act": "81267",
+   "art": "31",
+   "path": "",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "wording"
   },
   "1c69782666cb": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "artifact",
+   "note": "Only the position of the marginal title 'Asigurarea urmaririi executarii lucrarilor' relative to the article heading differs; wording identical.",
    "act": "139677",
    "art": "105",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "0ae330b40240": {
+   "class": "later_change",
+   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
+   "act": "127831",
+   "art": "4",
+   "path": "(4)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "df929356e298": {
+   "class": "later_change",
+   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
+   "act": "127831",
+   "art": "4",
+   "path": "(6)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "1f7ea8ffc685": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisia' (OUG 1/2020) -> 'A.S.F.' differs. Traced: header note in page 56510 says the names 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' are replaced by 'Autoritatea de Supraveghere Financiara'/'A.S.F.', applied automatically in the consolidated text.",
    "act": "56510",
    "art": "29",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "1dc4fb6dd8a2": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Page 228699 shows lit. b) of art. 5 (1) twice: the earlier version from Legea 220/2020 ('PFA, alti profesionisti'), which the tool extracted, then the current one ('PFA/Intreprinderi individuale/Intreprinderi familiale, ...'), which matches pct. 1 art. I of OUG 199/2020. The superseded copy is still shown as if in force; the new text itself is right.",
    "act": "228699",
    "art": "5",
-   "path": "(1)/b)"
+   "path": "(1)/b)",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
   },
   "3dd0dad21035": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Only 'vehicul' -> 'vehicul rutier' (inflected forms) differs; art. XI pct. 1 of the same Legea 78/2021 (read in amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000. No note about it in the consolidated page.",
    "act": "24015",
    "art": "1^1",
-   "path": "11."
+   "path": "11.",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "medium"
   },
   "4efa54248e32": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Only 'vehicul' -> 'vehicul rutier' (inflected forms) differs; art. XI pct. 1 of the same Legea 78/2021 (read in amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000. No note about it in the consolidated page.",
    "act": "24015",
    "art": "1^1",
-   "path": "14."
+   "path": "14.",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "medium"
   },
   "54bd44c533a8": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Only 'vehicul' -> 'vehicul rutier' (inflected forms) differs; art. XI pct. 1 of the same Legea 78/2021 (read in amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000. No note about it in the consolidated page.",
    "act": "24015",
    "art": "8",
-   "path": ""
+   "path": "",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "medium"
+  },
+  "9d3aa344b2d4": {
+   "class": "slip",
+   "note": "Page 219812 shows lit. b) of art. 13 (2) twice: the original version, which the tool extracted, then the version with 'fondurilor structurale si de investitii ... Fondul European de Ajustare la Globalizare', which matches pct. 10 art. I of OUG 60/2021 word for word. The superseded copy is still shown as if in force; the new text itself is right.",
+   "act": "219812",
+   "art": "13",
+   "path": "(2)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
+  },
+  "9c7639a222c5": {
+   "class": "slip",
+   "note": "Legea 155/2022 (the approval law) changed this paragraph in OG 10/2021 to 'emise de către organismele de control'. The consolidated text still has 'emise către' at art. 5 alin. (2); the corrected wording sits at the end of art. 2 under a note that calls it 'Alineatul (5) din Articolul 2'. The page of Legea 155/2022 itself was not read.",
+   "act": "21942",
+   "art": "5",
+   "path": "(2)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "change_not_applied"
+  },
+  "1a38ee61374f": {
+   "class": "artifact",
+   "note": "Consolidated extract skips the enumerated items (list flattened) while the tool matched the tail of the article; the article text in page 19 and in pct. 1 of Legea 182/2022 (page 256565) read the same where checked.",
+   "act": "19",
+   "art": "1",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "26c04aa7995a": {
+   "class": "artifact",
+   "note": "Consolidated extract skips the enumerated items (list flattened) while the tool matched the tail of the article; the article text in page 19 and in pct. 28 of Legea 182/2022 (page 256565) read the same where checked.",
+   "act": "19",
+   "art": "32^1",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "0c52da5c8230": {
+   "class": "artifact",
+   "note": "Consolidated extract skips the enumerated items (list flattened) while the tool matched the tail of the article; the article text in page 19 and in pct. 29 of Legea 182/2022 (page 256565) read the same where checked.",
+   "act": "19",
+   "art": "32^2",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "bd3c43042baa": {
+   "class": "artifact",
+   "note": "Consolidated extract skips the enumerated items (list flattened) while the tool matched the tail of the article; the article text in page 19 and in pct. 30 of Legea 182/2022 (page 256565) read the same where checked.",
+   "act": "19",
+   "art": "32^3",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "6fb3016049e1": {
+   "class": "artifact",
+   "note": "Consolidated extract skips the enumerated items (list flattened) while the tool matched the tail of the article; the article text in page 19 and in pct. 39 of Legea 182/2022 (page 256565) read the same where checked.",
+   "act": "19",
+   "art": "43",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "7e5d4e9a67eb": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "Only 'medicina dentara' -> 'stomatologie' differs; pct. 21 art. I of the same OUG 87/2022 (page 256714) replaces 'medicina dentara' with 'stomatologie' throughout the ordinance, and page 110922 carries 'sintagma: medicina dentara a fost inlocuita' notes.",
    "act": "110922",
    "art": "9",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "2c5fb56363e0": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "Only 'medicina dentara' -> 'stomatologie' differs; note after the provision in page 110922: phrase replaced by pct. 21 art. I of the same OUG 87/2022.",
    "act": "110922",
    "art": "9^1",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "37f2c7ceae5b": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "The consolidated page 256548 carries letter e) twice: first the superseded original (ending 'regulile de ajutor de stat regionale') and right after it the version enacted by OUG 109/2022 art. IX pct. 1 (ending 'regulile de ajutor de stat', matches the amending page) with the modification note. The tool picked the stale copy; the portal defect is the superseded text left in place, not a wording error in the new text. The superseded copy is still shown as if in force; the new text itself is right.",
    "act": "256548",
    "art": "2",
-   "path": "e)"
+   "path": "e)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
+  },
+  "512701b36b09": {
+   "class": "artifact",
+   "note": "HG 1.441/2022 art. 1 only updates the fine limits ('cele de la art. 88 lit. ..., cu amenda de la ...'); the consolidated letter keeps the law's own sentence structure with the new amounts, which match the HG. No real difference.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/a)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "935aa2b63d1c": {
+   "class": "artifact",
+   "note": "HG 1.441/2022 art. 1 only updates the fine limits ('cele de la art. 88 lit. ..., cu amenda de la ...'); the consolidated letter keeps the law's own sentence structure with the new amounts, which match the HG. No real difference.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/c)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "43e7705b407c": {
+   "class": "artifact",
+   "note": "HG 1.441/2022 art. 1 only updates the fine limits ('cele de la art. 88 lit. ..., cu amenda de la ...'); the consolidated letter keeps the law's own sentence structure with the new amounts, which match the HG. No real difference.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/d)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "ae84fe355169": {
+   "class": "artifact",
+   "note": "HG 1.441/2022 art. 1 only updates the fine limits ('cele de la art. 88 lit. ..., cu amenda de la ...'); the consolidated letter keeps the law's own sentence structure with the new amounts, which match the HG. No real difference.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/e)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "016f9e106a86": {
+   "class": "artifact",
+   "note": "Long paragraph with formulas and nested lists; I diffed the full alin. (8) in the consolidated page against pct. 6 of art. II in OUG 44/2023: word-for-word identical (1832 tokens each). The tool only compared a misaligned slice.",
+   "act": "255065",
+   "art": "17",
+   "path": "(8)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "f4178846aac3": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "'Biroul central pentru expertize tehnice judiciare' -> 'compartimentul de specialitate din Ministerul Justitiei care indeplineste atributiile...': art. II alin. (2) of the same Legea 304/2023 replaces these names throughout OG 2/2000 including in the changes made by that law (read in the amending page; the consolidated page carries matching 'sintagma ... a fost inlocuita' notes and the art. II note).",
    "act": "20653",
    "art": "38",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "392c277fc292": {
+   "class": "later_change",
+   "note": "Point 80 of the same ordinance replaces 'asociații de întreprinderi' throughout.",
+   "act": "307731",
+   "art": "44",
+   "path": "(1)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "874ea2d68638": {
+   "class": "artifact",
+   "note": "Long letter with nested lists; I diffed the full lit. b) in the consolidated page against pct. 5 of art. I in OG 4/2024: word-for-word identical (1214 tokens each). The tool compared a truncated/flattened slice.",
+   "act": "11269",
+   "art": "61",
+   "path": "(1)/b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "5829b83c778e": {
+   "class": "later_change",
+   "note": "Point 16 of the same ordinance replaces 'Lista patrimoniului mondial' with 'LPM' throughout.",
+   "act": "20779",
+   "art": "17",
+   "path": "",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "c8ad699ddfd3": {
+   "class": "later_change",
+   "note": "OG 25/2024 moved the date from 31 July to 30 September 2024 (footnote on the page).",
+   "act": "270564",
+   "art": "35^1",
+   "path": "",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "9a08bcd6dee9": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "32",
-   "path": "(1)/b)"
+   "path": "(1)/b)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "44378d14e39b": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "32",
-   "path": "(1)/d)"
+   "path": "(1)/d)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "0149cb2c3448": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "39",
-   "path": "(1)/q)"
+   "path": "(1)/q)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "989b49460fc7": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "48",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "f8aa6b75191e": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "48",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "54cb052e307a": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 10 pct. 11 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "31796",
    "art": "54",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "37a0fc1737d6": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 11 pct. 7 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "52681",
    "art": "40",
-   "path": "(1)/b)"
+   "path": "(1)/b)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "0b0acceea007": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 11 pct. 7 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "52681",
    "art": "40",
-   "path": "(1)/d)"
+   "path": "(1)/d)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "bf7c141d2963": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 11 pct. 7 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "52681",
    "art": "48",
-   "path": "(1)/k)"
+   "path": "(1)/k)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
+  },
+  "c5c7b40670ee": {
+   "class": "slip",
+   "note": "Rectificarea nr. 81 (Monitorul Oficial nr. 672 of 12 July 2024) replaced 'permise de prospecțiune și exploatare' with 'permise de prospecțiune' in OUG 81/2024; the consolidated law still has the earlier phrase and no note. The rectification's own page was not read; this rests on the note in the ordinance's page.",
+   "act": "52681",
+   "art": "52",
+   "path": "(1)",
+   "first": "later_change",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "change_not_applied"
   },
   "39d943c10667": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated text reads 'competente si de reglementare si de reglementare' (phrase doubled); OUG 81/2024 at the cited point enacts it once. The doubling comes from the portal applying the act-wide replacement 'autoritatea competenta' -> 'autoritatea competenta si de reglementare' (art. 11 pct. 7 of the same OUG, noted in the page) on top of text that already had the new phrase; no legal basis for the doubled words.",
    "act": "52681",
    "art": "53",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
   },
   "657e38dc509f": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "25265",
    "art": "3",
-   "path": "(1^1)"
+   "path": "(1^1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "a175ca4577c7": {
+   "class": "artifact",
+   "note": "Only difference is a missing full stop in the amending act ('alin (1)' vs 'alin. (1)'); punctuation only.",
+   "act": "271896",
+   "art": "207",
+   "path": "(3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "992a508386e9": {
+   "class": "slip",
+   "note": "The consolidated page 151042 shows alin. (5) of art. 13 twice: the superseded 2016 version ('Ministerului Finantelor Publice ... sanctiunile prevazute la alin. (2) operatorilor economici prevazuti la art. 1', with its 2016 note) and directly after it the version enacted by OUG 89/2025 art. XXVIII pct. 11 ('alin. (2)-(2^3) astfel: a)... c)'), which matches the amending page. The tool picked the stale copy; the portal defect is the superseded paragraph left in place. The superseded copy is still shown as if in force; the new text itself is right.",
+   "act": "151042",
+   "art": "13",
+   "path": "(5)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
+  },
+  "bf0c00afc21e": {
+   "class": "artifact",
+   "note": "Consolidated text shown is only the introductory parts of a nested list; I diffed the full lit. e) against pct. 12 of art. II in Legea 243/2025: identical (164 tokens each).",
+   "act": "167383",
+   "art": "7",
+   "path": "(2)/e)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "3e38ad165a2b": {
+   "class": "artifact",
+   "note": "HG 6/2026 art. 1 does not restate alin. (6); it only sets the allowance at 32 lei by reference to art. 129 alin. (6). The consolidated paragraph keeps its own wording with the 32 lei amount, which matches.",
+   "act": "52909",
+   "art": "129",
+   "path": "(6)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "c345fc5a722d": {
+   "class": "artifact",
+   "note": "HG 193/2026 art. 1 updates the tariff table; all six values in the consolidated table match. The only difference is the paragraph's introductory sentence versus the HG's own introductory formula.",
+   "act": "17739",
+   "art": "27",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "6feec2ebbb46": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'Ministerul Culturii si Cultelor' (Legea 564/2001) -> 'Ministerul Culturii'. Not traced: no note or replacement provision for this name found in the consolidated page (no occurrence of 'Cultelor' at all).",
    "act": "20779",
    "art": "18",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "medium"
   },
   "31ae2fa10611": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "artifact",
+   "note": "Consolidated text is the introductory part plus closing paragraph of a lettered list; the full art. 9 in the consolidated page (with lit. a and b) matches the amending text.",
    "act": "2197",
    "art": "9",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "10bf728dcd41": {
+   "class": "artifact",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
+   "act": "22262",
+   "art": "10",
+   "path": "(3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "3bb6f227ea65": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "19",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "2796d8af9a5f": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "38",
-   "path": "d)"
+   "path": "d)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "5798b9f8edd6": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "45",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "06f1a2346cc1": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "58",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "c7e50365a01b": {
+   "class": "renamed",
+   "note": "The tool matched the wrong passage (art. 58), but pct. 41 of art. I in Legea 324/2003 gives art. 64 (3) with the same wording as the consolidated text. Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
+   "act": "38222",
+   "art": "64",
+   "path": "(3)",
+   "first": "artifact",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "3023a8ba0008": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "77",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "e088b8c0fd1b": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "86",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "e5579b715318": {
+   "class": "artifact",
+   "note": "Consolidated text is the introductory part and closing paragraphs of a lettered list (letters a)-... omitted by the extraction); the non-list parts match the amending act word for word.",
+   "act": "33",
+   "art": "11",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "0bb290f9e872": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "36819",
    "art": "73",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "7ebf25fefb4e": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "3",
-   "path": ""
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "b7add8dd6812": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "10",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "c958a889f1df": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "10",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "51be65be14d4": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "10",
-   "path": "(6)"
+   "path": "(6)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "e255684b71e9": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "10",
-   "path": "(7)"
+   "path": "(7)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "7db619345b88": {
    "class": "artifact",
-   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "note": "Only difference is the text inside guillemets, which the amending copy shows as empty '<>' (or 'lt;lt; ... gt;gt;'); wording otherwise identical.",
    "act": "42126",
    "art": "10",
-   "path": "(8)"
+   "path": "(8)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "8d66b6cfe369": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "43",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "e510f530c473": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "43",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "3936523f2963": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'autoritatea de stat pentru cercetare-dezvoltare' -> 'Ministerul Cercetarii, Inovarii si Digitalizarii'. Traced: note in the consolidated page that OUG 43/2023 art. I pct. 3 replaces these phrases throughout the ordinance, applied directly in the consolidated form.",
    "act": "38222",
    "art": "86",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "0b847467675c": {
+   "class": "artifact",
+   "note": "Art. 59 is itself an amending article with numbered points; the tool flattened the intro and the quoted alin. (3) and aligned them against a slice of the amending page that includes a later abrogation note for pct. 1. The intro and the quoted alin. (3) match the amending text; no wording difference found.",
+   "act": "49511",
+   "art": "59",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "medium"
   },
   "78bbad90a821": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'Ministerul Educatiei si Cercetarii' (Legea 472/2004) -> 'Ministerul Educatiei Nationale', plus a '*)' footnote mark after 'Agentia Nationale pentru Sport'. Not traced: no note explaining the ministry renaming found in the consolidated page.",
    "act": "22262",
    "art": "6",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "medium"
+  },
+  "f2e2e0524ffc": {
+   "class": "slip",
+   "note": "Same mixed directorate name as art. 11^5: 'Direcția generală permise de conducere și înmatriculare a vehiculelor', where OUG 148/2022 art. III prescribes 'Direcția generală permise de conducere și înmatriculări'.",
+   "act": "30395",
+   "art": "11^6",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "medium",
+   "kind": "renaming_misapplied"
   },
   "317b3b8b3c5b": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only difference: 'Consiliul National de Formare Profesionala a Adultilor' -> 'Consiliul National al Calificarilor si al Formarii Profesionale a Adultilor'. Traced: art. 12 (1) of the consolidated law (text from OUG 132/2010) says the council is reorganised under the new name; no explicit act-wide replacement note was read.",
    "act": "18817",
    "art": "3",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "medium"
   },
   "2133b030e6ba": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the council's name differs (Consiliul National de Formare Profesionala a Adultilor -> Consiliul National al Calificarilor si al Formarii Profesionale a Adultilor). Traced: art. 12 and the title note in page 18817 show the reorganisation under the new name by OUG 132/2010.",
    "act": "18817",
    "art": "13^1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "cb55befa124a": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (muncii, solidaritatii sociale si familiei -> muncii si justitiei sociale). not traced: no renaming note found in the consolidated page.",
    "act": "33919",
    "art": "84^2",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "b7fd78e70bfa": {
+   "class": "artifact",
+   "note": "No real difference: the consolidated page only has a capital letter in 'In declaratia' (typographic); wording is identical to art. II of OUG 14/2005.",
+   "act": "43323",
+   "art": "111",
+   "path": "(2)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "31872ddcea81": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Agriculturii, Padurilor si Dezvoltarii Rurale -> Ministerul Agriculturii si Dezvoltarii Rurale), three times. not traced: no renaming note found in the consolidated page.",
    "act": "49511",
    "art": "57^1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "4029e2a0f458": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Consolidated has 'vehiculele rutiere date in urmarire' where OG 35/2005 pct. 17 (page 63613, unmodified there) has 'vehiculele date in urmarire'. Law 78/2021 art. XI pct. 1 (amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000; no such note sits at the provision in page 24015.",
    "act": "24015",
    "art": "13^1",
-   "path": ""
+   "path": "",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "c9b7bffcfb41": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Consolidated has 'vehiculele rutiere' where Law 374/2005 pct. 9 (page 66897) has 'vehiculele'. Law 78/2021 art. XI pct. 1 (amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000; no such note sits at the provision in page 24015.",
    "act": "24015",
    "art": "13",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "404cc9a78c15": {
-   "class": "unresolved",
-   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "class": "later_change",
+   "note": "Consolidated has 'vehiculele rutiere istorice' where Law 374/2005 pct. 9 (page 66897) has 'vehiculele istorice'. Law 78/2021 art. XI pct. 1 (amending page 240953) replaces 'vehicul' with 'vehicul rutier' throughout OG 78/2000; no such note sits at the provision in page 24015.",
    "act": "24015",
    "art": "13",
-   "path": "(7)"
+   "path": "(7)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
   },
   "cc4b92c28d95": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Administratiei si Internelor -> Ministerul Afacerilor Interne); the guillemets are just nested quotes. not traced: no renaming note found in the consolidated page.",
    "act": "64783",
    "art": "4",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "44d4b0dd4d31": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Administratiei si Internelor -> Ministerul Afacerilor Interne). not traced: no renaming note found in the consolidated page.",
    "act": "64783",
    "art": "5",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "186e932172fc": {
+   "class": "later_change",
+   "note": "The approval law (Legea 175/2006) changed this point of the ordinance; the note says so.",
+   "act": "53946",
+   "art": "4",
+   "path": "(1)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "35ef9f133d36": {
+   "class": "renamed",
+   "note": "Only the ministry name differs (Ministerul Mediului si Gospodaririi Apelor -> Ministerul Apelor si Padurilor*)). Not traced: the text carries a '*)' marker but I found no footnote text or renaming note in page 8565.",
+   "act": "8565",
+   "art": "69",
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "f1f453d37d86": {
+   "class": "later_change",
+   "note": "Consolidated has 'copie pozitiva de film', amending page has 'copie de film'. The amending page 73800 does not show Law 328/2006's original wording here: its own note says this article of OG 39/2005 was modified by OUG 91/2016, and it displays that later wording. (art. 8, pct. 6 of OUG 91/2016). Page 63969 notes elsewhere that OUG 91/2016 was rejected by Law 141/2017 and the texts reverted, but has no such note at art. 8, and the original Law 328 text could not be read.",
+   "act": "63969",
+   "art": "8",
+   "path": "(2)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "medium"
+  },
+  "166f03f0f1c1": {
+   "class": "later_change",
+   "note": "Amending page has 'Centrul National al Cinematografiei percepe dobanzi si penalitati', consolidated 'se percep penalitati'. The amending page 73800 does not show Law 328/2006's original wording here: its own note says this article of OG 39/2005 was modified by OUG 91/2016, and it displays that later wording. Page 63969 notes that art. 15 (1) returned to its earlier form after OUG 91/2016 was rejected by Law 141/2017.",
+   "act": "63969",
+   "art": "15",
+   "path": "(1)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "9e4071bf3829": {
+   "class": "later_change",
+   "note": "Amending page has 'Dobanzile si penalitatile', consolidated 'Penalitatile'. The amending page 73800 does not show Law 328/2006's original wording here: its own note says this article of OG 39/2005 was modified by OUG 91/2016, and it displays that later wording. Page 63969 notes that art. 15 (3) returned to its earlier form after OUG 91/2016 was rejected by Law 141/2017.",
+   "act": "63969",
+   "art": "15",
+   "path": "(3)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "9ab837931191": {
+   "class": "artifact",
+   "note": "No difference in wording; the consolidated page ends the item with a stray '?' instead of ';' (punctuation typo only).",
+   "act": "63969",
+   "art": "21",
+   "path": "(1)/c)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "6f75677af92a": {
+   "class": "slip",
+   "note": "The page carries letter d) twice: one copy with 'minimum 60%' and no note, then one with 'minimum 50%' and the note of Legea 328/2006. The first is a superseded copy left in place. Which figure the 2006 law enacted rests on where the note sits: the portal's copy of that law now shows the wording of OUG 91/2016, later rejected.",
+   "act": "63969",
+   "art": "30",
+   "path": "d)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "stale_duplicate"
+  },
+  "c872478cf84f": {
+   "class": "later_change",
+   "note": "The tool matched art. 48 (5) / the OUG 91/2016 wording in page 73800 ('termenelor prevazute la alin. (3)'; art. 51 there has a different alin. (6)). The amending page 73800 does not show Law 328/2006's original wording here: its own note says this article of OG 39/2005 was modified by OUG 91/2016, and it displays that later wording. Page 63969 notes that art. 51 returned to its earlier form after OUG 91/2016 was rejected by Law 141/2017.",
+   "act": "63969",
+   "art": "51",
+   "path": "(4)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "64b7544413aa": {
+   "class": "later_change",
+   "note": "Amending page has 'transa initiala' and 'prevazute la lit. b)', consolidated 'transa' and 'de la lit. b)'. The amending page 73800 does not show Law 328/2006's original wording here: its own note says this article of OG 39/2005 was modified by OUG 91/2016, and it displays that later wording. (art. 52, pct. 47 of OUG 91/2016), which Law 141/2017 rejected according to notes in page 63969; there is no reversion note at art. 52 itself and the original Law 328 text could not be read.",
+   "act": "63969",
+   "art": "52",
+   "path": "(1)/c)",
+   "first": "unresolved",
+   "second": "later_change",
+   "second_confidence": "medium"
   },
   "cb0976b79a4c": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Culturii si Cultelor -> Ministerul Culturii si Identitatii Nationale). not traced: no renaming note found in the consolidated page.",
    "act": "63969",
    "art": "66",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "7a03140c6606": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (amending page, in its OUG 91/2016 wording, has Ministerul Culturii; consolidated has Ministerul Culturii si Identitatii Nationale). not traced: no renaming note found in the consolidated page.",
    "act": "63969",
    "art": "73",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "7642792c5949": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (educatiei si cercetarii -> educatiei nationale). Traced: the note at the head of page 49507 cites HG 26/2017 on the Ministry of National Education and says the ministries' names were replaced directly in the consolidated text.",
    "act": "49507",
    "art": "11",
-   "path": "(1^2)"
+   "path": "(1^2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "728a6223308b": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (transporturilor, constructiilor si turismului -> transporturilor). Not traced: there is a '*)' marker but no footnote text or renaming note found in page 41006.",
    "act": "41006",
    "art": "23",
-   "path": "(3^3)"
+   "path": "(3^3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "3198de12d1fa": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (administratiei si internelor -> afacerilor interne). not traced: no renaming note found in the consolidated page.",
    "act": "41006",
    "art": "24",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "e20a2a37ba56": {
+   "class": "slip",
+   "note": "'contractantate' for 'contractante'.",
+   "act": "29296",
+   "art": "1",
+   "path": "f)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "wording"
   },
   "8c16c6367196": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Administratiei si Internelor -> Ministerul Afacerilor Interne*)). Not traced: '*)' marker but no footnote text found in page 29296.",
    "act": "29296",
    "art": "9",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "a92bf67c5f97": {
+   "class": "renamed",
+   "note": "Only the authority differs (Autoritatea Hipica Nationala -> Agentia Nationala pentru Ameliorare si Reproductie in Zootehnie). Traced: a note in page 67720 says Law 329/2009 replaced the phrase throughout Legea calului and that it was done directly in the consolidated text.",
+   "act": "67720",
+   "art": "34^1",
+   "path": "(9)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "85c8c6151f5e": {
+   "class": "spelling",
+   "note": "'specificându-se' against 'specificindu-se' in the amending text.",
+   "act": "41006",
+   "art": "15",
+   "path": "(1^1)",
+   "first": "spelling",
+   "second": "spelling",
+   "second_confidence": "high"
   },
   "3879164dc7d2": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "later_change",
+   "note": "Consolidated has 'cooperativei agricole' where Law 32/2007 pct. 6 has 'cooperativei'. A note in page 58004 says pct. 31 of art. I of Law 21/2019 replaced 'cooperativa' with 'cooperativa agricola' throughout the law, done directly in the consolidated text.",
    "act": "58004",
    "art": "17",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "4883f3b77ad4": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "28",
+   "path": "(3)/d)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "wording"
+  },
+  "b6af83a05fe4": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "40",
+   "path": "(2)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "wording"
+  },
+  "be0d81e5ef4e": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "44",
+   "path": "(2)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "wording"
+  },
+  "63005c3b4df7": {
+   "class": "amending_act_error",
+   "note": "The amending text has 'alin. (1) ti (2)'; the consolidated text has 'și'.",
+   "act": "78313",
+   "art": "37",
+   "path": "(3)",
+   "first": "amending_act_error",
+   "second": "amending_act_error",
+   "second_confidence": "high"
+  },
+  "e1cbed3cc8ec": {
+   "class": "artifact",
+   "note": "No real difference: the marginal title 'Documentele necesare' is placed before the text in the consolidated extract and before 'Art. 12' in the amending act.",
+   "act": "57426",
+   "art": "12",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "241b4455f2d9": {
+   "class": "artifact",
+   "note": "No real difference: only the placement of the marginal title 'Obligatia publicarii'.",
+   "act": "57426",
+   "art": "23",
+   "path": "",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "55df836d906f": {
+   "class": "artifact",
+   "note": "Wrong passage: the tool matched a sentence from an annex. The held amending page 84808 (OG 41/2007 as now consolidated) does not contain art. 7 at all (only art. 1-6 and annexes), so pct. 8 could not be read and the wording could not be verified.",
+   "act": "5663",
+   "art": "38",
+   "path": "(1)/j)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "medium"
   },
   "0dcd546ff614": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisiei' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text.",
    "act": "56510",
    "art": "32",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "35379963b59d": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisie' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text.",
    "act": "56510",
    "art": "34",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
+  },
+  "f1172e35a4d2": {
+   "class": "artifact",
+   "note": "The amending point (art. II of OUG 112/2007) only replaces a phrase; the consolidated text is the whole lit. c) with the phrase adapted grammatically ('administratorii, directorii, respectiv membrii ai ...' - 'membrii ai' is a minor grammar flaw from the adaptation).",
+   "act": "56510",
+   "art": "70",
+   "path": "c)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
   },
   "3e2b7474955c": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisie' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text.",
    "act": "56510",
    "art": "116",
-   "path": "(1)"
+   "path": "(1)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "9ae9cbf843fd": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisiei' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text.",
    "act": "56510",
    "art": "149^1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "aff94f847258": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisie' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text. (No note in page 72225 itself.)",
    "act": "72225",
    "art": "40",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "f112a60615b1": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only 'Comisiei' -> 'A.S.F.' differs. Traced: a note in page 56510 says art. IV of OUG 174/2022 replaced 'Comisia de Supraveghere a Sistemului de Pensii Private'/'Comisia' with 'Autoritatea de Supraveghere Financiara'/'A.S.F.' in Law 411/2004 and Law 204/2006, automatically in the consolidated text. (No note in page 72225 itself.)",
    "act": "72225",
    "art": "124^1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "96a0a78728ed": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (internelor si reformei administrative -> dezvoltarii regionale, administratiei publice si fondurilor europene). not traced: no renaming note found in the consolidated page.",
    "act": "49511",
    "art": "26",
-   "path": "(4)"
+   "path": "(4)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "ae4be3e4797a": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (internelor si reformei administrative -> dezvoltarii regionale, administratiei publice si fondurilor europene). not traced: no renaming note found in the consolidated page.",
    "act": "49511",
    "art": "26",
-   "path": "(4^3)"
+   "path": "(4^3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "bd5282d7918b": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the minister's title differs (internelor si reformei administrative -> afacerilor interne). not traced: no renaming note found in the consolidated page.",
    "act": "81819",
    "art": "12",
-   "path": "(5)"
+   "path": "(5)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "2c83e297b0d8": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Internelor si Reformei Administrative -> Ministerul Afacerilor Interne). not traced: no renaming note found in the consolidated page.",
    "act": "81819",
    "art": "18",
-   "path": "(3)"
+   "path": "(3)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "34999fd821c5": {
-   "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "class": "slip",
+   "note": "Consolidated has 'Oficiului pentru Protectia Consumatorilor' (the older name) where pct. 8 of art. 23 of Law 158/2008 (page 95934, the republished law) has 'Autoritatii Nationale pentru Protectia Consumatorilor'. A later renaming cannot explain a return to the older name and no note in page 23593 explains it.",
    "act": "23593",
    "art": "24",
-   "path": "(1)/a)"
+   "path": "(1)/a)",
+   "first": "renamed",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "wording"
   },
   "870123362099": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Muncii, Familiei si Egalitatii de Sanse -> Ministerul Muncii si Justitiei Sociale). not traced: no renaming note found in the consolidated page.",
    "act": "33919",
    "art": "101",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "00a872470226": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Internelor si Reformei Administrative -> Ministerul Administratiei si Internelor). not traced: no renaming note found in the consolidated page.",
    "act": "29274",
    "art": "1",
-   "path": ""
+   "path": "",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   },
   "56a095590ef1": {
    "class": "renamed",
-   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "note": "Only the ministry name differs (Ministerul Internelor si Reformei Administrative -> Ministerul Administratiei si Internelor). not traced: no renaming note found in the consolidated page.",
    "act": "29274",
    "art": "43",
-   "path": "(2)"
+   "path": "(2)",
+   "first": "renamed",
+   "second": "renamed",
+   "second_confidence": "high"
   }
  }
 }
