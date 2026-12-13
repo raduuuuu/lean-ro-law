@@ -1,5 +1,6 @@
 data/html/
 data/ops/
+data/amend/
 data/parsed/
 .lake/
 __pycache__/

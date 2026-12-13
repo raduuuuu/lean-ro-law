@@ -141,6 +141,39 @@ and counts in [`results/summary.json`](results/summary.json):
   se aplică dispozițiile Ordonanței Guvernului nr. 2/2001"): the article belongs to the
   citing act.
 
+## Amendment check: consolidated text against the amending acts
+
+The portal's consolidated texts are unofficial. Each amended provision ends with a note that names the amending act and the point that changed it. [`tools/check_amendments.py`](tools/check_amendments.py) follows that note and looks for the consolidated wording inside that point of the amending act (then the amending article, then the whole act), ignoring diacritics, spacing and punctuation. This check is plain text comparison; it has no Lean certificate. Run on 13 December 2026 over the 3,369 acts in force:
+
+- **22,681 notes** of the kind 'modificat' or 'introdus' were checked, in 2,769 amending acts (fetched one request at a time into `data/amend/`, not kept in the repository).
+- **18,283 provisions match** the amending act word for word.
+- **3,325 were set aside**: too short, quoting another act or repealed (2,666); changed again later (354); the point only swaps a phrase throughout the act (305).
+- **811 could not be compared**: nothing similar in the amending act (562) or the target is not in the consolidated text (249). These are limits of the tool and were not reviewed.
+- **262 differ.** Each was reviewed once, by AI; the verdicts are in [`tools/amend_reviews.json`](tools/amend_reviews.json) and the texts in [`results/amend_check.json`](results/amend_check.json).
+
+| Verdict on the 262 | Count |
+|---|---|
+| An institution or a term was renamed afterwards (sorted by the words that differ, not traced to the renaming act) | 144 |
+| The tool compared the wrong passage | 70 |
+| A later change explains it (replacement throughout the act, approval law, rectification, updated threshold) | 19 |
+| Not explained with the pages held | 15 |
+| **The consolidated text is wrong** | **8** |
+| The portal's copy of the amending act has the error; the consolidated text is right | 4 |
+| Spelling only | 2 |
+
+The eight slips in the consolidated text:
+
+| Provision | What the consolidated text says | What the amending act says |
+|---|---|---|
+| Legea nr. 92/2007 art. 31 | 'curse regulate locale, interjudețene sau internaționale' | 'curse regulate locale și județene, interjudețene sau internaționale' (Legea 328/2018, art. I pct. 60) |
+| OUG nr. 34/2000 art. 5 alin. (2) | 'autorizații emise către organismele de control' | 'autorizații emise de către organismele de control' (OG 10/2021 as changed by its approval law, Legea 155/2022) |
+| OG nr. 39/2005 art. 30 lit. d) | letter d) appears twice, with 'minimum 60%' and with 'minimum 50%' | 'minimum 50%' (Legea 328/2006) |
+| Legea nr. 309/2002 art. 2 | 'art. l', 'stagiu miliar' | 'art. 1', 'stagiu militar' (Legea 234/2016) |
+| OUG nr. 105/2001 art. 1 lit. f) | 'părților contractantate' | 'părților contractante' (OUG 108/2006) |
+| OUG nr. 98/2006 art. 28 alin. (3) lit. d), art. 40 alin. (2), art. 44 alin. (2) | 'exercită responsabilității de administrare' | 'responsabilități' (Legea 152/2007) |
+
+The first two change the meaning; the rest are typing errors. Four more are errors in the amending act as the portal shows it, which the consolidated text corrects without a note: 'Legea nr. 180/2001' for 180/2002 (OUG 31/2011 art. 1 alin. (2^1)), 'Regulamentul (UE) nr. 575/3013' (OUG 99/2006 art. 165), 'alin. (1) ti (2)' (OUG 99/2006 art. 37) and 'capitatul social' (OG 45/1997 art. 18). None of this was read in the Monitorul Oficial.
+
 ## How Romanian law differs from the Swiss case
 
 | | Swiss project | Here |
@@ -155,10 +188,7 @@ and counts in [`results/summary.json`](results/summary.json):
 Not built yet, in the order I would build them:
 
 1. **What the status check does not see.** A check of all acts in force (13 December 2026) used three signals: the portal's own act-level marks (ceased, replaced, unconstitutional, suspended), repeal clauses inside the corpus that name an act still counted as in force, and pages older than the newest consolidation the portal lists. It moved 15 acts out of force, set two aside as unsettled, replaced eight stale pages with the newest text and gave five 1997 emergency ordinances their right type; 6 findings dropped out and 18 appeared (one review each). It cannot see a repeal made by an act outside the corpus (one that only amends, or one held without its text), a Constitutional Court decision the portal attaches to an article rather than to the act, or a repeal that depends on a condition. The 36 findings found after the cleaning had their second reading from a single reviewer (34 agreed; one was raised to substantive and one became a false positive). Also still open: a reading of the substantive findings in the Monitorul Oficial itself (so far they are checked only against the texts the portal reproduces from it).
-2. **Consolidation vs. amendment**: compare each consolidated form with the amending
-   acts' quoted text (`S_CIT`), to find amendments the portal applied wrongly or not at
-   all. Because the portal's consolidations are unofficial, this is where a Romanian audit
-   can find what the Swiss one found in Fedlex's consolidations.
+2. **The rest of the amendment check.** The check above covers replaced and inserted provisions whose note the tool can read. Still open: additions marked 'completat', repeals, amendments that left no note, the 811 notes whose amending point could not be matched, and the 15 unresolved differences.
 3. **Stale numbering after republication**: citations that still use the numbers of an
    older republication.
 4. **Legal basis** of government decisions and orders ("În temeiul art. …") that cite a

@@ -1,0 +1,1839 @@
+{
+ "note": "Hand review of the differences in results/amend_check.json (13 December 2026). Classes: slip = the consolidated text is wrong; amending_act_error = the portal's copy of the amending act has the error and the consolidated text is right; later_change = a later change explains the difference; renamed = an institution or term was renamed; spelling; unresolved = not explained with the pages held; artifact = the tool compared the wrong passage.",
+ "reviews": {
+  "2b5f7ba87004": {
+   "class": "slip",
+   "note": "Art. 2 reads 'art. l' and 'stagiu miliar'; the amending law has 'art. 1' and 'stagiu militar'.",
+   "act": "36468",
+   "art": "2",
+   "path": ""
+  },
+  "e20a2a37ba56": {
+   "class": "slip",
+   "note": "'contractantate' for 'contractante'.",
+   "act": "29296",
+   "art": "1",
+   "path": "f)"
+  },
+  "4883f3b77ad4": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "28",
+   "path": "(3)/d)"
+  },
+  "b6af83a05fe4": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "40",
+   "path": "(2)"
+  },
+  "be0d81e5ef4e": {
+   "class": "slip",
+   "note": "'responsabilității' for 'responsabilități'.",
+   "act": "77924",
+   "art": "44",
+   "path": "(2)"
+  },
+  "15b5525d76c0": {
+   "class": "slip",
+   "note": "The words 'și județene' after 'curse regulate locale' in point 60 of Legea 328/2018 are missing; no later change is recorded.",
+   "act": "81267",
+   "art": "31",
+   "path": ""
+  },
+  "9c7639a222c5": {
+   "class": "slip",
+   "note": "Legea 155/2022 (the approval law) changed this paragraph in OG 10/2021 to 'emise de către organismele de control'; the consolidated text still has 'emise către' and cites only the ordinance.",
+   "act": "21942",
+   "art": "5",
+   "path": "(2)"
+  },
+  "6f75677af92a": {
+   "class": "slip",
+   "note": "The page carries letter d) twice, once with 60% and once with 50% (the 2006 law says 50%); the parser read the first.",
+   "act": "63969",
+   "art": "30",
+   "path": "d)"
+  },
+  "8e0dea9c2e2e": {
+   "class": "amending_act_error",
+   "note": "The amending text on the portal has 'Regulamentul (UE) nr. 575/3013'; the consolidated text has 575/2013.",
+   "act": "78313",
+   "art": "165",
+   "path": ""
+  },
+  "6b1e84f32bc1": {
+   "class": "amending_act_error",
+   "note": "The amending law cites 'Legea nr. 180/2001'; the consolidated text has the right number, 180/2002, without a note.",
+   "act": "127186",
+   "art": "1",
+   "path": "(2^1)"
+  },
+  "63005c3b4df7": {
+   "class": "amending_act_error",
+   "note": "The amending text has 'alin. (1) ti (2)'; the consolidated text has 'și'.",
+   "act": "78313",
+   "art": "37",
+   "path": "(3)"
+  },
+  "72c80fa99aaf": {
+   "class": "amending_act_error",
+   "note": "The amending text has 'capitatul'; the names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "11283",
+   "art": "18",
+   "path": "(3)"
+  },
+  "de64fef5a26d": {
+   "class": "later_change",
+   "note": "A phrase replacement of 20 May 2018 (Legea 260/2017) is noted on the paragraph.",
+   "act": "24006",
+   "art": "4",
+   "path": "(10)"
+  },
+  "17b8da63e2e5": {
+   "class": "later_change",
+   "note": "The act replaces 'gospodărire' with 'gestionare' throughout.",
+   "act": "8583",
+   "art": "2",
+   "path": "a)"
+  },
+  "7324a9f87fe1": {
+   "class": "later_change",
+   "note": "OUG 68/2013 point 41 replaces 'concurs de management' with 'concurs de proiecte de management' throughout.",
+   "act": "99863",
+   "art": "3^1",
+   "path": ""
+  },
+  "caed56acb7cf": {
+   "class": "later_change",
+   "note": "Same replacement as art. 3^1.",
+   "act": "99863",
+   "art": "33",
+   "path": "(1)"
+  },
+  "abe03cbe4662": {
+   "class": "later_change",
+   "note": "Legea 21/2019 replaces 'cooperativă' with 'cooperativă agricolă' throughout.",
+   "act": "58004",
+   "art": "15",
+   "path": "(5^1)"
+  },
+  "0ae330b40240": {
+   "class": "later_change",
+   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
+   "act": "127831",
+   "art": "4",
+   "path": "(4)"
+  },
+  "df929356e298": {
+   "class": "later_change",
+   "note": "Point 9 of the same law replaces 'beneficiar' throughout.",
+   "act": "127831",
+   "art": "4",
+   "path": "(6)"
+  },
+  "392c277fc292": {
+   "class": "later_change",
+   "note": "Point 80 of the same ordinance replaces 'asociații de întreprinderi' throughout.",
+   "act": "307731",
+   "art": "44",
+   "path": "(1)"
+  },
+  "5829b83c778e": {
+   "class": "later_change",
+   "note": "Point 16 of the same ordinance replaces 'Lista patrimoniului mondial' with 'LPM' throughout.",
+   "act": "20779",
+   "art": "17",
+   "path": ""
+  },
+  "c8ad699ddfd3": {
+   "class": "later_change",
+   "note": "OG 25/2024 moved the date from 31 July to 30 September 2024 (footnote on the page).",
+   "act": "270564",
+   "art": "35^1",
+   "path": ""
+  },
+  "c5c7b40670ee": {
+   "class": "later_change",
+   "note": "A rectification of 12 July 2024 changed the phrase.",
+   "act": "52681",
+   "art": "52",
+   "path": "(1)"
+  },
+  "186e932172fc": {
+   "class": "later_change",
+   "note": "The approval law (Legea 175/2006) changed this point of the ordinance; the note says so.",
+   "act": "53946",
+   "art": "4",
+   "path": "(1)"
+  },
+  "83f81fd69406": {
+   "class": "unresolved",
+   "note": "'comercializate' became 'introduse pe piață, puse la dispoziție pe piață'; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "1",
+   "path": "(1)"
+  },
+  "a35deae33282": {
+   "class": "unresolved",
+   "note": "Same as art. 1 alin. (1).",
+   "act": "24015",
+   "art": "1",
+   "path": "(2)"
+  },
+  "f1f453d37d86": {
+   "class": "unresolved",
+   "note": "The act was restored after OUG 91/2016 was rejected; the restored text has 'copie pozitivă', the 2006 law 'copie'.",
+   "act": "63969",
+   "art": "8",
+   "path": "(2)"
+  },
+  "166f03f0f1c1": {
+   "class": "unresolved",
+   "note": "Restored after the rejection of OUG 91/2016; the 2006 law also names the Centre and interest.",
+   "act": "63969",
+   "art": "15",
+   "path": "(1)"
+  },
+  "9e4071bf3829": {
+   "class": "unresolved",
+   "note": "Restored after the rejection of OUG 91/2016; the 2006 law has 'Dobânzile și penalitățile'.",
+   "act": "63969",
+   "art": "15",
+   "path": "(3)"
+  },
+  "c872478cf84f": {
+   "class": "unresolved",
+   "note": "Restored after the rejection of OUG 91/2016; the wording differs from the 2006 law.",
+   "act": "63969",
+   "art": "51",
+   "path": "(4)"
+  },
+  "64b7544413aa": {
+   "class": "unresolved",
+   "note": "Restored after the rejection of OUG 91/2016; two words differ from the 2006 law.",
+   "act": "63969",
+   "art": "52",
+   "path": "(1)/c)"
+  },
+  "7f374f5b3e62": {
+   "class": "spelling",
+   "note": "The consolidated text keeps the older spelling ('pînă', 'săvîrșirea').",
+   "act": "19",
+   "art": "84",
+   "path": ""
+  },
+  "85c8c6151f5e": {
+   "class": "spelling",
+   "note": "'specificându-se' against 'specificindu-se' in the amending text.",
+   "act": "41006",
+   "art": "15",
+   "path": "(1^1)"
+  },
+  "a0e668850b1c": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "284974",
+   "art": "20",
+   "path": "(2^1)"
+  },
+  "9cd87ba2a6de": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "4137",
+   "art": "23",
+   "path": ""
+  },
+  "c27180fb1f79": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "30160",
+   "art": "6",
+   "path": "(3)"
+  },
+  "71df0df5aa05": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "30395",
+   "art": "11^5",
+   "path": "(1)/l)"
+  },
+  "f2e2e0524ffc": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "30395",
+   "art": "11^6",
+   "path": ""
+  },
+  "35ef9f133d36": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "8565",
+   "art": "69",
+   "path": ""
+  },
+  "a92bf67c5f97": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "67720",
+   "art": "34^1",
+   "path": "(9)"
+  },
+  "992a508386e9": {
+   "class": "renamed",
+   "note": "An institution was renamed after the amendment.",
+   "act": "151042",
+   "art": "13",
+   "path": "(5)"
+  },
+  "6cd23b4c68c9": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "136",
+   "path": "(2)/a)"
+  },
+  "32cc9961eca4": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "136",
+   "path": "(2)/b)"
+  },
+  "874d3c7d0a67": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "178661",
+   "art": "24",
+   "path": "(1)/a)"
+  },
+  "c8b7b4719aad": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "178667",
+   "art": "19",
+   "path": "a)"
+  },
+  "dfcf48b4991f": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "178689",
+   "art": "11",
+   "path": "(1)"
+  },
+  "c87567bc5a03": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "134",
+   "path": "(2)/a)"
+  },
+  "430153e00085": {
+   "class": "later_change",
+   "note": "The threshold was updated afterwards (footnote on the page).",
+   "act": "134160",
+   "art": "134",
+   "path": "(2)/b)"
+  },
+  "2b506beb2edc": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "32589",
+   "art": "38",
+   "path": ""
+  },
+  "d59b3bb0a7c7": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "2330",
+   "art": "5^4",
+   "path": ""
+  },
+  "3524f257a00c": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "29296",
+   "art": "76",
+   "path": "(2^1)"
+  },
+  "7f0b0957e78e": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "78673",
+   "art": "10",
+   "path": "(3)"
+  },
+  "f0c0914c4b4f": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "1440",
+   "art": "5",
+   "path": ""
+  },
+  "8a3f75083dbf": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "218",
+   "art": "4",
+   "path": ""
+  },
+  "346009e916e3": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "6",
+   "path": "(4)"
+  },
+  "1cf14074cae4": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "10",
+   "path": "(10)"
+  },
+  "93b2bfeacab7": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "11",
+   "path": "(8)"
+  },
+  "509176b90151": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "20",
+   "path": "(3)"
+  },
+  "158791252dae": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "29",
+   "path": "(1)"
+  },
+  "cd05c682f6c9": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "284974",
+   "art": "31",
+   "path": "(1)"
+  },
+  "8ea7fbf00b7d": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "99863",
+   "art": "45",
+   "path": ""
+  },
+  "eea2205b8b58": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "146127",
+   "art": "5",
+   "path": "(8)"
+  },
+  "f73f24b05d46": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "2144",
+   "art": "9",
+   "path": ""
+  },
+  "c32acad48f99": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "78313",
+   "art": "173",
+   "path": "(2^3)"
+  },
+  "033a32560cfb": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "53946",
+   "art": "25",
+   "path": "(6)"
+  },
+  "a056d48c2f8b": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "53662",
+   "art": "9^3",
+   "path": "(1)"
+  },
+  "180d73e2c797": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "52433",
+   "art": "3",
+   "path": "(6)"
+  },
+  "218afc11cc2e": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "52433",
+   "art": "22",
+   "path": "(1)/b)"
+  },
+  "6941226ffc91": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "24",
+   "path": "(3)/b)"
+  },
+  "86da748b75a5": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "26",
+   "path": "(9)/b)"
+  },
+  "b5b0e0c73970": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "101",
+   "path": "(2)/b)"
+  },
+  "949327e39b06": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "150",
+   "path": "(5)/b)"
+  },
+  "9f89bbc24755": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "153",
+   "path": "(3)/b)"
+  },
+  "a8d38ceb6938": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "154",
+   "path": "(2)/b)"
+  },
+  "3e66b7f06351": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "164",
+   "path": "(6)/b)"
+  },
+  "919f350e04f6": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "170007",
+   "art": "247",
+   "path": "(5)/b)"
+  },
+  "bc2fd480b548": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "52433",
+   "art": "18",
+   "path": "c)"
+  },
+  "d5a11337c954": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "133685",
+   "art": "45",
+   "path": "(1)"
+  },
+  "cba270f4863f": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "18352",
+   "art": "5",
+   "path": ""
+  },
+  "c506b4852c87": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "90207",
+   "art": "62",
+   "path": "b)"
+  },
+  "949161ded96f": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "15222",
+   "art": "8",
+   "path": "(8)"
+  },
+  "e75104621db2": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "289662",
+   "art": "3",
+   "path": "c)"
+  },
+  "9d3aa344b2d4": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "219812",
+   "art": "13",
+   "path": "(2)/b)"
+  },
+  "1a38ee61374f": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "19",
+   "art": "1",
+   "path": ""
+  },
+  "26c04aa7995a": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "19",
+   "art": "32^1",
+   "path": ""
+  },
+  "0c52da5c8230": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "19",
+   "art": "32^2",
+   "path": ""
+  },
+  "bd3c43042baa": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "19",
+   "art": "32^3",
+   "path": ""
+  },
+  "6fb3016049e1": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "19",
+   "art": "43",
+   "path": ""
+  },
+  "512701b36b09": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/a)"
+  },
+  "935aa2b63d1c": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/c)"
+  },
+  "43e7705b407c": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/d)"
+  },
+  "ae84fe355169": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "22262",
+   "art": "89",
+   "path": "(1)/e)"
+  },
+  "016f9e106a86": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "255065",
+   "art": "17",
+   "path": "(8)"
+  },
+  "874ea2d68638": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "11269",
+   "art": "61",
+   "path": "(1)/b)"
+  },
+  "a175ca4577c7": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "271896",
+   "art": "207",
+   "path": "(3)"
+  },
+  "bf0c00afc21e": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "167383",
+   "art": "7",
+   "path": "(2)/e)"
+  },
+  "3e38ad165a2b": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "52909",
+   "art": "129",
+   "path": "(6)"
+  },
+  "c345fc5a722d": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "17739",
+   "art": "27",
+   "path": "(1)"
+  },
+  "10bf728dcd41": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "22262",
+   "art": "10",
+   "path": "(3)"
+  },
+  "c7e50365a01b": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "38222",
+   "art": "64",
+   "path": "(3)"
+  },
+  "e5579b715318": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "33",
+   "art": "11",
+   "path": ""
+  },
+  "0b847467675c": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "49511",
+   "art": "59",
+   "path": ""
+  },
+  "b7fd78e70bfa": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "43323",
+   "art": "111",
+   "path": "(2)"
+  },
+  "9ab837931191": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "63969",
+   "art": "21",
+   "path": "(1)/c)"
+  },
+  "e1cbed3cc8ec": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "57426",
+   "art": "12",
+   "path": ""
+  },
+  "241b4455f2d9": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "57426",
+   "art": "23",
+   "path": ""
+  },
+  "55df836d906f": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "5663",
+   "art": "38",
+   "path": "(1)/j)"
+  },
+  "f1172e35a4d2": {
+   "class": "artifact",
+   "note": "The tool compared the provision with the wrong passage (a list, a table, a heading or a phrase replacement), or only punctuation differs.",
+   "act": "56510",
+   "art": "70",
+   "path": "c)"
+  },
+  "7b79de82a2f6": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "63969",
+   "art": "50",
+   "path": "(2)"
+  },
+  "5f728b86596a": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "49511",
+   "art": "26",
+   "path": "(7)"
+  },
+  "03eea6f00950": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "57732",
+   "art": "67^1",
+   "path": "(3)"
+  },
+  "5b24b6eadc52": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "19077",
+   "art": "2^1",
+   "path": ""
+  },
+  "030e15115167": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "5",
+   "path": "(5)"
+  },
+  "8fe47cd8cbf3": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "11",
+   "path": "(5)/e)"
+  },
+  "0a85c9ba9b3f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "11",
+   "path": "(10)"
+  },
+  "1dadd37068a1": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "34",
+   "path": "(3)"
+  },
+  "5723062d386f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "50",
+   "path": "(3)"
+  },
+  "f435644fef02": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "83244",
+   "art": "69",
+   "path": "(2)"
+  },
+  "e16a7214ff58": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "13",
+   "path": "(6)"
+  },
+  "4ac20ec37fe0": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "15",
+   "path": "(1)/u)"
+  },
+  "3db273e036bc": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "81819",
+   "art": "17",
+   "path": "(5^1)"
+  },
+  "786197d00d0e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "65",
+   "path": "(1)"
+  },
+  "41b8297a2345": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "7",
+   "path": ""
+  },
+  "da61313cbbd8": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "10",
+   "path": "(1)"
+  },
+  "ef4a6bc6882e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "10",
+   "path": "(4)"
+  },
+  "b1ab1bb7185d": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "12",
+   "path": "(6)"
+  },
+  "156490121678": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "13",
+   "path": "(1)"
+  },
+  "f0a05e513923": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "32",
+   "path": "(2)"
+  },
+  "6e4670305e5b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "34",
+   "path": "(2)"
+  },
+  "1d416fd86963": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "35",
+   "path": "(3)"
+  },
+  "7849a2a30356": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "40",
+   "path": "(1)"
+  },
+  "cfad2bb77aa3": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "41^1",
+   "path": ""
+  },
+  "69885545bad9": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "51",
+   "path": "(2)"
+  },
+  "17fbfd25e45f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "51",
+   "path": "(4)"
+  },
+  "c4d9ebddec56": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "52",
+   "path": "(2)"
+  },
+  "aa5465f7f5a2": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "47",
+   "path": "(4)"
+  },
+  "493bf478d3e8": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "73527",
+   "art": "13",
+   "path": ""
+  },
+  "97aa77ab4a57": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "73527",
+   "art": "75^1",
+   "path": ""
+  },
+  "31f925bb1115": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "8583",
+   "art": "34",
+   "path": "(2)"
+  },
+  "aa54b6827ad6": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "29",
+   "path": "(2)"
+  },
+  "9d7e8fa4b3a0": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "44",
+   "path": "(1)"
+  },
+  "db2828eb79d2": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "81",
+   "path": ""
+  },
+  "5c7a4585c1cd": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "45958",
+   "art": "19",
+   "path": "(4)"
+  },
+  "a2c451b2889d": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "124331",
+   "art": "27",
+   "path": ""
+  },
+  "9c2cb2e2a0ee": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "41005",
+   "art": "15",
+   "path": "(2)"
+  },
+  "c1844ba3c6ac": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "29296",
+   "art": "75",
+   "path": "e)"
+  },
+  "50fbe785bb20": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "29296",
+   "art": "75",
+   "path": "f)"
+  },
+  "3cfaba8b1e67": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "81819",
+   "art": "9",
+   "path": "(1)"
+  },
+  "8cfbdf210a43": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "124331",
+   "art": "2",
+   "path": "(5)/m)"
+  },
+  "80467fad1f46": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "144",
+   "path": ""
+  },
+  "33e90225c3fd": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "71808",
+   "art": "20",
+   "path": "(5)"
+  },
+  "80bce789b7ce": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "142677",
+   "art": "37",
+   "path": ""
+  },
+  "f99da844e9c5": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "107",
+   "path": "(2)"
+  },
+  "290844231ace": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "107",
+   "path": "(3)"
+  },
+  "d863c4c1ca0f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "107",
+   "path": "(4)"
+  },
+  "c53fe8cdd00d": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "109",
+   "path": ""
+  },
+  "a2e11f710eff": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "11283",
+   "art": "19",
+   "path": ""
+  },
+  "c66479148d56": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "8583",
+   "art": "23",
+   "path": "(1)"
+  },
+  "261bd4c7b9fe": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "54",
+   "path": "(1)/e)"
+  },
+  "c271829ca16c": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "54",
+   "path": "(3)"
+  },
+  "8571e7bca44e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "89",
+   "path": "(3)"
+  },
+  "dd81a0890742": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "198",
+   "path": ""
+  },
+  "f1705e9ac32e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "200",
+   "path": "(3)"
+  },
+  "dfc6e73d69b0": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "203",
+   "path": "(1)"
+  },
+  "f6629dc65c4e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "78313",
+   "art": "206",
+   "path": "(1)"
+  },
+  "cdd7e30e41c3": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "58",
+   "path": "(5)"
+  },
+  "9f91a89bcd9b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "60",
+   "path": "(2)"
+  },
+  "a499457ce1bf": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "68",
+   "path": "(3)"
+  },
+  "fb23dd0ce574": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "7",
+   "path": "(1^1)"
+  },
+  "91f0a9228981": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "7",
+   "path": "(1^2)"
+  },
+  "041a32c5ca92": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "28",
+   "path": "(2)/d)"
+  },
+  "5101868d4e6f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "44",
+   "path": "(1)/d)"
+  },
+  "41cca0c558b8": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "59",
+   "path": "(2)/c)"
+  },
+  "4f88f9363935": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53150",
+   "art": "70",
+   "path": "(1)/d)"
+  },
+  "069ff8b39beb": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "58004",
+   "art": "6",
+   "path": "e^1)"
+  },
+  "f902ee1ec69f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "58004",
+   "art": "9",
+   "path": "g)"
+  },
+  "e9a8dd70726a": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "58004",
+   "art": "11",
+   "path": "(3)"
+  },
+  "dd38a768e9a2": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "25",
+   "path": ""
+  },
+  "4263724cf597": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "90207",
+   "art": "46",
+   "path": ""
+  },
+  "3eeaef97957e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "53108",
+   "art": "6",
+   "path": "(2)"
+  },
+  "689f155285bb": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "170037",
+   "art": "93",
+   "path": "(2)/a)"
+  },
+  "849460e62af6": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "139677",
+   "art": "102",
+   "path": "n)"
+  },
+  "2ef287b88b5d": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "157944",
+   "art": "30",
+   "path": "(2)"
+  },
+  "ae37e7f3cba0": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "157944",
+   "art": "33",
+   "path": "(3)"
+  },
+  "d3eabb5afcb3": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "2",
+   "path": "(3)"
+  },
+  "20d59d97c57b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "49",
+   "path": "(6)"
+  },
+  "2bccda3c47be": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "70^1",
+   "path": ""
+  },
+  "76c837624c07": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "75",
+   "path": "(4)"
+  },
+  "ea12b9d14114": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "33",
+   "path": "(2)"
+  },
+  "f1ce1dcedae0": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "33",
+   "path": "(4)"
+  },
+  "f16d1704bb5c": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "67",
+   "path": "(1^1)"
+  },
+  "7dbee970f1f9": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "18165",
+   "art": "5",
+   "path": "(4)"
+  },
+  "1c69782666cb": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "139677",
+   "art": "105",
+   "path": ""
+  },
+  "1f7ea8ffc685": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "29",
+   "path": "(1)"
+  },
+  "1dc4fb6dd8a2": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "228699",
+   "art": "5",
+   "path": "(1)/b)"
+  },
+  "3dd0dad21035": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "1^1",
+   "path": "11."
+  },
+  "4efa54248e32": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "1^1",
+   "path": "14."
+  },
+  "54bd44c533a8": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "8",
+   "path": ""
+  },
+  "7e5d4e9a67eb": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "110922",
+   "art": "9",
+   "path": "(1)"
+  },
+  "2c5fb56363e0": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "110922",
+   "art": "9^1",
+   "path": "(1)"
+  },
+  "37f2c7ceae5b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "256548",
+   "art": "2",
+   "path": "e)"
+  },
+  "f4178846aac3": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "20653",
+   "art": "38",
+   "path": "(2)"
+  },
+  "9a08bcd6dee9": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "32",
+   "path": "(1)/b)"
+  },
+  "44378d14e39b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "32",
+   "path": "(1)/d)"
+  },
+  "0149cb2c3448": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "39",
+   "path": "(1)/q)"
+  },
+  "989b49460fc7": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "48",
+   "path": "(1)"
+  },
+  "f8aa6b75191e": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "48",
+   "path": "(2)"
+  },
+  "54cb052e307a": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "31796",
+   "art": "54",
+   "path": ""
+  },
+  "37a0fc1737d6": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "52681",
+   "art": "40",
+   "path": "(1)/b)"
+  },
+  "0b0acceea007": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "52681",
+   "art": "40",
+   "path": "(1)/d)"
+  },
+  "bf7c141d2963": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "52681",
+   "art": "48",
+   "path": "(1)/k)"
+  },
+  "39d943c10667": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "52681",
+   "art": "53",
+   "path": ""
+  },
+  "657e38dc509f": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "25265",
+   "art": "3",
+   "path": "(1^1)"
+  },
+  "6feec2ebbb46": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "20779",
+   "art": "18",
+   "path": ""
+  },
+  "31ae2fa10611": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "2197",
+   "art": "9",
+   "path": ""
+  },
+  "3bb6f227ea65": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "19",
+   "path": "(2)"
+  },
+  "2796d8af9a5f": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "38",
+   "path": "d)"
+  },
+  "5798b9f8edd6": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "45",
+   "path": ""
+  },
+  "06f1a2346cc1": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "58",
+   "path": "(1)"
+  },
+  "3023a8ba0008": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "77",
+   "path": ""
+  },
+  "e088b8c0fd1b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "86",
+   "path": "(5)"
+  },
+  "0bb290f9e872": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "36819",
+   "art": "73",
+   "path": "(3)"
+  },
+  "7ebf25fefb4e": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "3",
+   "path": ""
+  },
+  "b7add8dd6812": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "10",
+   "path": "(4)"
+  },
+  "c958a889f1df": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "10",
+   "path": "(5)"
+  },
+  "51be65be14d4": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "10",
+   "path": "(6)"
+  },
+  "e255684b71e9": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "10",
+   "path": "(7)"
+  },
+  "7db619345b88": {
+   "class": "artifact",
+   "note": "Names in guillemets are missing from the portal's copy of the amending act.",
+   "act": "42126",
+   "art": "10",
+   "path": "(8)"
+  },
+  "8d66b6cfe369": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "43",
+   "path": "(2)"
+  },
+  "e510f530c473": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "43",
+   "path": "(3)"
+  },
+  "3936523f2963": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "38222",
+   "art": "86",
+   "path": "(3)"
+  },
+  "78bbad90a821": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "22262",
+   "art": "6",
+   "path": "(4)"
+  },
+  "317b3b8b3c5b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "18817",
+   "art": "3",
+   "path": "(3)"
+  },
+  "2133b030e6ba": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "18817",
+   "art": "13^1",
+   "path": ""
+  },
+  "cb55befa124a": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "84^2",
+   "path": ""
+  },
+  "31872ddcea81": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "49511",
+   "art": "57^1",
+   "path": ""
+  },
+  "4029e2a0f458": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "13^1",
+   "path": ""
+  },
+  "c9b7bffcfb41": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "13",
+   "path": "(5)"
+  },
+  "404cc9a78c15": {
+   "class": "unresolved",
+   "note": "'rutiere' was added after 'vehicule'/'omologare' throughout; no replacing act found among the pages held.",
+   "act": "24015",
+   "art": "13",
+   "path": "(7)"
+  },
+  "cc4b92c28d95": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "64783",
+   "art": "4",
+   "path": ""
+  },
+  "44d4b0dd4d31": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "64783",
+   "art": "5",
+   "path": ""
+  },
+  "cb0976b79a4c": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "63969",
+   "art": "66",
+   "path": "(2)"
+  },
+  "7a03140c6606": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "63969",
+   "art": "73",
+   "path": "(3)"
+  },
+  "7642792c5949": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "49507",
+   "art": "11",
+   "path": "(1^2)"
+  },
+  "728a6223308b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "41006",
+   "art": "23",
+   "path": "(3^3)"
+  },
+  "3198de12d1fa": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "41006",
+   "art": "24",
+   "path": "(2)"
+  },
+  "8c16c6367196": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "29296",
+   "art": "9",
+   "path": "(5)"
+  },
+  "3879164dc7d2": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "58004",
+   "art": "17",
+   "path": "(2)"
+  },
+  "0dcd546ff614": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "32",
+   "path": "(5)"
+  },
+  "35379963b59d": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "34",
+   "path": "(2)"
+  },
+  "3e2b7474955c": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "116",
+   "path": "(1)"
+  },
+  "9ae9cbf843fd": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "56510",
+   "art": "149^1",
+   "path": ""
+  },
+  "aff94f847258": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "72225",
+   "art": "40",
+   "path": "(4)"
+  },
+  "f112a60615b1": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "72225",
+   "art": "124^1",
+   "path": ""
+  },
+  "96a0a78728ed": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "49511",
+   "art": "26",
+   "path": "(4)"
+  },
+  "ae4be3e4797a": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "49511",
+   "art": "26",
+   "path": "(4^3)"
+  },
+  "bd5282d7918b": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "81819",
+   "art": "12",
+   "path": "(5)"
+  },
+  "2c83e297b0d8": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "81819",
+   "art": "18",
+   "path": "(3)"
+  },
+  "34999fd821c5": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "23593",
+   "art": "24",
+   "path": "(1)/a)"
+  },
+  "870123362099": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "33919",
+   "art": "101",
+   "path": ""
+  },
+  "00a872470226": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "29274",
+   "art": "1",
+   "path": ""
+  },
+  "56a095590ef1": {
+   "class": "renamed",
+   "note": "Only the name of an institution or a term replaced throughout the act differs (sorted by the words that differ, not traced to the renaming act).",
+   "act": "29274",
+   "art": "43",
+   "path": "(2)"
+  }
+ }
+}

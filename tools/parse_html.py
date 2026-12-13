@@ -217,6 +217,10 @@ class ActParser:
             if m:
                 self.cur_unit()["amended"].append("%s-%s-%s" % (m.group(3), m.group(2), m.group(1)))
                 self.cur_unit().setdefault("notes", []).append(clean(text)[:400])   # kept for review
+                # the amending act the note links to (check_amendments.py reads it)
+                by = re.search(r"DetaliiDocument(?:Afis)?/(\d+)", " ".join(
+                    c.href or "" for c in n.children if not isinstance(c, str)))
+                self.cur_unit().setdefault("note_by", []).append(by.group(1) if by else None)
                 self.see_note(clean(text))
                 return
             m = INLINE_ART.match(text)
