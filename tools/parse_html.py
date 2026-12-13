@@ -45,7 +45,7 @@ SNIFF_LIT = re.compile(r"^\s*([a-z](?:\^\d+)?)\)\s+")
 MONTHS = {"ianuarie": 1, "februarie": 2, "martie": 3, "aprilie": 4, "mai": 5, "iunie": 6, "iulie": 7,
           "august": 8, "septembrie": 9, "octombrie": 10, "noiembrie": 11, "decembrie": 12}
 TYPES = [
-    (r"ORDONAN[ȚŢT][ĂA] DE URGEN[ȚŢT][ĂA]", "OUG"), (r"ORDONAN[ȚŢT][ĂA]", "OG"),
+    (r"ORDONAN[ȚŢT][ĂA] (?:DE )?URG(?:EN[ȚŢT][ĂA]|\.)", "OUG"), (r"ORDONAN[ȚŢT][ĂA]", "OG"),
     (r"HOT[ĂA]R[ÂA]RE", "HG"), (r"LEGE", "LEGE"), (r"CODUL? ", "COD"), (r"CONSTITU[ȚŢT]I[AE]", "CONSTITUTIE"),
     (r"DECRET-LEGE", "DECRET-LEGE"), (r"DECRET", "DECRET"), (r"ORDIN", "ORDIN"), (r"NORM[EĂ]", "NORME"),
     (r"REGULAMENT", "REGULAMENT"), (r"DECIZI[EA]", "DECIZIE"), (r"METODOLOGI[EA]", "METODOLOGIE"),
@@ -373,6 +373,12 @@ def parse_title(den_text, page_title):
     return tip, nr, year
 
 
+def title_date(title):
+    """(day, month) from an act's heading, or None."""
+    m = re.search(r"\bdin\s+(\d{1,2})\s+(\w+)\s+\d{4}", title or "", re.I)
+    return (int(m.group(1)), m.group(2).lower()) if m else None
+
+
 def _overrides():
     f = DATA / "status_overrides.json"
     return json.loads(f.read_text(encoding="utf-8"))["acts"] if f.exists() else {}
@@ -383,9 +389,11 @@ STATUS_OVERRIDES = _overrides()
 
 
 def act_repeal(ops):
-    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE") or,
-    for an ordinance, its rejection by Parliament ("RESPINS DE"). A repeal followed by
-    a later reinstatement ("REPUS IN VIGOARE") does not count."""
+    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE"), a
+    replacement ("INLOCUIT DE"), the end of its application as a whole ("INCETAT
+    APLICABILITATEA", which is how the portal records an act struck down in full by the
+    Constitutional Court) or, for an ordinance, its rejection by Parliament ("RESPINS
+    DE"). An ending followed by a later reinstatement ("REPUS IN VIGOARE") does not count."""
     def when(op):
         m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
         return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
@@ -393,7 +401,7 @@ def act_repeal(ops):
     rej = [o for o in act if re.match(r"RESPINS\s+DE", o["op"])]
     if rej:
         return max(rej, key=when)
-    rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
+    rep = [o for o in act if re.match(r"ABROGAT\s+DE|INLOCUIT\s+DE|INCETAT\s+APLICABILITATEA", o["op"])]
     if not rep:
         return None
     last = max(rep, key=when)
@@ -405,7 +413,10 @@ def act_repeal(ops):
 
 def ended_by(op):
     """How the catalogue names what ended the act."""
-    return op["by"] + (" (rejection law)" if op["op"].startswith("RESPINS") else "")
+    how = op["op"]
+    return op["by"] + (" (rejection law)" if how.startswith("RESPINS") else
+                       " (ceased to apply)" if how.startswith("INCETAT") else
+                       " (replaced)" if how.startswith("INLOCUIT") else "")
 
 def parse_act(base):
     with gzip.open(DATA / "html" / (base + ".html.gz"), "rt", encoding="utf-8") as fh:
@@ -433,8 +444,8 @@ def parse_act(base):
     ops_file = DATA / "ops" / (base + ".json")
     ops = json.loads(ops_file.read_text(encoding="utf-8"))["ops"] if ops_file.exists() else None
     status, repealed_by = "inForce", None
-    if ops is None:
-        status = "unknown"
+    if ops is None or not (tip or ap.articles):
+        status = "unknown"      # no record of operations, or a page that carries no text
     else:
         rep = act_repeal(ops)
         if rep:
@@ -503,7 +514,12 @@ def main():
             winner = max(bases_, key=lambda b: (not catalog[b].get("stub"), catalog[b]["articles"] > 0,
                                                 int(catalog[b]["form"] or b)))
             for b in bases_:
-                if b != winner:
+                # Two acts of one year can carry the same number (the 1997 ordinances were
+                # numbered twice): a different date in the heading means a different act,
+                # unless one of the two is a republication, whose heading may be redated.
+                d, dw = title_date(catalog[b]["title"]), title_date(catalog[winner]["title"])
+                repub = re.search(r"republicat", catalog[b]["title"] + catalog[winner]["title"], re.I)
+                if b != winner and (not d or not dw or d == dw or repub):
                     catalog[b]["alias_of"] = winner
     if not args.only:
         (DATA / "catalog.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1, sort_keys=True),

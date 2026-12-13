@@ -1,5 +1,5 @@
 {
- "note": "Acts whose status on the portal is wrong, found in the second reading of the findings (December 2026). 'repealed': the act ended as a whole. 'unknown': the act is left out as a source of findings because it was repealed with a few excepted articles, or because the page the crawler holds is a superseded consolidated form; citations of it are not flagged.",
+ "note": "Acts whose status on the portal is wrong or unsettled, found in the second reading of the findings and in the status check of all acts in force (December 2026). 'repealed': the act ended as a whole. 'unknown': the act is left out as a source of findings because it was repealed with a few excepted articles or its standing was not settled; citations of it are not flagged.",
  "acts": {
   "209670": {
    "status": "repealed",
@@ -45,13 +45,38 @@
    "status": "unknown",
    "why": "Legea 458/2002: by the second reviewer's reading repealed by OG 7/2023 art. 24 alin. (1) lit. a)."
   },
-  "31690": {
-   "status": "unknown",
-   "why": "OUG 43/2002: the page held is a consolidated form of 2005, not the current text."
+  "117305": {
+   "status": "repealed",
+   "repealed_by": "DECIZIE 708 06/10/2020 (struck down)",
+   "why": "Legea 42/2010: Constitutional Court Decision 708/2020 found the law unconstitutional as a whole; the portal marks it only as suspended. Read in the decision as the portal reproduces it."
   },
-  "81172": {
+  "98646": {
+   "status": "repealed",
+   "repealed_by": "DECIZIE 574 16/10/2014 (struck down)",
+   "why": "Legea 216/2008: Constitutional Court Decision 574/2014 found the law unconstitutional as a whole; the portal marks it only as suspended. Read in the decision as the portal reproduces it."
+  },
+  "63435": {
+   "status": "repealed",
+   "repealed_by": "DECIZIE 871 09/10/2007 (struck down)",
+   "why": "OUG 110/2005: Constitutional Court Decision 871/2007 found the provisions of the ordinance unconstitutional; the portal marks it only as suspended. Read in the decision as the portal reproduces it."
+  },
+  "29184": {
    "status": "unknown",
-   "why": "Legea 102/2005: the page held is a consolidated form of 2005, not the current text."
+   "why": "OUG 88/2001: OUG 20/2014 art. 23 alin. (5) repeals it from the date a Government decision named in art. 3 alin. (5) enters into force; the portal does not mark the repeal and that date was not checked."
+  },
+  "47786": {
+   "status": "repealed",
+   "repealed_by": "OUG 140 28/12/2021",
+   "why": "Legea 449/2003: OUG 140/2021 art. 20 alin. (2) repeals it from 1 January 2022; the portal does not mark the repeal."
+  },
+  "2098": {
+   "status": "unknown",
+   "why": "OG 4/1992 on fuel excises: OG 28/1992 art. 24 repeals its excise provisions, but OG 28/1992 was itself rejected by Parliament (Legea 3/1993); the standing of OG 4/1992 was not settled."
+  },
+  "19577": {
+   "status": "repealed",
+   "repealed_by": "LEGE 10 1973",
+   "why": "Legea 31/1969: Legea 10/1973 art. 20 repeals Decretul 453/1969, which had become this law; the portal does not mark the repeal."
   }
  }
 }

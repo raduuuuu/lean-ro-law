@@ -125,3 +125,35 @@ def test_rejected_ordinance_counts_as_ended():
     assert ended_by(rej) == "LEGE 114 14/03/2002 (rejection law)"
     assert ended_by({"op": "ABROGAT DE", "by": "LEGE 1 01/01/2000"}) == "LEGE 1 01/01/2000"
     assert act_repeal([{"section": "ART. 2", "op": "RESPINS DE", "by": "LEGE 1 01/01/2000"}]) is None
+
+
+def test_ceased_or_replaced_act_counts_as_ended():
+    from parse_html import act_repeal, ended_by
+    ceased = {"section": "Actul", "op": "INCETAT APLICABILITATEA", "by": "DECIZIE 402 19/09/2024"}
+    court = {"section": "Actul", "op": "NECONSTITUTIONALITATE ADMISA", "by": "DECIZIE 402 19/09/2024"}
+    replaced = {"section": "Actul", "op": "INLOCUIT DE", "by": "LEGE 2 16/02/1968"}
+    partial = {"section": "Actul", "op": "APLICABILITATE INCETATA PARTIAL INCEPAND CU ...", "by": "DECIZIE 50 18/02/2025"}
+    assert act_repeal([court, ceased]) is ceased
+    assert ended_by(ceased) == "DECIZIE 402 19/09/2024 (ceased to apply)"
+    assert ended_by(replaced) == "LEGE 2 16/02/1968 (replaced)"
+    assert act_repeal([replaced]) is replaced
+    assert act_repeal([court]) is None          # a decision on one provision does not end the act
+    assert act_repeal([partial]) is None
+
+
+def test_emergency_ordinance_heading_variants():
+    from parse_html import parse_title, title_date
+    assert parse_title("ORDONANTA URGENTA nr. 5 din 1 martie 1997", "") == ("OUG", "5", "1997")
+    assert parse_title("ORDONANTA URG. nr. 49 din 22 aprilie 1999", "") == ("OUG", "49", "1999")
+    assert parse_title("ORDONANŢĂ DE URGENŢĂ nr. 10 din 27 februarie 2013", "") == ("OUG", "10", "2013")
+    assert parse_title("ORDONANTA nr. 5 din 25 ianuarie 1997", "") == ("OG", "5", "1997")
+    assert title_date("ORDONANTA nr. 5 din 25 ianuarie 1997") == (25, "ianuarie")
+
+
+def test_newest_form_is_read_from_the_page_history():
+    from fetch_portal import newest_form
+    page = ("<a title='Consolidarea din 12.06.2025' href='~/../../../Public/DetaliiDocument/300001'>12.06.2025</a>"
+            "<a title='Consolidarea din 15.05.2026' href='~/../../../Public/DetaliiDocument/309396'>15.05.2026</a>"
+            "<a title='Consolidarea din 01.01.2004' href='~/../../../Public/DetaliiDocument/400000'>01.01.2004</a>")
+    assert newest_form(page) == "309396"
+    assert newest_form("<p>no history</p>") is None

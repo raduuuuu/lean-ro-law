@@ -219,6 +219,17 @@ def sentence_around(text, pos, end):
     return a, text[a:b].strip()
 
 
+def ended_detail(label, by):
+    """The sentence that says how the cited act ended."""
+    for mark, text in ((" (rejection law)", "Cites %s, which the portal records as rejected by Parliament (%s)."),
+                       (" (ceased to apply)", "Cites %s, which the portal records as no longer applying as a whole (%s)."),
+                       (" (replaced)", "Cites %s, which the portal records as replaced (by %s)."),
+                       (" (struck down)", "Cites %s, which the Constitutional Court found unconstitutional as a whole (%s).")):
+        if mark in by:
+            return text % (label, by.replace(mark, ""))
+    return "Cites %s, which the portal records as repealed in full (by %s)." % (label, by)
+
+
 def main():
     corpus = Corpus()
     faults, refs = [], []
@@ -313,11 +324,7 @@ def main():
                         dcat = corpus.catalog[dst_base]
                         if dcat["status"] == "repealed":
                             add_fault("refToInactive", base, art, u["path"], dst_base, sentence,
-                                      ("Cites %s, which the portal records as rejected by Parliament (%s)."
-                                       if "(rejection law)" in (dcat["repealed_by"] or "") else
-                                       "Cites %s, which the portal records as repealed in full (by %s).") % (
-                                          corpus.labels[dst_base],
-                                          (dcat["repealed_by"] or "").replace(" (rejection law)", "")),
+                                      ended_detail(corpus.labels[dst_base], dcat["repealed_by"] or ""),
                                       {"type": "repealedAct", "act": dst_base},
                                       {"src_amended": u["amended"]})
                             ctx.update(act=None, own=False)
@@ -478,7 +485,8 @@ def main():
     (RESULTS / "faults.json").write_text(json.dumps(faults, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "refs.json").write_text(json.dumps(refs, ensure_ascii=False), encoding="utf-8")
     summary = {"acts": len(corpus.acts),
-               "acts_in_force": sum(1 for c in corpus.catalog.values() if c["status"] == "inForce"),
+               "acts_in_force": sum(1 for c in corpus.catalog.values()
+                                    if c["status"] == "inForce" and not c.get("alias_of")),
                "articles": sum(c["articles"] for c in corpus.catalog.values()),
                "refs_resolved": len(refs), "faults": len(faults),
                "faults_by_kind": dict(Counter(f["kind"] for f in faults)),

@@ -1,5 +1,5 @@
 {
- "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer. Readings marked 'dropped' belong to findings that no longer exist: their citing act was removed from the corpus afterwards because it is not in force.",
+ "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer. Readings marked 'dropped' belong to findings that no longer exist: their citing act was removed from the corpus afterwards because it is not in force. After the status check of 13 December 2026, 10 readings follow their finding to a new key (five 1997 emergency ordinances had been filed as ordinary ordinances) and 6 more are marked 'dropped'.",
  "agree_exact": 1455,
  "n": 1721,
  "readings": [
@@ -613,7 +613,8 @@
    "final": {
     "verdict": "not_an_error",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "4c0098782357",
@@ -1372,7 +1373,7 @@
    }
   },
   {
-   "key": "aa437055229a",
+   "key": "56879c52dfc6",
    "site": "OG nr. 5/1997 art. 1 alin. (2)",
    "first": {
     "verdict": "not_an_error",
@@ -1693,7 +1694,8 @@
    "final": {
     "verdict": "not_an_error",
     "significance": ""
-   }
+   },
+   "dropped": true
   },
   {
    "key": "073ca373f52f",
@@ -2578,7 +2580,7 @@
    }
   },
   {
-   "key": "b73a1fcaff1b",
+   "key": "d1063d1e366d",
    "site": "OG nr. 5/1997 art. 5 alin. (1)",
    "first": {
     "verdict": "not_an_error",
@@ -3515,7 +3517,7 @@
    }
   },
   {
-   "key": "f9e73dbaa99b",
+   "key": "6059d11918d7",
    "site": "OG nr. 5/1997 art. 2 alin. (1)",
    "first": {
     "verdict": "not_an_error",
@@ -4273,7 +4275,7 @@
    }
   },
   {
-   "key": "9795ae8101d2",
+   "key": "597a5ca5b0e3",
    "site": "OG nr. 5/1997 art. 3 alin. (1)",
    "first": {
     "verdict": "not_an_error",
@@ -4291,7 +4293,7 @@
    }
   },
   {
-   "key": "4371820587ff",
+   "key": "967dbd767d7d",
    "site": "OG nr. 5/1997 art. 1 alin. (1)",
    "first": {
     "verdict": "not_an_error",
@@ -8598,7 +8600,8 @@
    "final": {
     "verdict": "confirmed",
     "significance": "minor"
-   }
+   },
+   "dropped": true
   },
   {
    "key": "be3a3d5d4310",
@@ -9540,7 +9543,7 @@
    }
   },
   {
-   "key": "5d767145e76b",
+   "key": "61be49ae86fb",
    "site": "OG nr. 5/1997 art. 9 alin. (3)",
    "first": {
     "verdict": "confirmed",
@@ -10126,7 +10129,8 @@
    "final": {
     "verdict": "confirmed",
     "significance": "minor"
-   }
+   },
+   "dropped": true
   },
   {
    "key": "e9a244e53663",
@@ -13234,7 +13238,7 @@
    }
   },
   {
-   "key": "dcf31d4228db",
+   "key": "1da0bde3f54b",
    "site": "OG nr. 6/1997 art. 2 alin. (2)",
    "first": {
     "verdict": "confirmed",
@@ -15147,7 +15151,7 @@
    }
   },
   {
-   "key": "122e5d5404cb",
+   "key": "daca87b3277e",
    "site": "OG nr. 6/1997 art. 2 alin. (2)",
    "first": {
     "verdict": "confirmed",
@@ -22991,7 +22995,7 @@
    }
   },
   {
-   "key": "27ab5fa721a9",
+   "key": "c49cd2369731",
    "site": "OG nr. 6/1997 art. 1 alin. (1)",
    "first": {
     "verdict": "confirmed",
@@ -23246,7 +23250,7 @@
    }
   },
   {
-   "key": "279c131887fc",
+   "key": "868e1d1d9222",
    "site": "OG nr. 5/1997 art. 7 alin. (1)",
    "first": {
     "verdict": "confirmed",
@@ -30584,7 +30588,8 @@
    "final": {
     "verdict": "confirmed",
     "significance": "typo"
-   }
+   },
+   "dropped": true
   },
   {
    "key": "a03d3276394c",
@@ -31016,7 +31021,8 @@
    "final": {
     "verdict": "confirmed",
     "significance": "minor"
-   }
+   },
+   "dropped": true
   },
   {
    "key": "9d626a69c7ad",

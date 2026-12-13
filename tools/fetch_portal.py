@@ -102,6 +102,16 @@ def page_meta(text):
     }
 
 
+def newest_form(text):
+    """Id of the newest consolidation the page lists in its history, or None."""
+    best = None
+    for doc, d in re.findall(r"DetaliiDocument/(\d+)'>\s*(\d\d\.\d\d\.\d{4})", text):
+        key = (d[6:], d[3:5], d[:2])
+        if best is None or key > best[0]:
+            best = (key, doc)
+    return best[1] if best else None
+
+
 def is_complete(text):
     return "forme_act_container" in text and "</html>" in text[-2000:].lower()
 
@@ -141,6 +151,16 @@ def fetch_act(doc_id, idmap, verbose=True):
             print("  ! %s" % exc, file=sys.stderr)
             return None
     out = HTML_DIR / (base + ".html.gz")
+    newest = newest_form(text)
+    if not out.exists() and meta["form"] == base and newest and newest != base:
+        # For a few acts the base id serves the base form although consolidations exist;
+        # take the newest consolidation the page lists, if it belongs to the same act.
+        try:
+            newer = fetch_page(newest)
+            if page_meta(newer)["base"] == base:
+                text, meta = newer, page_meta(newer)
+        except RuntimeError as exc:
+            print("  ! %s" % exc, file=sys.stderr)
     if not out.exists():
         with gzip.open(out, "wt", encoding="utf-8") as fh:
             fh.write(text)
@@ -358,9 +378,11 @@ def build_search_catalog(year_from, year_to):
 
 
 def act_repeal(ops):
-    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE") or,
-    for an ordinance, its rejection by Parliament ("RESPINS DE"). A repeal followed by
-    a later reinstatement ("REPUS IN VIGOARE") does not count."""
+    """The act-level operation that ended the act, or None: a repeal ("ABROGAT DE"), a
+    replacement ("INLOCUIT DE"), the end of its application as a whole ("INCETAT
+    APLICABILITATEA", which is how the portal records an act struck down in full by the
+    Constitutional Court) or, for an ordinance, its rejection by Parliament ("RESPINS
+    DE"). An ending followed by a later reinstatement ("REPUS IN VIGOARE") does not count."""
     def when(op):
         m = re.search(r"(\d\d)/(\d\d)/(\d{4})", op.get("by") or "")
         return (m.group(3), m.group(2), m.group(1)) if m else ("", "", "")
@@ -368,7 +390,7 @@ def act_repeal(ops):
     rej = [o for o in act if re.match(r"RESPINS\s+DE", o["op"])]
     if rej:
         return max(rej, key=when)
-    rep = [o for o in act if re.match(r"ABROGAT\s+DE", o["op"])]
+    rep = [o for o in act if re.match(r"ABROGAT\s+DE|INLOCUIT\s+DE|INCETAT\s+APLICABILITATEA", o["op"])]
     if not rep:
         return None
     last = max(rep, key=when)
@@ -380,7 +402,10 @@ def act_repeal(ops):
 
 def ended_by(op):
     """How the catalogue names what ended the act."""
-    return op["by"] + (" (rejection law)" if op["op"].startswith("RESPINS") else "")
+    how = op["op"]
+    return op["by"] + (" (rejection law)" if how.startswith("RESPINS") else
+                       " (ceased to apply)" if how.startswith("INCETAT") else
+                       " (replaced)" if how.startswith("INLOCUIT") else "")
 
 def fetch_full(idmap):
     """For every catalogued act with standing text: its operations table first; the page

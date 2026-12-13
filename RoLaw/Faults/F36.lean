@@ -7,95 +7,95 @@ namespace RoLaw.Faults.F36
 
 def faults : List Fault := [
   -- F1081
-  { kind := .refToInactive, act := "89887", dstAct := "41969", site := "OUG nr. 14/2008 art. 7 alin. (1)", quote := "(1) Stabilirea dreptului la ajutorul suplimentar se face prin decizie a directorului executiv al agenţiei teritoriale în a cărei rază teritorială locuieşte beneficiarul ajutorului pentru încălzirea lo", detail := "Cites OUG nr. 5/2003, which the portal records as repealed in full (by OUG 70 31/08/2011).",
-    evidence := .repealedAct "41969" RoLaw.catalog },
-  -- F1082
-  { kind := .refToInactive, act := "89887", dstAct := "41969", site := "OUG nr. 14/2008 art. 7 alin. (2)", quote := "(2) Decizia prevăzută la alin. (1) se emite lunar, pentru fiecare beneficiar, în baza situaţiei centralizatoare transmise de primari, prevăzută în anexa nr. 4b) la Normele metodologice de aplicare a O", detail := "Cites OUG nr. 5/2003, which the portal records as repealed in full (by OUG 70 31/08/2011).",
-    evidence := .repealedAct "41969" RoLaw.catalog },
-  -- F1083
-  { kind := .refToInactive, act := "89887", dstAct := "41969", site := "OUG nr. 14/2008 art. 7 alin. (3)", quote := "(3) În vederea emiterii deciziei prevăzute la alin. (1), situaţia centralizatoare transmisă de primari, prevăzută în anexa nr. 4b) la Normele metodologice de aplicare a Ordonanţei de urgenţă a Guvernu", detail := "Cites OUG nr. 5/2003, which the portal records as repealed in full (by OUG 70 31/08/2011).",
-    evidence := .repealedAct "41969" RoLaw.catalog },
-  -- F1084
-  { kind := .refToInactive, act := "103029", dstAct := "21704", site := "OUG nr. 14/2009 art. 7", quote := "Salarizarea personalului Agenţiei se face conform prevederilor Ordonanţei de urgenţă a Guvernului nr. 24/2000 privind sistemul de stabilire a salariilor de bază pentru personalul contractual din secto", detail := "Cites OUG nr. 24/2000, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
-    evidence := .repealedAct "21704" RoLaw.catalog },
-  -- F1085
-  { kind := .refToInactive, act := "19425", dstAct := "16279", site := "OUG nr. 142/1999 art. 2", quote := "În înţelesul prezentei ordonanţe de urgenţă, deţinătorii de terenuri agricole care beneficiază de bonuri valorice pentru motorina sunt: persoanele fizice, proprietari de terenuri agricole, societăţile", detail := "Cites Legea nr. 219/1998, which the portal records as repealed in full (by OUG 34 19/04/2006).",
-    evidence := .repealedAct "16279" RoLaw.catalog },
-  -- F1086
-  { kind := .refToInactive, act := "99454", dstAct := "32733", site := "OUG nr. 144/2008 art. 16 alin. (4)", quote := "Registrul național unic al asistenților medicali generaliști, moașelor și asistenților medicali din România se publică pe site-ul Ordinului Asistenților Medicali, Moașelor și Asistenților Medicali din", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
-    evidence := .repealedAct "32733" RoLaw.catalog },
-  -- F1087
-  { kind := .refToInactive, act := "99454", dstAct := "124530", site := "OUG nr. 144/2008 art. 22 alin. (5^1)", quote := "La cerere, asistenții medicali generaliști, moașele și asistenții medicali se pot pensiona, în condițiile prevăzute de Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și ", detail := "Cites Legea nr. 263/2010, which the portal records as repealed in full (by LEGE 360 29/11/2023).",
-    evidence := .repealedAct "124530" RoLaw.catalog },
-  -- F1088
   { kind := .refToInactive, act := "99454", dstAct := "32733", site := "OUG nr. 144/2008 art. 25 alin. (2)", quote := "Schimbul oricăror informații, precum și al celor privind sancțiunile disciplinare ori penale aplicate în caz de fapte grave și precise, susceptibile de a avea consecințe asupra activităților de asiste", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
     evidence := .repealedAct "32733" RoLaw.catalog },
-  -- F1089
+  -- F1082
   { kind := .refToInactive, act := "99454", dstAct := "32733", site := "OUG nr. 144/2008 art. 37^2 alin. (3)", quote := "Prelucrarea datelor cu caracter personal în scopul schimbului de informații menționate la art. 37^1 se realizează cu respectarea prevederilor Legii nr. 506/2004, cu modificările și completările ulteri", detail := "Cites Legea nr. 677/2001, which the portal records as repealed in full (by LEGE 129 15/06/2018).",
     evidence := .repealedAct "32733" RoLaw.catalog },
-  -- F1090
+  -- F1083
   { kind := .refToInactive, act := "19428", dstAct := "8", site := "OUG nr. 146/1999 art. 6 alin. (2)", quote := "(2) UNIRMET este persoana juridică, înfiinţată în baza prevederilor Legii nr. 21/1924 privind persoanele juridice, care funcţionează în sistem paritar, cu participarea organizaţiilor sindicale şi a as", detail := "Cites Legea nr. 21/1924, which the portal records as repealed in full (by OG 26 30/01/2000).",
     evidence := .repealedAct "8" RoLaw.catalog },
-  -- F1091
+  -- F1084
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 1 alin. (2) lit. d)", quote := "d) au realizat perioade asimilate stagiului de cotizare în sistemul public de pensii, în condiţiile prevăzute la art. 38 alin. (1) din Legea nr. 19/2000", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1092
+  -- F1085
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 1 alin. (3)", quote := "(3) Prin venituri profesionale supuse impozitului pe venit potrivit prevederilor Legii nr. 571/2003, cu modificările şi completările ulterioare, se înţelege: venituri din salarii, venituri din activit", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1093
+  -- F1086
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 12 alin. (2)", quote := "(2) Plata indemnizaţiei prevăzute la art. 1 alin. (1), respectiv la art. 2, se suspenda începând cu ziua următoare celei în care beneficiarul realizează venituri profesionale supuse impozitului pe ven", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1094
+  -- F1087
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 12 alin. (3)", quote := "(3) Plata stimulentului prevăzut la art. 3 se suspenda începând cu ziua următoare celei în care beneficiarul nu mai realizează venituri profesionale supuse impozitului pe venit potrivit prevederilor L", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1095
+  -- F1088
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 18 alin. (1)", quote := "(1) Perioada în care o persoana beneficiază de drepturile prevăzute la art. 1, respectiv la art. 2, constituie perioada asimilată stagiului de cotizare în vederea stabilirii drepturilor prevăzute de L", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1096
+  -- F1089
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 18 alin. (2)", quote := "(2) În vederea determinării punctajului anual necesar stabilirii drepturilor de pensie în sistemul public, pentru perioadele asimilate stagiului de cotizare în condiţiile prevăzute la alin. (1) se apl", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1097
+  -- F1090
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 18 alin. (3)", quote := "(3) Prevederile alin. (2) se aplica şi persoanelor care beneficiază de perioadele asimilate prevăzute la alin. (1) şi care, în acelaşi timp, se afla în situaţiile prevăzute la art. 38 alin. (1) din Le", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1098
+  -- F1091
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 18 alin. (4)", quote := "(4) În situaţia persoanelor care, în perioada 1 aprilie 2001 - 1 ianuarie 2006, au beneficiat de concediu şi de indemnizaţie pentru creşterea copilului în condiţiile reglementate de Legea nr. 19/2000,", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1099
+  -- F1092
   { kind := .refToInactive, act := "65867", dstAct := "53074", site := "OUG nr. 148/2005 art. 26^1", quote := "Pentru persoanele care au beneficiat până la data de 31 decembrie 2005 de drepturile prevăzute la art. 79 alin. (4) din Legea nr. 303/2004 privind statutul judecătorilor şi procurorilor, republicată, ", detail := "Cites Legea nr. 303/2004, which the portal records as repealed in full (by LEGE 303 15/11/2022).",
     evidence := .repealedAct "53074" RoLaw.catalog },
-  -- F1100
+  -- F1093
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 3 alin. (1)", quote := "(1) Persoanele care sunt îndreptăţite să beneficieze de indemnizaţia pentru creşterea copilului, reglementată de prezenta ordonanţă de urgenţă, şi realizează venituri profesionale supuse impozitului p", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1101
+  -- F1094
   { kind := .refToInactive, act := "65867", dstAct := "21690", site := "OUG nr. 148/2005 art. 6^1 alin. (4)", quote := "(4) Perioada în care o persoana beneficiază de concediu fără plata indemnizaţiei pentru creşterea copilului constituie perioada asimilată stagiului de cotizare în vederea stabilirii drepturilor prevăz", detail := "Cites Legea nr. 19/2000, which the portal records as repealed in full (by LEGE 263 16/12/2010).",
     evidence := .repealedAct "21690" RoLaw.catalog },
-  -- F1102
+  -- F1095
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 7 alin. (2)", quote := "(2) Începând cu anul 2012, pentru menţinerea drepturilor prevăzute de prezenta ordonanţă de urgenţă, beneficiarii care au drepturi stabilite de cel puţin 6 luni au obligaţia să îşi achite impozitele ş", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1103
+  -- F1096
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 7^2 alin. (1)", quote := "(1) În baza prevederilor art. 286 din Legea nr. 571/2003", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1104
+  -- F1097
   { kind := .refToInactive, act := "65867", dstAct := "48697", site := "OUG nr. 148/2005 art. 8 alin. (1) lit. j)", quote := "j) dovada eliberată de autorităţile competente sau, după caz, declaraţie pe propria răspundere, din care să rezulte ca solicitantul realizează venituri profesionale supuse impozitului pe venit potrivi", detail := "Cites Legea nr. 571/2003, which the portal records as repealed in full (by COD FISCAL 08/09/2015).",
     evidence := .repealedAct "48697" RoLaw.catalog },
-  -- F1105
+  -- F1098
   { kind := .refToInactive, act := "88097", dstAct := "75183", site := "OUG nr. 148/2007 art. 1", quote := "Prin derogare de la prevederile art. 1 alin. (2) lit. f), ale art. 5 alin. (2) pct. 1 lit. b), ale art. 5 alin. (2) pct. 2 lit. b) şi ale art. 5^2 din Ordonanţa de urgenţă a Guvernului nr. 67/2006 pri", detail := "Cites OUG nr. 67/2006, which the portal records as repealed in full (by OUG 74 17/06/2009).",
     evidence := .repealedAct "75183" RoLaw.catalog },
-  -- F1106
+  -- F1099
   { kind := .refToInactive, act := "88097", dstAct := "78077", site := "OUG nr. 148/2007 art. 4 alin. (3)", quote := "(3) Beneficiarii plăţilor efectuate în cadrul schemelor de plăţi directe pentru agricultură sunt persoanele fizice şi/sau juridice prevăzute la art. 6 alin. (1), art. 10 alin. (3) şi art. 11 alin. (3)", detail := "Cites OUG nr. 125/2006, which the portal records as repealed in full (by OUG 3 18/03/2015).",
     evidence := .repealedAct "78077" RoLaw.catalog },
-  -- F1107
+  -- F1100
   { kind := .refToInactive, act := "88097", dstAct := "75183", site := "OUG nr. 148/2007 art. 5 alin. (2)", quote := "(2) În cazul în care cheltuielile efectuate pe seama veniturilor obţinute din privatizare sunt considerate cheltuieli neeligibile a fi finanţate de către Comisia Europeană, aşa cum sunt definite la ar", detail := "Cites OUG nr. 67/2006, which the portal records as repealed in full (by OUG 74 17/06/2009).",
     evidence := .repealedAct "75183" RoLaw.catalog },
-  -- F1108
+  -- F1101
   { kind := .refToInactive, act := "19560", dstAct := "3924", site := "OUG nr. 149/1999 art. 2", quote := "În înțelesul prezentei ordonanțe de urgență, producători agricoli sunt: persoanele fizice proprietare de terenuri agricole, societățile agricole cu personalitate juridică și asociațiile familiale cons", detail := "Cites Legea nr. 16/1994, which the portal records as repealed in full (by LEGE 71 03/06/2011).",
     evidence := .repealedAct "3924" RoLaw.catalog },
-  -- F1109
+  -- F1102
   { kind := .refToInactive, act := "19560", dstAct := "16279", site := "OUG nr. 149/1999 art. 2", quote := "În înțelesul prezentei ordonanțe de urgență, producători agricoli sunt: persoanele fizice proprietare de terenuri agricole, societățile agricole cu personalitate juridică și asociațiile familiale cons", detail := "Cites Legea nr. 219/1998, which the portal records as repealed in full (by OUG 34 19/04/2006).",
     evidence := .repealedAct "16279" RoLaw.catalog },
-  -- F1110
+  -- F1103
   { kind := .refToInactive, act := "65868", dstAct := "20208", site := "OUG nr. 149/2005 art. 1", quote := "Desfăşurarea activităţii Consiliului Naţional pentru Studierea Arhivelor Securităţii se prelungeşte pentru o perioadă de 6 ani de la data expirării termenului prevăzut la art. 22 din Legea nr. 187/199", detail := "Cites Legea nr. 187/1999, which the portal records as repealed in full (by OUG 24 05/03/2008).",
-    evidence := .repealedAct "20208" RoLaw.catalog }
+    evidence := .repealedAct "20208" RoLaw.catalog },
+  -- F1104
+  { kind := .refToInactive, act := "65868", dstAct := "20208", site := "OUG nr. 149/2005 art. 2", quote := "În perioada desfăşurării activităţii, Consiliul Naţional pentru Studierea Arhivelor Securităţii îndeplineşte orice atribuţii date în competenţa sa prin Legea nr. 187/1999, precum şi prin orice alte le", detail := "Cites Legea nr. 187/1999, which the portal records as repealed in full (by OUG 24 05/03/2008).",
+    evidence := .repealedAct "20208" RoLaw.catalog },
+  -- F1105
+  { kind := .refToInactive, act := "51052", dstAct := "7875", site := "OUG nr. 15/2004 art. 1 alin. (3)", quote := "(3) Se aprobă scutirea de plată a majorărilor calculate în baza prevederilor art. 83 din Ordonanţa Guvernului nr. 11/1996 privind executarea creanţelor bugetare, aprobată şi modificată prin Legea nr. ", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
+    evidence := .repealedAct "7875" RoLaw.catalog },
+  -- F1106
+  { kind := .refToInactive, act := "51052", dstAct := "64225", site := "OUG nr. 15/2004 art. 5", quote := "Prin derogare de la prevederile Legii nr. 143/1999 privind ajutorul de stat, cu modificările şi completările ulterioare, Ministerul Economiei şi Comerţului este mandatat să notifice Consiliului Concur", detail := "Cites Legea nr. 143/1999, which the portal records as repealed in full (by OUG 117 21/12/2006).",
+    evidence := .repealedAct "64225" RoLaw.catalog },
+  -- F1107
+  { kind := .refToInactive, act := "19562", dstAct := "7875", site := "OUG nr. 151/1999 art. 4", quote := "Organele fiscale teritoriale în a căror rază societatea şi companiile naţionale menţionate la art. 1 îşi au sediul, precum şi sucursalele acestora stabilesc obligaţiile de plată către bugetul de stat,", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
+    evidence := .repealedAct "7875" RoLaw.catalog },
+  -- F1108
+  { kind := .refToInactive, act := "32355", dstAct := "4181", site := "OUG nr. 151/2001 art. 1", quote := "În baza prevederilor Legii nr. 52/1994 privind valorile mobiliare și bursele de valori, cu modificările și completările ulterioare, Comisia Naționala a Valorilor Mobiliare va lua unele măsuri de reorg", detail := "Cites Legea nr. 52/1994, which the portal records as repealed in full (by OUG 28 13/03/2002).",
+    evidence := .repealedAct "4181" RoLaw.catalog },
+  -- F1109
+  { kind := .refToInactive, act := "32355", dstAct := "7875", site := "OUG nr. 151/2001 art. 4 alin. (5)", quote := "În cazul nerambursarii sumelor acordate și a dobânzilor aferente, în condițiile și la termenul stabilit în prezenta ordonanță de urgență, Ministerul Finanțelor Publice va recupera sumele potrivit prev", detail := "Cites OG nr. 11/1996, which the portal records as repealed in full (by OG 61 29/08/2002).",
+    evidence := .repealedAct "7875" RoLaw.catalog },
+  -- F1110
+  { kind := .refToInactive, act := "39883", dstAct := "15249", site := "OUG nr. 153/2002 art. 3 alin. (2)", quote := "Salarizarea directorului general se face potrivit poziției nr. 5 din anexa nr. II/2 la Legea nr. 154/1998 privind sistemul de stabilire a salariilor de baza în sectorul bugetar și a indemnizațiilor pe", detail := "Cites Legea nr. 154/1998, which the portal records as repealed in full (by LEGE 330 05/11/2009).",
+    evidence := .repealedAct "15249" RoLaw.catalog }
 ]
 theorem faults_ok : faults.all Fault.ok = true := by decide +kernel
 theorem faults_proved : ∀ f ∈ faults, f.evidence.check = true ∧ f.evidence.matchesKind f.kind = true :=

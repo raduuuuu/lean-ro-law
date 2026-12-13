@@ -1,5 +1,5 @@
 {
- "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. The substantive findings were then checked against the text of the repealing or amending act as the portal reproduces it, with its Monitorul Oficial number and date (the Monitorul Oficial's own site could not be read automatically); each such note ends with what was read. That check lowered three findings to minor: the Fiscal Code redirects references to Legea nr. 571/2003, and the same kind of clause was added to the notes on OG nr. 92/2003 and Legea nr. 29/1990. Single review: no independent re-check, and no issue of the Monitorul Oficial itself was read. A second, independent reading was started: six reviewers (AI subagents) who could not see the first review each judged 40 of 240 findings (every substantive, lowered, not-an-error and false-positive finding, and a random sample of 62 minor or typo-level ones). They gave the same verdict and significance for 191 (80%) and the same verdict for 211 (88%). The 49 disagreements were settled by the first reviewer: 24 reviews changed (19 lowered from substantive to minor, 3 to false positive, 1 to not an error, 1 to confirmed), and each changed note says why; tools/second_reading.json keeps both readings. Of the rest, 23 turn on whether a spent one-off provision that cites the law of its day is 'not an error' or 'confirmed, minor'; that line is a convention and was left where the first review drew it. The other 1,481 findings were then read a second time by 38 more reviewers: same verdict and significance for 1,264 (85 percent). Settling the 217 disagreements changed 266 reviews. The largest group are findings in acts that the portal lists as in force although they were rejected by Parliament, struck down in full or repealed (false positives; where the portal's own record shows the rejection it was applied to every finding in the act, otherwise the note says it rests on the second reviewer's reading); next, provisions about rights or events under the old law, now 'not an error'. In this batch the second reviewer's verdict was taken as given unless the note says otherwise; the settled verdicts were not read a third time. After the second reading the corpus was cleaned: ordinances the portal's record shows as rejected by Parliament now count as ended, and twelve acts whose status on the portal is wrong are corrected in data/status_overrides.json. That removed 128 findings (all of them already marked false positive) and added 18 citations of the acts so removed; those 18 have one review and no second reading.",
+ "note": "One review per finding, by an AI assistant (Claude), December 2026. The pilot findings and the citations of provisions that do not exist were reviewed by reading the citing and the cited provision as parsed from the portal, with the portal's amendment notes. The citations of repealed provisions, the duplicates and the gaps were reviewed from a sheet with the citing sentence, the cited provision's state and its repeal note. The citations of acts repealed in full were reviewed in order of likely importance from the sentence around the citation (for a group of citations from one act to another, usually the first one); for each cited act the repealing act was searched for a clause that redirects references, and where one was found the note quotes it. Most notes on minor findings follow a template, and the split between 'substantive' and 'minor' was made from the citing sentence alone. The substantive findings were then checked against the text of the repealing or amending act as the portal reproduces it, with its Monitorul Oficial number and date (the Monitorul Oficial's own site could not be read automatically); each such note ends with what was read. That check lowered three findings to minor: the Fiscal Code redirects references to Legea nr. 571/2003, and the same kind of clause was added to the notes on OG nr. 92/2003 and Legea nr. 29/1990. Single review: no independent re-check, and no issue of the Monitorul Oficial itself was read. A second, independent reading was started: six reviewers (AI subagents) who could not see the first review each judged 40 of 240 findings (every substantive, lowered, not-an-error and false-positive finding, and a random sample of 62 minor or typo-level ones). They gave the same verdict and significance for 191 (80%) and the same verdict for 211 (88%). The 49 disagreements were settled by the first reviewer: 24 reviews changed (19 lowered from substantive to minor, 3 to false positive, 1 to not an error, 1 to confirmed), and each changed note says why; tools/second_reading.json keeps both readings. Of the rest, 23 turn on whether a spent one-off provision that cites the law of its day is 'not an error' or 'confirmed, minor'; that line is a convention and was left where the first review drew it. The other 1,481 findings were then read a second time by 38 more reviewers: same verdict and significance for 1,264 (85 percent). Settling the 217 disagreements changed 266 reviews. The largest group are findings in acts that the portal lists as in force although they were rejected by Parliament, struck down in full or repealed (false positives; where the portal's own record shows the rejection it was applied to every finding in the act, otherwise the note says it rests on the second reviewer's reading); next, provisions about rights or events under the old law, now 'not an error'. In this batch the second reviewer's verdict was taken as given unless the note says otherwise; the settled verdicts were not read a third time. After the second reading the corpus was cleaned: ordinances the portal's record shows as rejected by Parliament now count as ended, and twelve acts whose status on the portal is wrong are corrected in data/status_overrides.json. That removed 128 findings (all of them already marked false positive) and added 18 citations of the acts so removed; those 18 have one review and no second reading. A status check of all acts in force (13 December 2026) then moved 15 more acts out of force, refetched eight pages that held an old form of the text and re-typed five 1997 emergency ordinances; 6 findings dropped out and 18 new ones were reviewed once.",
  "reviews": {
   "666b0ee6a63b": {
    "verdict": "confirmed",
@@ -311,11 +311,6 @@
    "verdict": "confirmed",
    "significance": "minor",
    "note": "OUG 40/1999 as consolidated has no art. 33 (art. 32^1 is followed by art. 34); the portal itself marks the citation with a footnote."
-  },
-  "f7e991d40503": {
-   "verdict": "confirmed",
-   "significance": "minor",
-   "note": "Legea 7/1996 was republished and renumbered; its current text ends at art. 52, so art. 63 alin. (2) names nothing. Stale number after republication."
   },
   "942f8536b09c": {
    "verdict": "confirmed",
@@ -2227,11 +2222,6 @@
    "significance": "typo",
    "note": "The portal's consolidated text goes from art. 79 to art. 81 with no art. 80 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
   },
-  "b5d6c6018c6e": {
-   "verdict": "confirmed",
-   "significance": "typo",
-   "note": "The portal's consolidated text goes from art. 49 to art. 51 with no art. 50 and no note that explains it. Most likely an article that was repealed, or that only amended another act, and that the portal dropped. A gap in the consolidation, not shown to be a gap in the law; not checked against the Monitorul Oficial."
-  },
   "d2eb97bbdd36": {
    "verdict": "confirmed",
    "significance": "typo",
@@ -2840,16 +2830,6 @@
   "94503abaaab0": {
    "verdict": "confirmed",
    "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
-   "significance": "minor"
-  },
-  "5d767145e76b": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
-   "significance": "minor"
-  },
-  "122e5d5404cb": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
    "significance": "minor"
   },
   "4d1acede3b57": {
@@ -3806,14 +3786,6 @@
    "verdict": "not_an_error",
    "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
   },
-  "3f0757c2e628": {
-   "verdict": "not_an_error",
-   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
-  },
-  "e8ec0f3f4661": {
-   "verdict": "not_an_error",
-   "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
-  },
   "a8a0e5354707": {
    "verdict": "not_an_error",
    "note": "The act refers to the very act it replaces, to deal with rights or bodies that arose under it; a transitional reference."
@@ -4436,11 +4408,6 @@
   "e8da1986de24": {
    "verdict": "confirmed",
    "note": "Legea nr. 128/1997 was repealed in full by LEGE 1 05/01/2011. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
-   "significance": "minor"
-  },
-  "a203b4e82b38": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 46/2008 was repealed in full by COD SILVIC 20/12/2024. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
   "00221fbd3d7f": {
@@ -5536,10 +5503,6 @@
    "note": "OUG nr. 127/2003 was repealed in full by OUG 23 24/03/2010. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
    "significance": "minor"
   },
-  "279c131887fc": {
-   "verdict": "not_an_error",
-   "note": "Legea nr. 133/1996 was repealed in full by LEGE 243 20/12/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed (minor) to not an error. The text identifies the SIFs 'rezultate din transformarea Fondurilor Proprietății Private ... în conformitate cu Legea nr. 133/1996', i.e. entities created under the old law; Legea 243/2019 (which repeals it in its final article, no redirect) describes the SIFs the same way in art. 80. Historical identification, not a live reference."
-  },
   "a8fa9d1221ac": {
    "verdict": "confirmed",
    "note": "OG nr. 11/1996 was repealed in full by OG 61 29/08/2002. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader.",
@@ -5776,26 +5739,6 @@
    "verdict": "not_an_error",
    "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
   },
-  "4371820587ff": {
-   "verdict": "not_an_error",
-   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
-  },
-  "aa437055229a": {
-   "verdict": "not_an_error",
-   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
-  },
-  "f9e73dbaa99b": {
-   "verdict": "not_an_error",
-   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
-  },
-  "9795ae8101d2": {
-   "verdict": "not_an_error",
-   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
-  },
-  "b73a1fcaff1b": {
-   "verdict": "not_an_error",
-   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
-  },
   "073ca373f52f": {
    "verdict": "not_an_error",
    "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
@@ -5988,11 +5931,6 @@
   "57f29dfba295": {
    "verdict": "confirmed",
    "note": "Legea nr. 42/1990 was repealed in full by LEGE 341 12/07/2004. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
-   "significance": "minor"
-  },
-  "6c56bf2c50c8": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 137/1995 was repealed in full by OUG 195 22/12/2005. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
   "f195f59ca360": {
@@ -6240,11 +6178,6 @@
   "382032d14939": {
    "verdict": "confirmed",
    "note": "Legea nr. 142/1998 was repealed in full by LEGE 165 10/07/2018. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
-   "significance": "minor"
-  },
-  "dcf31d4228db": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 83/1993 was repealed in full by LEGE 193 17/11/1997. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
    "significance": "minor"
   },
   "4ef1bb8b2f05": {
@@ -7512,11 +7445,6 @@
    "note": "Legea nr. 143/1999 was repealed in full by OUG 117 21/12/2006. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
    "significance": "minor"
   },
-  "27ab5fa721a9": {
-   "verdict": "confirmed",
-   "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
-   "significance": "minor"
-  },
   "8e048fc108a5": {
    "verdict": "confirmed",
    "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
@@ -7855,6 +7783,137 @@
   "7ce4ff8242cf": {
    "verdict": "confirmed",
    "note": "A rule for the year 2000 that names the annexes of OUG nr. 58/2000, an ordinance Parliament later rejected (Legea nr. 17/2002); spent. Found after the corpus was cleaned; one review.",
+   "significance": "minor"
+  },
+  "d1063d1e366d": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
+  },
+  "967dbd767d7d": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
+  },
+  "daca87b3277e": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 16/1994 was repealed in full by LEGE 71 03/06/2011. Legea nr. 71/2011 art. 2 says that references to provisions repealed by it count as references to the Civil Code. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "56879c52dfc6": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
+  },
+  "61be49ae86fb": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 32/1968 was repealed in full by OG 2 12/07/2001. OG nr. 2/2001 art. 48 says that references to Legea nr. 32/1968 count as references to the corresponding provisions of that ordinance. A stale reference that the law itself redirects.",
+   "significance": "minor"
+  },
+  "868e1d1d9222": {
+   "verdict": "not_an_error",
+   "note": "Legea nr. 133/1996 was repealed in full by LEGE 243 20/12/2019. The citing provision still points to it (for a definition, a procedure or a rule to apply). A stale reference; which rules of the replacing act now apply is left to the reader. Second reading: changed from confirmed (minor) to not an error. The text identifies the SIFs 'rezultate din transformarea Fondurilor Proprietății Private ... în conformitate cu Legea nr. 133/1996', i.e. entities created under the old law; Legea 243/2019 (which repeals it in its final article, no redirect) describes the SIFs the same way in art. 80. Historical identification, not a live reference."
+  },
+  "597a5ca5b0e3": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
+  },
+  "c49cd2369731": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 72/1996 was repealed in full by LEGE 500 11/07/2002. The citing provision is a derogation or a time-limited measure of its day; the stale reference has little effect today.",
+   "significance": "minor"
+  },
+  "1da0bde3f54b": {
+   "verdict": "confirmed",
+   "note": "Legea nr. 83/1993 was repealed in full by LEGE 193 17/11/1997. An older act that still names the law of its day (for a procedure, a benefit or a definition); many such acts are spent in practice. A stale reference.",
+   "significance": "minor"
+  },
+  "6059d11918d7": {
+   "verdict": "not_an_error",
+   "note": "The provision deals with rights, bodies or judgments that arose under the old law; the reference to the repealed act is historical and deliberate."
+  },
+  "49ea628c6ed3": {
+   "verdict": "confirmed",
+   "note": "Legea 1/2004 still sends to OG 92/2003, repealed by the 2015 Fiscal Procedure Code; art. 346 alin. (2) of that code redirects such references, so the rule still works. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "15f086d9d382": {
+   "verdict": "confirmed",
+   "note": "The newest consolidated form of Legea 1/2004 on the portal goes from article 5 to article 7 with no article 6 and no note saying what happened to it; a defect of the portal's consolidation as far as the page shows. Found in the status check of all acts in force; one review.",
+   "significance": "typo"
+  },
+  "e19c1076d340": {
+   "verdict": "not_an_error",
+   "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Legea 35/1991 appears only inside the title of Legea 71/1994. Found in the status check of all acts in force; one review."
+  },
+  "1f48e36e6543": {
+   "verdict": "not_an_error",
+   "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force; one review."
+  },
+  "564955c59b3f": {
+   "verdict": "not_an_error",
+   "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force; one review."
+  },
+  "d712f735f7d0": {
+   "verdict": "confirmed",
+   "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "057831b4318c": {
+   "verdict": "confirmed",
+   "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "fc6d48274b5e": {
+   "verdict": "confirmed",
+   "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "a04567a3e275": {
+   "verdict": "confirmed",
+   "note": "Art. 5 alin. (5) of Legea 56/2010 sets a payment term counted from the receipt of the resources 'prevăzute la alin. (1)', and alin. (1) is repealed in the newest consolidated form (since 12 January 2025). Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "3be65622ffd5": {
+   "verdict": "confirmed",
+   "note": "Art. 8 alin. (1) lit. a) of Legea 56/2010 still fines the breach of art. 5 alin. (1), repealed since 12 January 2025; the branch for art. 6 still works, so one branch of the contravention is dead. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "c7e514eecbcf": {
+   "verdict": "confirmed",
+   "note": "The mining law defines 'mediu' by the 1995 environment law, repealed by OUG 195/2005; stale reference with clear intent. Same finding as before the page was replaced with the newest consolidated form. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "74091a42cd63": {
+   "verdict": "confirmed",
+   "note": "OUG 43/2002 art. 11 alin. (2) gives specialists the rights of art. 26 of OUG 177/2002, repealed by OUG 27/2006; stale reference, the intent is clear. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "655e92451387": {
+   "verdict": "confirmed",
+   "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "b1a3c1241064": {
+   "verdict": "confirmed",
+   "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "7f947973eaff": {
+   "verdict": "confirmed",
+   "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "65c0bcabf9c0": {
+   "verdict": "confirmed",
+   "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "de4e9c95591d": {
+   "verdict": "confirmed",
+   "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+   "significance": "minor"
+  },
+  "8d4279a1cf01": {
+   "verdict": "confirmed",
+   "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
    "significance": "minor"
   }
  }

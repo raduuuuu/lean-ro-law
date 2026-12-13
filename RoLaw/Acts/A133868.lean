@@ -1,7 +1,7 @@
 import RoLaw.Kernel.Basic
 import RoLaw.Kernel.Index
 
-/-! LEGE nr. 56 din 19 martie 2010 (*actualizată*) -/
+/-! LEGEA nr. 56 din 19 martie 2010 (*republicată*) privind accesibilizarea fondului forestier național*) -/
 
 namespace RoLaw.Acts.A133868
 
@@ -9,7 +9,7 @@ def a_1 : Art :=
   { id := "133868 art. 1", act := "133868", num := "1", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .inForce), ("(2)", .inForce)] }
 
 def a_2 : Art :=
-  { id := "133868 art. 2", act := "133868", num := "2", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
+  { id := "133868 art. 2", act := "133868", num := "2", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .repealed)] }
 
 def a_3 : Art :=
   { id := "133868 art. 3", act := "133868", num := "3", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce)] }
@@ -18,7 +18,7 @@ def a_4 : Art :=
   { id := "133868 art. 4", act := "133868", num := "4", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce)] }
 
 def a_5 : Art :=
-  { id := "133868 art. 5", act := "133868", num := "5", status := .inForce, parsedSubs := true, subs := [("(1)", .inForce), ("(1)/a)", .inForce), ("(1)/b)", .inForce), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(6)", .inForce)] }
+  { id := "133868 art. 5", act := "133868", num := "5", status := .inForce, parsedSubs := true, subs := [("(1)", .repealed), ("(2)", .inForce), ("(3)", .inForce), ("(4)", .inForce), ("(5)", .inForce), ("(6)", .inForce)] }
 
 def a_6 : Art :=
   { id := "133868 art. 6", act := "133868", num := "6", status := .inForce, parsedSubs := true, subs := [("a)", .inForce), ("b)", .inForce), ("c)", .inForce), ("d)", .inForce)] }

@@ -743,7 +743,6 @@
   "year": "2009"
  },
  "10822": {
-  "alias_of": "10823",
   "articles": 5,
   "carries": null,
   "form": "10822",
@@ -766,7 +765,6 @@
   "year": "1997"
  },
  "10840": {
-  "alias_of": "10845",
   "articles": 1,
   "carries": null,
   "form": "10840",
@@ -784,12 +782,11 @@
   "nr": "5",
   "repealed_by": null,
   "status": "inForce",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URGENTA nr. 5 din 1 martie 1997",
   "year": "1997"
  },
  "10860": {
-  "alias_of": "10864",
   "articles": 0,
   "carries": null,
   "form": "10860",
@@ -802,7 +799,6 @@
   "year": "1997"
  },
  "10861": {
-  "alias_of": "10864",
   "articles": 3,
   "carries": null,
   "form": "10861",
@@ -820,7 +816,7 @@
   "nr": "6",
   "repealed_by": null,
   "status": "inForce",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URGENTA nr. 6 din 5 martie 1997",
   "year": "1997"
  },
@@ -1035,7 +1031,7 @@
   "nr": "12",
   "repealed_by": null,
   "status": "inForce",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URGENTA nr. 12 din 23 aprilie 1997",
   "year": "1997"
  },
@@ -1183,14 +1179,13 @@
   "year": "1997"
  },
  "11053": {
-  "alias_of": "11050",
   "articles": 1,
   "carries": null,
   "form": "11053",
   "nr": "19",
   "repealed_by": null,
   "status": "inForce",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URGENTA nr. 19 din 19 mai 1997",
   "year": "1997"
  },
@@ -1229,19 +1224,17 @@
   "year": "1997"
  },
  "11075": {
-  "alias_of": "11073",
   "articles": 6,
   "carries": null,
   "form": "192687",
   "nr": "21",
   "repealed_by": null,
   "status": "inForce",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANȚA URGENȚĂ nr. 21 din 20 mai 1997 privind restituirea unor bunuri imobile care au aparținut comunităților evreiești din România",
   "year": "1997"
  },
  "11085": {
-  "alias_of": "11086",
   "articles": 0,
   "carries": null,
   "form": "11085",
@@ -2544,8 +2537,8 @@
   "carries": null,
   "form": "116926",
   "nr": "5",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "LEGE 2 16/02/1968 (replaced)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 5 din 7 septembrie 1950",
   "year": "1950"
@@ -2590,8 +2583,8 @@
   "carries": null,
   "form": "117305",
   "nr": "42",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 708 06/10/2020 (struck down)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 42 din 18 martie 2010 privind darea în administrarea autorităților administrației publice locale a unor bunuri aflate în domeniul public al statului",
   "year": "2010"
@@ -4793,12 +4786,12 @@
  "133868": {
   "articles": 13,
   "carries": null,
-  "form": "133868",
+  "form": "293250",
   "nr": "56",
   "repealed_by": null,
   "status": "inForce",
   "tip": "LEGE",
-  "title": "LEGE nr. 56 din 19 martie 2010 (*actualizată*)",
+  "title": "LEGEA nr. 56 din 19 martie 2010 (*republicată*) privind accesibilizarea fondului forestier național*)",
   "year": "2010"
  },
  "133913": {
@@ -5650,8 +5643,8 @@
   "carries": null,
   "form": "14106",
   "nr": "26",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "HG 85 23/01/2003 (ceased to apply)",
+  "status": "repealed",
   "tip": "OG",
   "title": "ORDONANTA nr. 26 din 30 ianuarie 1998",
   "year": "1998"
@@ -6421,8 +6414,8 @@
   "carries": null,
   "form": "161593",
   "nr": "10",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 528 12/12/2013 (ceased to apply)",
+  "status": "repealed",
   "tip": "OUG",
   "title": "ORDONANŢĂ DE URGENŢĂ nr. 10 din 27 februarie 2013 (*actualizată*)",
   "year": "2013"
@@ -6615,7 +6608,7 @@
   "nr": "10",
   "repealed_by": "LEGE 638 07/12/2002 (rejection law)",
   "status": "repealed",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URG. nr. 10 din 13 mai 1998",
   "year": "1998"
  },
@@ -7035,8 +7028,8 @@
   "carries": null,
   "form": "1492",
   "nr": "35",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "OUG 31 16/06/1997 (ceased to apply)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE Nr. 35 din 3 aprilie 1991 *** Republicată",
   "year": "1991"
@@ -11900,14 +11893,13 @@
   "year": "2016"
  },
  "17953": {
-  "alias_of": "19057",
   "articles": 5,
   "carries": null,
   "form": "17953",
   "nr": "49",
   "repealed_by": "LEGE 136 21/07/2000 (rejection law)",
   "status": "repealed",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URG. nr. 49 din 22 aprilie 1999",
   "year": "1999"
  },
@@ -12019,7 +12011,7 @@
   "nr": "56",
   "repealed_by": "LEGE 114 14/03/2002 (rejection law)",
   "status": "repealed",
-  "tip": "OG",
+  "tip": "OUG",
   "title": "ORDONANTA URG. nr. 56 din 29 aprilie 1999",
   "year": "1999"
  },
@@ -14549,8 +14541,8 @@
   "carries": null,
   "form": "19577",
   "nr": "31",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "LEGE 10 1973",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 31 din 19 decembrie 1969",
   "year": "1969"
@@ -17084,7 +17076,7 @@
   "form": "2098",
   "nr": "4",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "OG",
   "title": "ORDONANTA nr. 4 din 27 iulie 1992",
   "year": "1992"
@@ -19282,7 +19274,7 @@
  "223645": {
   "articles": 7,
   "carries": null,
-  "form": "223645",
+  "form": "225658",
   "nr": "19",
   "repealed_by": null,
   "status": "inForce",
@@ -19338,7 +19330,7 @@
  "224181": {
   "articles": 3,
   "carries": null,
-  "form": "224181",
+  "form": "229405",
   "nr": "33",
   "repealed_by": null,
   "status": "inForce",
@@ -20680,7 +20672,7 @@
   "form": "22934",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -28017,8 +28009,8 @@
   "carries": null,
   "form": "278110",
   "nr": "11",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 402 19/09/2024 (ceased to apply)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 11 din 8 ianuarie 2024 privind statutul grefierilor și al altor categorii de personal care ocupă funcții de specialitate în cadrul instanțelor judecăto",
   "year": "2024"
@@ -28766,8 +28758,8 @@
   "carries": null,
   "form": "284051",
   "nr": "62",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 876 16/07/2026 (ceased to apply)",
+  "status": "repealed",
   "tip": "OUG",
   "title": "ORDONANȚĂ DE URGENȚĂ nr. 62 din 13 iunie 2024 privind unele măsuri pentru soluționarea proceselor privind salarizarea personalului plătit din fonduri publice, p",
   "year": "2024"
@@ -29596,7 +29588,7 @@
   "form": "149438",
   "nr": "88",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "OUG",
   "title": "ORDONANŢĂ DE URGENŢĂ nr. 88 din 14 iunie 2001 (*actualizată*)",
   "year": "2001"
@@ -32881,25 +32873,25 @@
   "year": "1993"
  },
  "31690": {
-  "articles": 34,
+  "articles": 43,
   "carries": null,
-  "form": "31690",
+  "form": "293394",
   "nr": "43",
   "repealed_by": null,
-  "status": "unknown",
+  "status": "inForce",
   "tip": "OUG",
-  "title": "ORDONANŢA DE URGENŢĂ nr. 43 din 4 aprilie 2002 (*actualizata*)",
+  "title": "ORDONANȚĂ DE URGENȚĂ nr. 43 din 4 aprilie 2002 privind Direcția Națională Anticorupție*)",
   "year": "2002"
  },
  "31706": {
-  "articles": 21,
+  "articles": 22,
   "carries": null,
-  "form": "31706",
+  "form": "152027",
   "nr": "100",
   "repealed_by": null,
   "status": "inForce",
   "tip": "OUG",
-  "title": "ORDONANŢĂ DE URGENŢĂ nr. 100 din 14 iulie 2005 (*actualizată*)",
+  "title": "ORDONANȚĂ DE URGENȚĂ nr. 100 din 14 iulie 2005 privind asigurarea respectării drepturilor de proprietate industrială",
   "year": "2005"
  },
  "31711": {
@@ -32936,14 +32928,14 @@
   "year": "2005"
  },
  "31796": {
-  "articles": 68,
+  "articles": 79,
   "carries": null,
-  "form": "31796",
+  "form": "309396",
   "nr": "85",
   "repealed_by": null,
   "status": "inForce",
   "tip": "LEGE",
-  "title": "LEGEA MINELOR nr. 85 din 18 martie 2003 (*actualizată*)",
+  "title": "LEGEA MINELOR nr. 85 din 18 martie 2003",
   "year": "2003"
  },
  "3180": {
@@ -34268,7 +34260,7 @@
   "form": "34206",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -34279,7 +34271,7 @@
   "form": "34207",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -34290,7 +34282,7 @@
   "form": "34208",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -34481,7 +34473,7 @@
   "form": "34520",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -34773,9 +34765,9 @@
   "year": "1974"
  },
  "35110": {
-  "articles": 15,
+  "articles": 17,
   "carries": null,
-  "form": "35110",
+  "form": "158003",
   "nr": "1",
   "repealed_by": null,
   "status": "inForce",
@@ -38741,8 +38733,8 @@
   "carries": null,
   "form": "4285",
   "nr": "71",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "OUG 42 28/03/2002 (ceased to apply)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE Nr. 71 din 16 iulie 1994",
   "year": "1994"
@@ -39816,7 +39808,7 @@
   "form": "46",
   "nr": "",
   "repealed_by": null,
-  "status": "inForce",
+  "status": "unknown",
   "tip": "",
   "title": "",
   "year": ""
@@ -40546,8 +40538,8 @@
   "carries": null,
   "form": "209226",
   "nr": "449",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "OUG 140 28/12/2021",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 449 din 12 noiembrie 2003 (**republicată**) privind vânzarea produselor și garanțiile asociate acestora**)",
   "year": "2003"
@@ -45177,8 +45169,8 @@
   "carries": null,
   "form": "72972",
   "nr": "110",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 871 09/10/2007 (struck down)",
+  "status": "repealed",
   "tip": "OUG",
   "title": "ORDONANŢA DE URGENŢĂ nr. 110 din 14 iulie 2005 (*actualizata*)",
   "year": "2005"
@@ -46918,8 +46910,8 @@
   "carries": null,
   "form": "72745",
   "nr": "43",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 544 28/06/2006 (ceased to apply)",
+  "status": "repealed",
   "tip": "OUG",
   "title": "ORDONANŢA DE URGENŢĂ nr. 43 din 14 iunie 2006",
   "year": "2006"
@@ -48347,8 +48339,8 @@
   "carries": null,
   "form": "78722",
   "nr": "16",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 1150 06/11/2008 (ceased to apply)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 16 din 9 ianuarie 2007",
   "year": "2007"
@@ -49081,14 +49073,14 @@
   "year": "1996"
  },
  "81172": {
-  "articles": 24,
+  "articles": 35,
   "carries": null,
-  "form": "81172",
+  "form": "202917",
   "nr": "102",
   "repealed_by": null,
-  "status": "unknown",
+  "status": "inForce",
   "tip": "LEGE",
-  "title": "LEGE nr. 102 din 3 mai 2005 (*actualizata*)",
+  "title": "LEGE nr. 102 din 3 mai 2005 privind înființarea, organizarea și functionarea Autorității Naționale de Supraveghere a Prelucrarii Datelor cu Caracter Personal",
   "year": "2005"
  },
  "812": {
@@ -51670,8 +51662,8 @@
   "carries": null,
   "form": "97145",
   "nr": "101",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "OUG 48 25/05/2011 (ceased to apply)",
+  "status": "repealed",
   "tip": "OUG",
   "title": "ORDONANŢĂ DE URGENŢĂ nr. 101 din 3 septembrie 2008",
   "year": "2008"
@@ -51881,8 +51873,8 @@
   "carries": null,
   "form": "98646",
   "nr": "216",
-  "repealed_by": null,
-  "status": "inForce",
+  "repealed_by": "DECIZIE 574 16/10/2014 (struck down)",
+  "status": "repealed",
   "tip": "LEGE",
   "title": "LEGE nr. 216 din 24 octombrie 2008",
   "year": "2008"
