@@ -1,7 +1,7 @@
 {
- "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer. Readings marked 'dropped' belong to findings that no longer exist: their citing act was removed from the corpus afterwards because it is not in force. After the status check of 13 December 2026, 10 readings follow their finding to a new key (five 1997 emergency ordinances had been filed as ordinary ordinances) and 6 more are marked 'dropped'.",
- "agree_exact": 1455,
- "n": 1721,
+ "note": "Second, independent reading of all 1,721 findings (December 2026) by AI subagents that could not see the first review: 240 findings in a first batch (six reviewers), 1,481 in a second (38 reviewers, with a brief that spelled out the line between 'not an error' and 'confirmed, minor'). 'first' is the first review as it stood before each batch, 'second' the independent verdict, 'final' the verdict after the disagreements were settled by the first reviewer. Readings marked 'dropped' belong to findings that no longer exist: their citing act was removed from the corpus afterwards because it is not in force. After the status check of 13 December 2026, 10 readings follow their finding to a new key (five 1997 emergency ordinances had been filed as ordinary ordinances) and 6 more are marked 'dropped'. A third batch (13 December 2026, one reviewer) read the 36 findings that appeared after the corpus was cleaned and after the status check: 34 exact agreements, 2 reviews changed.",
+ "agree_exact": 1489,
+ "n": 1757,
  "readings": [
   {
    "key": "c5a903ba3e85",
@@ -31114,6 +31114,654 @@
     "significance": ""
    },
    "dropped": true
+  },
+  {
+   "key": "655e92451387",
+   "site": "OUG nr. 51/1997 art. 7 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 22/1997 was repealed in full by OUG 98/1999 (annex 1, list A pct. 4); I searched the whole OUG 98/1999 text and found no clause redirecting references. Art. 7(3) of OUG 51/1997 extends a right to staff laid off under OUG 9/1997 and OG 22/1997, a 1997 restructuring measure that is now spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b1a3c1241064",
+   "site": "OUG nr. 60/1997 art. 2 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OG 22/1997 was repealed in full by OUG 98/1999 (annex 1, list A pct. 4); I searched the whole OUG 98/1999 text and found no clause redirecting references. Art. 2(1) of OUG 60/1997 lets dismissals under art. 1(3) of OG 22/1997 continue down to a staff ceiling, a time-limited measure applying the then-current law, now spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3be65622ffd5",
+   "site": "Legea nr. 56/2010 art. 8 alin. (1) lit. a)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Art. 5(1) of Legea 56/2010 was repealed by art. 167 lit. d) of the 2024 Codul silvic (doc 293218), which contains no redirect clause; the contravention in art. 8(1) a) still names it, but its other branch (breach of art. 6, in force) still works, so only one branch of the sanction is dead."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "a04567a3e275",
+   "site": "Legea nr. 56/2010 art. 5 alin. (5)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "substantive",
+    "confidence": "medium",
+    "reason": "Art. 5(5) sets the 15-day deadline for feeding the fund from the collection of 'the resources in alin. (1)', which was repealed by art. 167 lit. d) of the 2024 Codul silvic with no redirect (the code lists the fund's sources itself and sets a different feeding moment); the contravention in art. 8(1) b) rests on this deadline, which no longer has a defined starting point."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "substantive"
+   }
+  },
+  {
+   "key": "e19c1076d340",
+   "site": "Legea nr. 36/2008 art. 8 alin. (2) lit. d)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 35/1991 appears only inside the title of Legea 71/1994 ('facilități suplimentare față de Legea nr. 35/1991'); the provision cites Legea 71/1994, not Legea 35/1991."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "1cbdd019e514",
+   "site": "Legea nr. 21/1996 art. 38 alin. (1^1)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text is the portal's own consolidation note ('Eliminat ... ca urmare a încetării efectelor juridice ale OUG 39/2017, conform Deciziei 239/2020'), parsed as if it were the provision; the law itself no longer cites OUG 39/2017 here."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "4c045feb3958",
+   "site": "Legea nr. 21/1996 art. 54^1",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text is the portal's own consolidation note ('Eliminat ... ca urmare a încetării efectelor juridice ale OUG 39/2017, conform Deciziei 239/2020'), parsed as if it were the provision; the law itself no longer cites OUG 39/2017 here."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c3b16c13db88",
+   "site": "Legea nr. 21/1996 art. 38 alin. (1^2)",
+   "first": {
+    "verdict": "false_positive",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "false_positive",
+    "significance": "",
+    "confidence": "high",
+    "reason": "The text is the portal's own consolidation note ('Eliminat ... ca urmare a încetării efectelor juridice ale OUG 39/2017, conform Deciziei 239/2020'), parsed as if it were the provision; the law itself no longer cites OUG 39/2017 here."
+   },
+   "final": {
+    "verdict": "false_positive",
+    "significance": ""
+   }
+  },
+  {
+   "key": "c7e514eecbcf",
+   "site": "Legea nr. 85/2003 art. 3 pct. 18.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 137/1995 was repealed by art. 105 lit. a) of OUG 195/2005; I searched the whole OUG 195/2005 text and found no redirect clause. The mining law's definition of 'mediu' still points to the old law, but the intent (the environment law in force) is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7ce4ff8242cf",
+   "site": "OUG nr. 98/1999 art. 42 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OUG 58/2000 was rejected by Legea 17/2002; art. 42(2) of OUG 98/1999 (as amended by Legea 312/2001, before the rejection) restricts compensation 'în cursul anului 2000' for entities in that ordinance's annexes, a one-year measure that is spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "65c0bcabf9c0",
+   "site": "OUG nr. 93/2024 art. 1 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Decizia CCR 402/2024 (doc 293456) found Legea 11/2024 unconstitutional 'în ansamblul său', so the cited act did end as a whole; OUG 93/2024 is still shown in force and has no redirect. Art. 1(2) is a temporary salary measure for 2024 built on that law and is now spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7f947973eaff",
+   "site": "OUG nr. 93/2024 art. 1 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Decizia CCR 402/2024 (doc 293456) found Legea 11/2024 unconstitutional 'în ansamblul său', so the cited act did end as a whole; OUG 93/2024 is still shown in force and has no redirect. Art. 1(1) is a temporary measure 'în anul 2024' keeping the pay of staff reclassified under that law, now spent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "8d4279a1cf01",
+   "site": "OUG nr. 93/2024 art. 3 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Decizia CCR 402/2024 (doc 293456) found Legea 11/2024 unconstitutional 'în ansamblul său', so the cited act did end as a whole; OUG 93/2024 is still shown in force and has no redirect. Art. 3(2) is a transitional rule until regulations under art. 261 of that law enter into force, which can no longer happen."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "de4e9c95591d",
+   "site": "OUG nr. 93/2024 art. 3 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Decizia CCR 402/2024 (doc 293456) found Legea 11/2024 unconstitutional 'în ansamblul său', so the cited act did end as a whole; OUG 93/2024 is still shown in force and has no redirect. Art. 3(1) is a transitional rule keeping the old secondary acts until those under Legea 11/2024 are adopted; it is a leftover with clear intent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "15f086d9d382",
+   "site": "Legea nr. 1/2004 art. 7",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "typo"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "typo",
+    "confidence": "high",
+    "reason": "The portal page of Legea 1/2004 goes from Articolul 5 to Articolul 7 in both the contents and the body with no note; the ops record shows art. 6 'ABROGAT DE OUG 89/2007', so the consolidation dropped a repealed article without marking it."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "typo"
+   }
+  },
+  {
+   "key": "74091a42cd63",
+   "site": "OUG nr. 43/2002 art. 11 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "OUG 177/2002 was repealed by art. 41 lit. a) of OUG 27/2006; I searched the whole OUG 27/2006 text and found no redirect clause. Art. 11(2) of OUG 43/2002 still grants DNA specialists the rights in art. 26 of the repealed ordinance; it is a stale reference to a benefit, not a sanction, and the intent is clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "1f48e36e6543",
+   "site": "Legea nr. 36/2008 art. 8 alin. (2) lit. d)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 36/2008 sets the indemnities for the Automobile Craiova privatisation; it refers to Legea 71/1994 only to describe past breaches and tax facilities granted to Daewoo România under that law while it applied (OUG 42/2002 merely ended the facilities in progress, no redirect needed). Lit. d) covers losses from possible past breaches of that law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "564955c59b3f",
+   "site": "Legea nr. 36/2008 art. 8 alin. (2) lit. j)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "high",
+    "reason": "Legea 36/2008 sets the indemnities for the Automobile Craiova privatisation; it refers to Legea 71/1994 only to describe past breaches and tax facilities granted to Daewoo România under that law while it applied (OUG 42/2002 merely ended the facilities in progress, no redirect needed). Lit. j) covers pending proceedings on recovering facilities granted under that law."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "fc6d48274b5e",
+   "site": "OUG nr. 50/2010 art. 64",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 449/2003 was repealed from 1 January 2022 by art. 20(2) of OUG 140/2021, and art. 20(3) redirects: 'Trimiterile din actele normative în vigoare la Legea nr. 449/2003 ... se consideră a fi făcute la dispozițiile corespunzătoare din prezenta ordonanță de urgență'. Art. 64 of OUG 50/2010 is therefore a stale but redirected reference."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "057831b4318c",
+   "site": "OUG nr. 34/2014 art. 2 pct. 14.",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 449/2003 was repealed from 1 January 2022 by art. 20(2) of OUG 140/2021, and art. 20(3) redirects: 'Trimiterile din actele normative în vigoare la Legea nr. 449/2003 ... se consideră a fi făcute la dispozițiile corespunzătoare din prezenta ordonanță de urgență'. The definition in art. 2 pct. 14 of OUG 34/2014 still names art. 5-14 of the old law; stale but redirected."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d712f735f7d0",
+   "site": "Legea nr. 363/2007 art. 6 alin. (1) lit. g)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 449/2003 was repealed from 1 January 2022 by art. 20(2) of OUG 140/2021, and art. 20(3) redirects: 'Trimiterile din actele normative în vigoare la Legea nr. 449/2003 ... se consideră a fi făcute la dispozițiile corespunzătoare din prezenta ordonanță de urgență'. Art. 6(1) g) of Legea 363/2007 is a stale but redirected reference."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "88a15415bb6c",
+   "site": "OUG nr. 5/2010 art. 12 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 12(3) of OUG 5/2010 defines a staff category as assimilated to magistrates 'în condițiile Legii nr. 303/2004'; stale, intent clear since the new statute keeps the category."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "ad823f44707e",
+   "site": "Legea nr. 252/2013 art. 18 alin. (7)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 18(7) of Legea 252/2013 names staff assimilated to judges and prosecutors 'potrivit Legii nr. 303/2004'; stale reference with clear intent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "b03d5cbc0503",
+   "site": "Legea nr. 252/2013 art. 23 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 23(1) of Legea 252/2013 names staff assimilated to judges and prosecutors 'potrivit Legii nr. 303/2004'; stale reference with clear intent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "ce2840510144",
+   "site": "Legea nr. 252/2013 art. 18 alin. (8)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 18(8) of Legea 252/2013 names staff assimilated to judges and prosecutors 'potrivit Legii nr. 303/2004'; stale reference with clear intent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "fb1f691afc4b",
+   "site": "Legea nr. 252/2013 art. 27 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 27(3) of Legea 252/2013 names staff assimilated to judges and prosecutors 'potrivit Legii nr. 303/2004'; stale reference with clear intent."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "04255f8a19f8",
+   "site": "Legea nr. 567/2004 art. 71 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 71(1) of Legea 567/2004 refers to the 'Meritul judiciar' diploma provided by the old law; stale, intent clear. (Legea 567/2004 is shown in force; Legea 11/2024, which would have repealed it, was struck down as a whole.)"
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "7a56f2eef566",
+   "site": "Legea nr. 567/2004 art. 40 alin. (2)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "medium",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 40(2) of Legea 567/2004 applies art. 34 of the old law by analogy; a stale cross-reference to a repealed article, not a sanction."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "343cd8c89e5c",
+   "site": "OUG nr. 148/2005 art. 26^1",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 26^1 of OUG 148/2005 concerns persons who benefited until 31 December 2005 from the rights in art. 79(4) of Legea 303/2004: a rule about rights that arose under the old law, so naming it is deliberate. (No redirect clause in Legea 303/2022.)"
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "743c7cfe848b",
+   "site": "OUG nr. 67/2007 art. 9",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "Art. 9 of OUG 67/2007 lists acts, including Legea 303/2004, whose provisions contrary to equal treatment 'vor fi modificate până în data de 30 septembrie 2007 ... în caz contrar ... devenind inaplicabile': a clause acting on the named acts as they stood, with a deadline long past. (No redirect clause in Legea 303/2022.)"
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "8eb90e11ce86",
+   "site": "OUG nr. 123/2007 art. 2 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 2(1) of OUG 123/2007 defines the liaison magistrate by reference to art. 87(1) of the old law; stale, intent clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "960e08ba8615",
+   "site": "OUG nr. 123/2007 art. 5 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 5(3) of OUG 123/2007 disapplies art. 58 of the old law for liaison magistrates; a derogation from a repealed article, stale."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "d49437435ee7",
+   "site": "OUG nr. 123/2007 art. 25 alin. (1)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 25(1) of OUG 123/2007 refers to legal specialists within the meaning of art. 87(1) of the old law; stale, intent clear."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "daab49a978f1",
+   "site": "OUG nr. 123/2007 art. 8 alin. (3)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "Legea 303/2004 was repealed by Legea 303/2022 (final provisions, alin. (5) lit. a)); I searched the whole text of Legea 303/2022 and found no clause redirecting references to the old law. Art. 8(3) of OUG 123/2007 disapplies art. 58 of the old law for the national member at Eurojust; a derogation from a repealed article, stale."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
+  },
+  {
+   "key": "3a86854ac293",
+   "site": "OUG nr. 13/2009 art. 1 alin. (1)",
+   "first": {
+    "verdict": "not_an_error",
+    "significance": ""
+   },
+   "second": {
+    "verdict": "not_an_error",
+    "significance": "",
+    "confidence": "medium",
+    "reason": "OUG 101/2006 was rejected by Legea 308/2008; OUG 13/2009, adopted after that rejection, orders the return of sums that had been handed over to AVAS 'în conformitate cu' the rejected ordinance, a deliberate description of a past transfer in a one-off measure."
+   },
+   "final": {
+    "verdict": "not_an_error",
+    "significance": ""
+   }
+  },
+  {
+   "key": "49ea628c6ed3",
+   "site": "Legea nr. 1/2004 art. 3 lit. v)",
+   "first": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   },
+   "second": {
+    "verdict": "confirmed",
+    "significance": "minor",
+    "confidence": "high",
+    "reason": "OG 92/2003 was repealed by art. 354 lit. a) of the 2015 Codul de procedură fiscală (doc 170007), whose art. 346(2) redirects: 'Trimiterile făcute prin alte acte normative la Ordonanța Guvernului nr. 92/2003 ... se consideră a fi făcute la prezentul cod'. Art. 3 lit. v) of Legea 1/2004 is stale but redirected."
+   },
+   "final": {
+    "verdict": "confirmed",
+    "significance": "minor"
+   }
   }
  ]
 }

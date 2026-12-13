@@ -6,8 +6,8 @@
  "findings": 1623,
  "by_verdict": {
   "confirmed": 1370,
-  "not_an_error": 194,
-  "false_positive": 59
+  "not_an_error": 193,
+  "false_positive": 60
  },
  "by_kind": {
   "danglingRef": 59,
@@ -17,8 +17,8 @@
  },
  "confirmed_by_significance": {
   "typo": 53,
-  "minor": 1267,
-  "substantive": 50
+  "minor": 1266,
+  "substantive": 51
  },
  "citations": {
   "citations_seen": 116326,

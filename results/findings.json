@@ -2215,7 +2215,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "typo",
-  "note": "The newest consolidated form of Legea 1/2004 on the portal goes from article 5 to article 7 with no article 6 and no note saying what happened to it; a defect of the portal's consolidation as far as the page shows. Found in the status check of all acts in force; one review.",
+  "note": "The newest consolidated form of Legea 1/2004 on the portal goes from article 5 to article 7 with no article 6 and no note saying what happened to it; a defect of the portal's consolidation as far as the page shows. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/35110",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/35110"
  },
@@ -2795,7 +2795,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea 1/2004 still sends to OG 92/2003, repealed by the 2015 Fiscal Procedure Code; art. 346 alin. (2) of that code redirects such references, so the rule still works. Found in the status check of all acts in force; one review.",
+  "note": "Legea 1/2004 still sends to OG 92/2003, repealed by the 2015 Fiscal Procedure Code; art. 346 alin. (2) of that code redirects such references, so the rule still works. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/35110",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/83989"
  },
@@ -6795,7 +6795,7 @@
   "dst_changed": null,
   "verdict": "false_positive",
   "significance": "",
-  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review.",
+  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307731",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/189982"
  },
@@ -6815,7 +6815,7 @@
   "dst_changed": null,
   "verdict": "false_positive",
   "significance": "",
-  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review.",
+  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307731",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/189982"
  },
@@ -6855,7 +6855,7 @@
   "dst_changed": null,
   "verdict": "false_positive",
   "significance": "",
-  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned; one review.",
+  "note": "The citation sits in the portal's own note saying the provision was removed when OUG nr. 39/2017 ceased to have effect; the law itself does not cite the rejected ordinance. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/307731",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/189982"
  },
@@ -8215,7 +8215,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/150667",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -8235,7 +8235,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/150667",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -8255,7 +8255,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/150667",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -8275,7 +8275,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/150667",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -10893,9 +10893,9 @@
   "detail": "Cites Legea nr. 35/1991, which the portal records as no longer applying as a whole (OUG 31 16/06/1997).",
   "src_amended": null,
   "dst_changed": null,
-  "verdict": "not_an_error",
+  "verdict": "false_positive",
   "significance": "",
-  "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Legea 35/1991 appears only inside the title of Legea 71/1994. Found in the status check of all acts in force; one review.",
+  "note": "Legea 35/1991 appears only inside the title of Legea 71/1994, which is the act the provision cites. Found in the status check of all acts in force. Second reading: changed from not an error, following the convention for a law named only inside another act's title.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/90367",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/1490"
  },
@@ -10915,7 +10915,7 @@
   "dst_changed": null,
   "verdict": "not_an_error",
   "significance": "",
-  "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force; one review.",
+  "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/90367",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/4285"
  },
@@ -10935,7 +10935,7 @@
   "dst_changed": null,
   "verdict": "not_an_error",
   "significance": "",
-  "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force; one review.",
+  "note": "Legea 36/2008 lists indemnities for past breaches of the 1994 investment-facilities law in the Daewoo privatisation; it refers to facts that arose while that law applied. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/90367",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/4285"
  },
@@ -11055,7 +11055,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/88290",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/47786"
  },
@@ -12414,8 +12414,8 @@
   "src_amended": null,
   "dst_changed": "2025-01-12",
   "verdict": "confirmed",
-  "significance": "minor",
-  "note": "Art. 5 alin. (5) of Legea 56/2010 sets a payment term counted from the receipt of the resources 'prevăzute la alin. (1)', and alin. (1) is repealed in the newest consolidated form (since 12 January 2025). Found in the status check of all acts in force; one review.",
+  "significance": "substantive",
+  "note": "Art. 5 alin. (5) of Legea 56/2010 sets the 15-working-day term for paying into the forest access fund from the receipt of the resources 'prevăzute la alin. (1)'. Alin. (1) was repealed by the 2024 forestry code (art. 167 lit. d)), which lists the fund's sources itself and sets another payment date, and redirects nothing; art. 8 alin. (1) lit. b) still fines missing the term of art. 5 alin. (5). Found in the status check of all acts in force. Second reading: raised from minor, because the fine rests on a term whose starting point is repealed; the repeal clause was re-read in the code as the portal carries it.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/133868",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/133868"
  },
@@ -12435,7 +12435,7 @@
   "dst_changed": "2025-01-12",
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Art. 8 alin. (1) lit. a) of Legea 56/2010 still fines the breach of art. 5 alin. (1), repealed since 12 January 2025; the branch for art. 6 still works, so one branch of the contravention is dead. Found in the status check of all acts in force; one review.",
+  "note": "Art. 8 alin. (1) lit. a) of Legea 56/2010 still fines the breach of art. 5 alin. (1), repealed since 12 January 2025; the branch for art. 6 still works, so one branch of the contravention is dead. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/133868",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/133868"
  },
@@ -12555,7 +12555,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/57732",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -12595,7 +12595,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/57732",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -13795,7 +13795,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "The mining law defines 'mediu' by the 1995 environment law, repealed by OUG 195/2005; stale reference with clear intent. Same finding as before the page was replaced with the newest consolidated form. Found in the status check of all acts in force; one review.",
+  "note": "The mining law defines 'mediu' by the 1995 environment law, repealed by OUG 195/2005; stale reference with clear intent. Same finding as before the page was replaced with the newest consolidated form. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/31796",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/21008"
  },
@@ -21095,7 +21095,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/86695",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -21115,7 +21115,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/86695",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -21135,7 +21135,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/86695",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -21155,7 +21155,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision applies, excludes or names a specific rule of the repealed law (art. 34, art. 58 or its diploma); which rule of the new law now applies is left to the reader. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/86695",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -21235,7 +21235,7 @@
   "dst_changed": null,
   "verdict": "not_an_error",
   "significance": "",
-  "note": "A one-off budget measure of 2009 that identifies sums by the acts under which they were set aside. Found after the corpus was cleaned; one review.",
+  "note": "A one-off budget measure of 2009 that identifies sums by the acts under which they were set aside. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/103010",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/77891"
  },
@@ -21835,7 +21835,7 @@
   "dst_changed": null,
   "verdict": "not_an_error",
   "significance": "",
-  "note": "The provision deals with persons who had rights under art. 79 alin. (4) of Legea nr. 303/2004 until 31 December 2005; a deliberate reference to rights under the old law. Found after the corpus was cleaned; one review.",
+  "note": "The provision deals with persons who had rights under art. 79 alin. (4) of Legea nr. 303/2004 until 31 December 2005; a deliberate reference to rights under the old law. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/65867",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -25435,7 +25435,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/158913",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/47786"
  },
@@ -26035,7 +26035,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "OUG 43/2002 art. 11 alin. (2) gives specialists the rights of art. 26 of OUG 177/2002, repealed by OUG 27/2006; stale reference, the intent is clear. Found in the status check of all acts in force; one review.",
+  "note": "OUG 43/2002 art. 11 alin. (2) gives specialists the rights of art. 26 of OUG 177/2002, repealed by OUG 27/2006; stale reference, the intent is clear. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/31690",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/40769"
  },
@@ -26815,7 +26815,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned; one review.",
+  "note": "Legea nr. 303/2004 was repealed in full by Legea nr. 303/2022, where a search of the whole text found no clause that redirects references. The provision defines a category of staff as 'assimilated to judges and prosecutors under Legea nr. 303/2004'; a stale reference whose intent is clear. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/115987",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -27095,7 +27095,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force; one review.",
+  "note": "Legea 449/2003 was repealed from 1 January 2022 by OUG 140/2021, whose art. 20 alin. (3) redirects references to it; the reference is stale but still works. The portal does not mark the repeal. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/119472",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/47786"
  },
@@ -27215,7 +27215,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force; one review.",
+  "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/11324",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/11085"
  },
@@ -27995,7 +27995,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force; one review.",
+  "note": "A 1997 emergency ordinance on redundancy payments refers to OG 22/1997, repealed by OUG 98/1999; a spent measure applying the law of its time. The reference was hidden before because the portal's two entries numbered 22/1997 were treated as one act. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/11385",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/11085"
  },
@@ -28655,7 +28655,7 @@
   "dst_changed": null,
   "verdict": "not_an_error",
   "significance": "",
-  "note": "A clause of 2007 listing the acts to be amended, as they stood then. Found after the corpus was cleaned; one review.",
+  "note": "A clause of 2007 listing the acts to be amended, as they stood then. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/83246",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/53074"
  },
@@ -31715,7 +31715,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/284693",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/278110"
  },
@@ -31735,7 +31735,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/284693",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/278110"
  },
@@ -31755,7 +31755,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/284693",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/278110"
  },
@@ -31775,7 +31775,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force; one review.",
+  "note": "OUG 93/2024 was issued to apply Legea 11/2024, which Constitutional Court Decision 402/2024 then found unconstitutional as a whole (read in the decision as the portal reproduces it); the ordinance still rests on that law. No sanction or liability depends on it. Found in the status check of all acts in force. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/284693",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/278110"
  },
@@ -32075,7 +32075,7 @@
   "dst_changed": null,
   "verdict": "confirmed",
   "significance": "minor",
-  "note": "A rule for the year 2000 that names the annexes of OUG nr. 58/2000, an ordinance Parliament later rejected (Legea nr. 17/2002); spent. Found after the corpus was cleaned; one review.",
+  "note": "A rule for the year 2000 that names the annexes of OUG nr. 58/2000, an ordinance Parliament later rejected (Legea nr. 17/2002); spent. Found after the corpus was cleaned. Second reading agreed.",
   "url": "https://legislatie.just.ro/Public/DetaliiDocument/18576",
   "dst_url": "https://legislatie.just.ro/Public/DetaliiDocument/22422"
  },
