@@ -130,7 +130,8 @@ ro: {
  search: "Căutați normă, text, notă…", all_kinds: "Toate tipurile", all_acts: "Toate actele",
  shown: (n, m) => `${n} din ${m} constatări afișate`, none: "Nimic nu corespunde acestor filtre.",
  citing: "actul care face trimiterea", cited: "actul la care se face trimiterea", review: "Verificare:",
- verdicts: {confirmed:"Confirmată",already_known:"Deja cunoscută",not_an_error:"Nu este eroare",false_positive:"Fals pozitiv",unreviewed:"Neverificată"},
+ verdicts: {confirmed:"Confirmată",already_known:"Deja cunoscută",not_an_error:"Erori infirmate",false_positive:"Fals pozitiv",unreviewed:"Neverificată"},
+ badge: {not_an_error:"Eroare infirmată"},
  sig: {substantive:"de fond",minor:"minoră",typo:"eroare de redactare"},
  kinds: {danglingRef:"Trimitere la o normă inexistentă",refToInactive:"Trimitere la o normă abrogată",duplicateNum:"Marcaj repetat",numberingGap:"Număr sărit"},
  amend_h: "Forma consolidată față de actele modificatoare",
@@ -187,7 +188,7 @@ function render() {
   $("count").textContent = t.shown(rows.length, FINDINGS.length);
   $("list").innerHTML = rows.map(f => `<article class="card">
     <h3>${esc(f.site)}</h3>
-    <div class="meta ui"><span class="badge v-${f.verdict}">${t.verdicts[f.verdict]}${f.significance ? " · " + t.sig[f.significance] : ""}</span>
+    <div class="meta ui"><span class="badge v-${f.verdict}">${(t.badge || {})[f.verdict] || t.verdicts[f.verdict]}${f.significance ? " · " + t.sig[f.significance] : ""}</span>
       <span>${t.kinds[f.kind] || f.kind}</span><span>${esc(f.id)}</span>
       <a href="${esc(f.url)}" rel="noopener">${t.citing}</a>${f.dst_act !== f.act ? `<a href="${esc(f.dst_url)}" rel="noopener">${t.cited}</a>` : ""}</div>
     <div>${esc(loc(f, "detail"))}</div>
