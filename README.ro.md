@@ -37,6 +37,36 @@ spune că o constatare a fost verificată, asta înseamnă.
 Monitorul Oficial produce efecte juridice. Un defect găsit aici se poate afla în textul adoptat sau
 numai în consolidarea portalului. Verificările spun în care dintre ele, acolo unde s-a putut stabili.
 
+### Ce este Lean și de ce este folosit aici
+
+[Lean 4](https://lean-lang.org) este un asistent de demonstrație: un limbaj de programare în
+care o afirmație poate fi scrisă împreună cu demonstrația ei, iar un program mic, nucleul,
+verifică dacă demonstrația chiar dovedește afirmația. Matematicienii îl folosesc pentru a
+verifica teoreme, iar inginerii pentru a verifica programe.
+
+Aici fiecare act devine o definiție Lean (articolele lui, subdiviziunile lor, dacă fiecare este
+în vigoare), iar fiecare trimitere și fiecare constatare devine o mică teoremă despre aceste
+definiții, de exemplu „art. 73 din Legea nr. 31/1990 nu are alin. (2^1)”. Instrumentele Python
+găsesc candidații; Lean hotărăște dacă fiecare afirmație este adevărată.
+
+De ce Lean, și nu doar verificările din Python:
+
+- **O a doua verificare, independentă.** O eroare din detectoare nu poate produce pe nesimțite o
+  constatare sau o trimitere „corectă”: afirmația trebuie să treacă de nucleu, care nu are cod
+  comun cu instrumentele.
+- **Puțin de luat pe încredere.** Nucleul este mic și intens verificat. Scriptul de audit respinge
+  și orice demonstrație care folosește `sorry`, axiome suplimentare sau evaluare nativă.
+- **Oricine o poate rula din nou.** Demonstrațiile sunt fișiere în acest depozit;
+  `bash tools/audit.sh` le verifică din nou pe toate, fără crawler și fără detectoare.
+- **Și demonstrațiile sunt testate.** Testul de mutație schimbă un singur fapt într-o demonstrație
+  acceptată de Lean și verifică dacă Lean o refuză atunci.
+- **Aceeași metodă ca proiectele pe care acesta le urmează**, astfel încât rezultatele pot fi
+  comparate.
+
+Afirmațiile sunt simple căutări, așa că le-ar putea decide și un rezolvitor SMT sau un program
+obișnuit; Lean a fost ales pentru nucleul mic și pentru demonstrațiile care rămân pe disc și pot
+fi verificate din nou. Ce nu acoperă demonstrațiile este arătat în continuare.
+
 ### Ce demonstrează Lean 4
 
 - **Demonstrat** (prin `decide`, evaluare în nucleu pentru listele de defecte; 0 `sorry`, 0 `admit`, 0 `native_decide`, fără axiome proprii):

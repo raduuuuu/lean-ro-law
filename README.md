@@ -37,6 +37,34 @@ was reviewed, that is what it means.
 Monitorul Oficial is legally binding. A defect found here may sit in the enacted text or
 only in the portal's consolidation. The reviews say which, where it could be told.
 
+### What Lean is, and why it is used here
+
+[Lean 4](https://lean-lang.org) is a proof assistant: a programming language in which a
+statement can be written down together with its proof, and a small program, the kernel, checks
+that the proof really establishes the statement. Mathematicians use it to verify theorems, and
+engineers to verify software.
+
+Here each act becomes a Lean definition (its articles, their subdivisions, whether each is in
+force), and each citation and each finding becomes a small theorem about those definitions, for
+example "art. 73 of Legea nr. 31/1990 has no alin. (2^1)". The Python tools find the candidates;
+Lean decides whether each claim holds.
+
+Why Lean, and not just the Python checks:
+
+- **A second, independent check.** A bug in the detectors cannot quietly produce a finding or a
+  "sound" citation: the claim has to pass the kernel, which shares no code with the tools.
+- **Little to trust.** The kernel is small and widely scrutinised. The audit script also rejects
+  any proof that uses `sorry`, extra axioms or native evaluation.
+- **Anyone can re-run it.** The proofs are files in this repository; `bash tools/audit.sh`
+  re-checks all of them without the crawler or the detectors.
+- **The proofs are tested too.** The mutation test changes one fact in a proof Lean accepted
+  and checks that Lean then refuses it.
+- **Same method as the projects this one follows**, so the results can be compared.
+
+The statements are simple lookups, so an SMT solver or a plain program could decide them as
+well; Lean was chosen for the small kernel and for proofs that stay on disk and can be checked
+again. What the proofs do not cover is listed next.
+
 ### What Lean 4 proves
 
 - **Proved** (by `decide`, kernel evaluation for the fault lists; 0 `sorry`, 0 `admit`, 0 `native_decide`, no custom axioms):
