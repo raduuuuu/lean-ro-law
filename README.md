@@ -1,5 +1,7 @@
 # `lean-ro-law`: errors in Romanian legislation, found by machine and reviewed one by one
 
+**English** · [Română](README.ro.md)
+
 An automated audit of Romanian normative acts as published in consolidated form on the
 **Portal Legislativ** ([legislatie.just.ro](https://legislatie.just.ro), Ministry of Justice).
 It parses each act into articles, alineate, litere and puncte, resolves every citation it
@@ -13,7 +15,9 @@ and [lean-canadian-law](https://github.com/richardsondx/lean-canadian-law).
 
 **Status: full corpus, every finding reviewed twice.** The corpus is every law, emergency ordinance and ordinance the portal lists from 1990 to 2026 that has standing text of its own and is in force, together with the Constitution and the codes: 3,369 acts. Acts that only amend, approve, ratify or reject another act, and annual budget laws, are left out. All 1,623 findings carry a verdict from two AI readings, the second independent of the first; see the limits below. None has been read in the Monitorul Oficial itself. Snapshot of the portal: 2026-12-11 to 2026-12-12 (eight pages refetched on 2026-12-13).
 
-Open `docs/index.html` in a browser for the explorer (self-contained, no server needed).
+Open `docs/index.html` in a browser for the explorer (self-contained, no server needed); it has a switch between English and Romanian.
+
+A Romanian version of this page is in [`README.ro.md`](README.ro.md). It and the Romanian review notes in the explorer ([`tools/translations_ro.json`](tools/translations_ro.json)) were translated by AI and not checked by a Romanian jurist; where they differ, the English is the original.
 
 ## What to trust, and how much
 

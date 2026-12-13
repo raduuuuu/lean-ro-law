@@ -157,3 +157,27 @@ def test_newest_form_is_read_from_the_page_history():
             "<a title='Consolidarea din 01.01.2004' href='~/../../../Public/DetaliiDocument/400000'>01.01.2004</a>")
     assert newest_form(page) == "309396"
     assert newest_form("<p>no history</p>") is None
+
+
+def test_finding_sentences_have_a_romanian_form():
+    import i18n_ro
+    cases = {
+        "Cites 'art. 78 alin. (1^1)': art. 78 alin. (1^1) does not exist in Legea nr. 18/1991.":
+            "Trimite la „art. 78 alin. (1^1)”: art. 78 alin. (1^1) nu există în Legea nr. 18/1991.",
+        "Cites 'art. 86 alin. (3)': art. 86 of Legea nr. 1/2011 is repealed (since 2023-09-03).":
+            "Trimite la „art. 86 alin. (3)”: art. 86 din Legea nr. 1/2011 este abrogat (din 2023-09-03).",
+        "Cites Legea nr. 656/2002, which the portal records as repealed in full (by LEGE 129 11/07/2019).":
+            "Trimite la Legea nr. 656/2002, act pe care portalul îl înregistrează ca abrogat integral (prin LEGE 129 11/07/2019).",
+        "Article 7 follows article 5: number 6 is skipped.": "Articolul 7 urmează după articolul 5: numărul 6 este sărit.",
+    }
+    for en, ro in cases.items():
+        assert i18n_ro.detail_ro(en) == ro
+    assert i18n_ro.detail_ro("Something no template covers.") == "Something no template covers."
+
+
+def test_note_without_a_translation_falls_back_to_english():
+    import i18n_ro
+    table = {i18n_ro.note_key("Checked."): "Verificat."}
+    assert i18n_ro.note_ro("Checked.", table) == "Verificat."
+    assert i18n_ro.note_ro("Not in the table.", table) == "Not in the table."
+    assert i18n_ro.note_ro("", table) == ""
