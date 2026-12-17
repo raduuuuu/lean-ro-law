@@ -175,24 +175,27 @@ and counts in [`results/summary.json`](results/summary.json):
 
 ## Amendment check: consolidated text against the amending acts
 
-The portal's consolidated texts are unofficial. Each amended provision ends with a note that names the amending act and the point that changed it. [`tools/check_amendments.py`](tools/check_amendments.py) follows that note and looks for the consolidated wording inside that point of the amending act (then the amending article, then the whole act), ignoring diacritics, spacing and punctuation. This check is plain text comparison; it has no Lean certificate. Run on 13 December 2026 over the 3,369 acts in force:
+The portal's consolidated texts are unofficial. Each amended provision ends with a note that names the amending act and the point that changed it. [`tools/check_amendments.py`](tools/check_amendments.py) follows that note and looks for the consolidated wording inside that point of the amending act (then the amending article, then the whole act), ignoring diacritics, spacing and punctuation. Where the point only orders a phrase to be replaced, it checks that the new phrase is there and the old one is not. This check is plain text comparison; it has no Lean certificate. First run on 13 December 2026, extended on 17 December, over the 3,369 acts in force:
 
 - **22,681 notes** of the kind 'modificat' or 'introdus' were checked, in 2,769 amending acts (fetched one request at a time into `data/amend/`, not kept in the repository).
-- **18,283 provisions match** the amending act word for word.
-- **3,325 were set aside**: too short, quoting another act or repealed (2,666); changed again later (354); the point only swaps a phrase throughout the act (305).
-- **811 could not be compared**: nothing similar in the amending act (562) or the target is not in the consolidated text (249). These are limits of the tool and were not reviewed.
-- **262 differ.** Each was read twice by AI, the second reader independent of the first; the settled verdicts are in [`tools/amend_reviews.json`](tools/amend_reviews.json) and the texts in [`results/amend_check.json`](results/amend_check.json).
+- **18,487 provisions match** the amending act: the consolidated wording, or the part the act replaced, is found there.
+- **693 show the phrase replacement** the act ordered: the new phrase is there and the old one is gone. This is weaker evidence, since the rest of the provision is not compared.
+- **3,039 were set aside**: too short, quoting another act or repealed (2,677); changed again later (362).
+- **204 could not be compared**: a phrase replacement that cannot be traced in the provision (120), nothing similar in the amending act (79), or the target is not in the consolidated text (5). These are limits of the tool and were not reviewed. The first run left 811 uncompared and set 305 phrase replacements aside.
+- **258 differ**, and in **27** more the text matches but the portal's note names another place than the one where the text stands. Each was read twice by AI, the second reader independent of the first; the settled verdicts are in [`tools/amend_reviews.json`](tools/amend_reviews.json) and the texts in [`results/amend_check.json`](results/amend_check.json).
 
-| Verdict on the 262 | Count |
+| Verdict on the 258 differences | Count |
 |---|---|
 | Only an institution's name differs (renamed afterwards; the renaming act was found for 60, not for 36) | 96 |
-| The tool compared the wrong passage | 69 |
-| A later change explains it (replacement throughout the act, approval law, prorogation, updated threshold, text restored after a rejected ordinance) | 60 |
-| **The consolidated page is wrong** | **30** |
+| The tool compared the wrong passage, or did not recognise a replacement that was made | 70 |
+| A later change explains it (replacement throughout the act, approval law, prorogation, updated threshold, text restored after a rejected ordinance) | 53 |
+| **The consolidated page is wrong** | **32** |
 | The portal's copy of the amending act has the error; the consolidated text is right | 4 |
 | Spelling only | 3 |
 
-The 30 slips, by kind:
+Of the 27 places where the note and the page disagree, 17 are the same place described differently, 6 are notes that name the wrong place while the text is right, 2 are further slips on the page and 2 are errors in the amending act.
+
+The 34 slips, by kind:
 
 | Kind | Provision | What the page shows |
 |---|---|---|
@@ -204,15 +207,19 @@ The 30 slips, by kind:
 | | Legea nr. 82/1992 art. 5^4 | the first paragraph is labelled '(!)' |
 | A change not carried over (2) | OUG nr. 34/2000 art. 5 alin. (2) | 'autorizații emise către organismele de control'; the approval law, Legea 155/2022, changed it to 'emise de către' |
 | | Legea nr. 238/2004 art. 52 alin. (1) | 'permise de prospecțiune și exploatare'; a rectification of 12 July 2024 removed 'și exploatare' from OUG 81/2024 |
-| A renaming applied wrongly (14) | Legea nr. 85/2003 (6 provisions) and Legea nr. 238/2004 (4 provisions) | 'autoritatea competentă și de reglementare și de reglementare': the replacement ordered by OUG 81/2024 was applied to text that already had the new phrase. The doubled phrase occurs 8 and 6 times in the two pages. |
+| A renaming or phrase replacement applied wrongly (16) | Legea nr. 85/2003 (6 provisions) and Legea nr. 238/2004 (4 provisions) | 'autoritatea competentă și de reglementare și de reglementare': the replacement ordered by OUG 81/2024 was applied to text that already had the new phrase. The doubled phrase occurs 8 and 6 times in the two pages. |
 | | OG nr. 39/2005 art. 50 alin. (2) | 'ministrului culturii și culturii și identității naționale' |
 | | OG nr. 83/2001 art. 11^5 alin. (1) lit. l), art. 11^6 | 'Direcția generală permise de conducere și înmatriculare a vehiculelor', a mix of the old name and the one OUG 148/2022 prescribes |
 | | OG nr. 62/1999 art. 2^1 | the ministry's name is shortened at one of its two mentions, with no note |
+| | OUG nr. 99/2006 art. 54 alin. (1) lit. c) | 'întreprinderea-mamă sau societățile-mamă': OUG 113/2013 replaced 'societate-mamă', but only the singular was changed |
+| | Legea nr. 100/2016 art. 70 alin. (6) | 'autoritatea/entitatea contractantă' at the first mention, still 'entitatea contractantă' at the second (OUG 114/2020) |
+| A provision lost (1) | OUG nr. 30/2015 art. 4 alin. (4) | Legea 183/2017 added alin. (4^1) after alin. (4); the page shows (4^1) in place of (4), which is gone although (4^1) refers to it |
+| A damaged number (1) | OUG nr. 49/2014 art. 16 alin. (1^1) | '1^1)' without the opening bracket |
 | A superseded copy left next to the new one (6) | OG nr. 39/2005 art. 30 lit. d); OUG nr. 23/2008 art. 62 lit. b); OG nr. 26/2013 art. 13 alin. (5); OUG nr. 69/2019 art. 13 alin. (2) lit. b); OUG nr. 130/2020 art. 5 alin. (1) lit. b); OUG nr. 82/2022 art. 2 lit. e) | the provision appears twice, the old version first; in OG 39/2005 the two copies say 'minimum 60%' and 'minimum 50%' |
 
-The first two wording slips and the two changes not carried over alter the meaning; the rest are typing or editing errors, though a reader of a duplicated provision sees the superseded text first. Four more are errors in the amending act as the portal shows it, which the consolidated text corrects without a note: 'Legea nr. 180/2001' for 180/2002 (OUG 31/2011 art. 1 alin. (2^1)), 'Regulamentul (UE) nr. 575/3013' (OUG 99/2006 art. 165), 'alin. (1) ti (2)' (OUG 99/2006 art. 37) and 'capitatul social' (OG 45/1997 art. 18).
+The first two wording slips, the two changes not carried over and the lost paragraph alter the meaning; the rest are typing or editing errors, though a reader of a duplicated provision sees the superseded text first. Four more are errors in the amending act as the portal shows it, which the consolidated text corrects without a note: 'Legea nr. 180/2001' for 180/2002 (OUG 31/2011 art. 1 alin. (2^1)), 'Regulamentul (UE) nr. 575/3013' (OUG 99/2006 art. 165), 'alin. (1) ti (2)' (OUG 99/2006 art. 37) and 'capitatul social' (OG 45/1997 art. 18). Two errors of the amending act carry over to the page or had to be worked around: OUG 119/2006 itself numbers an article 'Art. 243^3' between 234^2 and 234^4 (Legea 161/2003), and Legea 127/2014 adds an alin. (2) to art. 171 of Legea 123/2012, which has no numbered paragraph; the page shows it at art. 172.
 
-**Limits of this review.** The second readers (five, about 53 differences each) gave the same class as the first reading for 196 of 262. The main changes: 26 'renamed' became 'later change' once the replacing act was found; the 15 the first reading could not explain were explained (Legea 78/2021 rewords OG 78/2000 throughout; the portal's copy of Legea 328/2006 shows the wording of a later, rejected ordinance); 16 became slips. Six slips are a judgement against both readers' class: three duplicated provisions they called tool errors (the tool did read the superseded copy, but that copy is on the page) and three mixed or half-applied names they called renamings. Slips marked medium or low confidence by the second reader are 17 of the 30. For 36 renamings no renaming act was found in the pages held, so a dropped or changed word could hide among them. The eight slips of the first reading all stood. None of this was read in the Monitorul Oficial, and the rectification and approval law behind the two changes not carried over were read only through the portal's notes.
+**Limits of this review.** In the first round (262 differences) the second readers (five, about 53 differences each) gave the same class as the first reading for 196 of 262. The main changes: 26 'renamed' became 'later change' once the replacing act was found; the 15 the first reading could not explain were explained (Legea 78/2021 rewords OG 78/2000 throughout; the portal's copy of Legea 328/2006 shows the wording of a later, rejected ordinance); 16 became slips. Six slips are a judgement against both readers' class: three duplicated provisions they called tool errors (the tool did read the superseded copy, but that copy is on the page) and three mixed or half-applied names they called renamings. Slips marked medium or low confidence by the second reader are 17 of the 30. For 36 renamings no renaming act was found in the pages held, so a dropped or changed word could hide among them. The eight slips of the first reading all stood. In the second round (17 December: 13 new differences and the 27 disagreements about a number) one second reader gave the same class for 38 of 40; the two others, and one that both had called a slip (the 'Art. 243^3' above), were settled after a look at the pages. 17 differences of the first round, none of them a slip, are no longer reported because the tool now recognises them. None of this was read in the Monitorul Oficial, and the rectification and approval law behind the two changes not carried over were read only through the portal's notes.
 
 ## How Romanian law differs from the Swiss case
 
@@ -228,7 +235,7 @@ The first two wording slips and the two changes not carried over alter the meani
 Not built yet, in the order I would build them:
 
 1. **What the status check does not see.** A check of all acts in force (13 December 2026) used three signals: the portal's own act-level marks (ceased, replaced, unconstitutional, suspended), repeal clauses inside the corpus that name an act still counted as in force, and pages older than the newest consolidation the portal lists. It moved 15 acts out of force, set two aside as unsettled, replaced eight stale pages with the newest text and gave five 1997 emergency ordinances their right type; 6 findings dropped out and 18 appeared (one review each). It cannot see a repeal made by an act outside the corpus (one that only amends, or one held without its text), a Constitutional Court decision the portal attaches to an article rather than to the act, or a repeal that depends on a condition. The 36 findings found after the cleaning had their second reading from a single reviewer (34 agreed; one was raised to substantive and one became a false positive). Also still open: a reading of the substantive findings in the Monitorul Oficial itself (so far they are checked only against the texts the portal reproduces from it).
-2. **The rest of the amendment check.** The check above covers replaced and inserted provisions whose note the tool can read. Still open: additions marked 'completat', repeals, amendments that left no note, the 811 notes whose amending point could not be matched, and a detector for provisions shown twice or phrases doubled by a replacement (the amendment check found six and fourteen of these by accident).
+2. **The rest of the amendment check.** The check above covers replaced and inserted provisions whose note the tool can read. Still open: additions marked 'completat', repeals, amendments that left no note, the 204 notes that still cannot be compared, and a detector for provisions shown twice or phrases doubled by a replacement (the amendment check found six and fourteen of these by accident).
 3. **Stale numbering after republication**: citations that still use the numbers of an
    older republication.
 4. **Legal basis** of government decisions and orders ("În temeiul art. …") that cite a

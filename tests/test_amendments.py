@@ -44,9 +44,9 @@ def test_text_is_looked_for_in_the_point_then_wider():
     assert [how for how, _ in levels] == ["point", "article", "act"]
     assert ca.key("Cererea se depune în termen de 30 de zile;") in ca.key(levels[0][1])
     assert ca.key("Cererea se depune în termen de 60 de zile.") not in ca.key(levels[2][1])
-    # older markup: the points are plain paragraphs, so only the article can be searched
+    # older markup: the points are plain paragraphs, so the point is cut out of the article by its number
     levels = ca.scopes(root, ["II", "1."])
-    assert [how for how, _ in levels] == ["article", "act"]
+    assert [how for how, _ in levels] == ["cut", "article", "act"]
     assert ca.key("taxa este de 10 lei") in ca.key(levels[0][1])
 
 
@@ -79,3 +79,49 @@ def test_review_is_attached_by_a_stable_key():
     ca.attach_reviews(stats, rows)
     assert rows[0]["review"]["class"] == "slip" and rows[1]["review"] is None
     assert stats["reviewed_as"] == {"not_reviewed": 1, "slip": 1}
+
+
+def act_with(units, num="3"):
+    return {"articles": [{"num": num, "part": "", "units": [
+        {"path": p, "text": t, "status": "inForce"} for p, t in units]}]}
+
+
+def test_shortened_note_is_resolved_through_the_provision_it_stands_in():
+    act = act_with([("", ""), ("(1)", "Se acordă:"), ("(1)/f)", "3% pentru creație;")])
+    target, unit = ca.find_unit(act, ("3", "f)"), ("3", "(1)/f)"))
+    assert target == ("3", "(1)/f)") and unit["text"] == "3% pentru creație;"
+    # another letter, or another article, is not taken for it
+    assert ca.find_unit(act, ("3", "g)"), ("3", "(1)/f)"))[1] is None
+    assert ca.find_unit(act, ("4", "f)"), ("3", "(1)/f)"))[1] is None
+
+
+def test_letter_run_into_the_paragraph_above_is_found():
+    act = act_with([("(1)", "Străinul are următoarele drepturi: ș) dreptul la informare; ț) dreptul la asistență;")], "17")
+    target, unit = ca.find_unit(act, ("17", "(1)/ș)"), ("17", "(1)"))
+    assert target == ("17", "(1)/ș)") and unit["text"] == "dreptul la informare;"
+
+
+def test_phrase_replacement_is_checked_in_any_inflection():
+    pairs = ca.quoted_pairs('sintagmele "Autoritatea pentru Străini" și "Oficiul Național pentru Refugiați" se înlocuiesc '
+                            'cu sintagma "Oficiul Român pentru Imigrări".')
+    assert pairs == [(["Autoritatea pentru Străini", "Oficiul Național pentru Refugiați"], ["Oficiul Român pentru Imigrări"])]
+    assert ca.replacement_state("în subordinea Oficiului Român pentru Imigrări", pairs) == "applied"
+    assert ca.replacement_state("în subordinea Oficiului Național pentru Refugiați", pairs) == "old_phrase_left"
+    assert ca.replacement_state("în subordinea ministerului", pairs) == "not_traceable"
+    pairs = [(["autoritatea competentă"], ["autoritatea competentă și de reglementare"])]
+    assert ca.replacement_state("de autoritatea competentă și de reglementare", pairs) == "applied"
+    assert ca.replacement_state("de autoritatea competentă și de reglementare și de reglementare", pairs) == "doubled"
+
+
+def test_point_is_cut_out_of_an_unmarked_article():
+    text = '1. La articolul 5, alineatul (2) va avea următorul cuprins: "Text." 2. Articolul 7 se abrogă. 3. Articolul 9 se abrogă.'
+    assert ca.cut_point(text, "2.").strip() == "2. Articolul 7 se abrogă."
+    assert ca.cut_point(text, "4.") is None
+
+
+def test_partial_replacement_and_run_in_letters():
+    point = "2. La articolul 9, teza a doua se modifică și va avea următorul cuprins: Cererea se depune până la 19 decembrie."
+    assert ca.replaced_part("Debitorii pot cere anularea. Cererea se depune până la 19 decembrie.", point)
+    assert not ca.replaced_part("Debitorii pot cere anularea. Cererea se depune până la 20 decembrie.", point)
+    assert ca.same_in_parts("Termeni: a) prima parte; ș) a doua parte;", "Termeni: a) prima parte; b) altceva; ș) a doua parte;")
+    assert not ca.same_in_parts("Termeni: a) prima parte; ș) a treia parte;", "Termeni: a) prima parte; ș) a doua parte;")

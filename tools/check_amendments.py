@@ -92,6 +92,54 @@ def parse_where(s):
     return None
 
 
+def lettered_part(text, label):
+    """The text of letter `label` where the page runs it into the paragraph above
+    ("... următoarele drepturi: ș) dreptul de ..."), or None."""
+    m = re.search(r"(?:^|\s)%s\s+(.*?)(?=\s[a-zșțăâî]{1,2}(?:\^\d+)?\)\s|$)" % re.escape(label), text or "", re.S)
+    return m.group(1).strip() if m else None
+
+
+def find_unit(act, target, holder):
+    """(target, unit) of the provision a note is about. Notes often shorten the path
+    ("Litera f) din Articolul 3" for art. 3 alin. (1) lit. f)); the note then stands in the
+    provision itself, so the holder gives the full path. (target, None) when not found."""
+    art, path = target
+    units = {}
+    for a in act["articles"]:
+        if not a["part"] and a["num"]:
+            for u in a["units"]:
+                units.setdefault((a["num"].upper(), u["path"]), (a["num"], u))
+    hit = units.get((art.upper(), path))
+    if hit:
+        return (hit[0], path), hit[1]
+    held = units.get((holder[0].upper(), holder[1]))
+    if not held or holder[0].upper() != art.upper() or not path:
+        return target, None             # see `stands_in`
+    want, have = path.split("/"), holder[1].split("/")
+    it = iter(have)
+    if have[-1] == want[-1] and all(w in it for w in want):
+        return (held[0], holder[1]), held[1]
+    if want[-1].endswith(")") and want[-1][0] != "(" and (len(want) == 1 or have == want[:-1]):
+        text = lettered_part(held[1]["text"], want[-1])
+        if text:
+            return (held[0], "/".join([x for x in have if x] + want[-1:])), dict(held[1], text=text, amended=[])
+    return target, None
+
+
+def stands_in(act, n):
+    """The unit a note stands in, for a note whose own target is not on the page (the label
+    in the note or on the page is wrong, or the article was renumbered). Only good enough
+    to confirm a text, never to report a difference."""
+    for a in act["articles"]:
+        if not a["part"] and a["num"] == n["holder"][0]:
+            for u in a["units"]:
+                if u["path"] == n["holder"][1]:
+                    last = n["target"][1].split("/")[-1]
+                    part = lettered_part(u["text"], last) if re.match(r"[a-zșț]", last) and not u["path"].endswith(last) else None
+                    return dict(u, text=part) if part else u
+    return None
+
+
 def notes_of(act):
     """Every structured amendment note of a parsed act."""
     for art in act["articles"]:
@@ -102,8 +150,10 @@ def notes_of(act):
                 m = NOTE.match(text)
                 if not m or not by:
                     continue
-                target = parse_target(m.group(4))
-                yield {"date": "%s-%s-%s" % (m.group(3), m.group(2), m.group(1)), "verb": m.group(5).lower(),
+                target, unit = parse_target(m.group(4)), None
+                if target:
+                    target, unit = find_unit(act, target, (art["num"], u["path"]))
+                yield {"unit": unit, "date": "%s-%s-%s" % (m.group(3), m.group(2), m.group(1)), "verb": m.group(5).lower(),
                        "target": target, "where": parse_where(m.group(6)), "by": by, "by_label": m.group(7)[:80],
                        "holder": (art["num"], u["path"]), "note": text}
 
@@ -147,6 +197,106 @@ def flat(node):
 PHRASE = re.compile(r"(?:sintagm|expresi|termen|denumir|cuv[âa]nt)\w*[^.]{0,300}?se\s+(?:va\s+|vor\s+)?[îi]nlocui", re.I)
 
 
+def quoted_pairs(text):
+    """[(old phrases, new phrases)] of the replacements a passage orders: '"A" și "B" se
+    înlocuiesc cu "C"'. A quotation is new when "cu" introduces it, or when it follows a
+    new one after "respectiv"."""
+    text = re.sub(r"[„“”]", '"', text)
+    if "«" in text and re.search(r"[îi]nlocui[^\"]*«", text):     # the swap is itself inside a quotation
+        text = re.sub(r"[«»]", '"', text.replace('"', " "))
+    parts = text.split('"')
+    groups, last_new = [], False
+    for i in range(1, len(parts) - 1, 2):
+        before, q = parts[i - 1], parts[i].strip(" ,;.")
+        if not q or len(q) > 250:
+            last_new = False
+            continue
+        new = re.search(r"\bcu(?:\s+[^\W\d]+){0,4}\s*:?\s*$", before) or (last_new and re.search(r"\brespectiv\b[^.;]{0,30}$", before))
+        if new and groups:
+            groups[-1][1].append(q)
+        elif not new:
+            if not groups or groups[-1][1]:
+                groups.append(([], []))
+            groups[-1][0].append(q)
+        last_new = bool(new)
+    return [g for g in groups if g[0] and g[1]]
+
+
+def phrase_re(phrase):
+    """Finds a phrase in any inflection: 'Oficiul Român' also matches 'Oficiului Român'."""
+    words = re.findall(r"\w+", norm(phrase).lower())
+    # 'ministrul' for 'Ministerul': a renamed ministry also renames its minister
+    return re.compile(r"\b" + r"\W+".join(
+        r"minist(?:er|r)\w*" if re.match(r"minist(er|r)", w) else
+        re.escape(w[:max(3, len(w) - 2)]) + r"\w*" if len(w) > 3 else re.escape(w) for w in words) + r"\b")
+
+
+DOUBLED = re.compile(r"\b(\w[\w ]{7,}\w) \1\b")
+
+
+def replacement_state(text, pairs):
+    """'applied' (a new phrase is there and no old one), 'old_phrase_left', 'doubled' (the
+    replacement ran over text that already had the new phrase) or 'not_traceable'."""
+    hay, seen, left = norm(text).lower(), False, False
+    for olds, news in pairs:
+        rest = hay
+        for q in news:
+            rest, n = phrase_re(q).subn(" # ", rest)
+            seen = seen or n > 0
+        left = left or any(phrase_re(q).search(rest) for q in olds)
+    if left:
+        return "old_phrase_left"
+    spans = [m.span() for _, news in pairs for q in news for m in phrase_re(q).finditer(hay)]
+    if any(a < d.end() and d.start() < b for d in DOUBLED.finditer(hay) for a, b in spans):
+        return "doubled"
+    return "applied" if seen else "not_traceable"
+
+
+def cut_point(text, label):
+    """The stretch of a passage under `label` ('29.' or 'b)') where the page does not mark the
+    points: from the label to the next number or letter. None if the label is not there once."""
+    if re.match(r"^\d+\.$", label):
+        nxt = r"(?<![\d.\w])%d\.\s*(?=[A-ZĂÂÎȘȚŞŢ„\"])" % (int(label[:-1]) + 1)
+        start = r"(?<![\d.\w])%s\s*(?=[A-ZĂÂÎȘȚŞŢ„\"])" % re.escape(label)
+    elif re.match(r"^[a-z]\)$", label):
+        nxt = r"(?<!\w)%s\)\s" % chr(ord(label[0]) + 1)
+        start = r"(?<!\w)%s\s" % re.escape(label)
+    else:
+        return None
+    parts = []
+    for hit in re.finditer(start, text):
+        end = re.compile(nxt).search(text, hit.end())
+        parts.append(text[hit.start():end.start() if end else len(text)])
+    if len(parts) > 1:          # numbers inside quoted text repeat; a phrase swap still tells its point apart
+        parts = [p for p in parts if PHRASE.search(p[:600])]
+    return parts[0] if len(parts) == 1 else None
+
+
+def swaps_phrase(text):
+    """True when a point replaces a phrase instead of quoting a provision. A long list of
+    places may come first ("La articolul 5 ..., la articolul 7 ..., sintagma ...")."""
+    places = len(re.findall(r"(?i)\bla\s+art", text[:1500]))
+    return bool(PHRASE.search(text if places >= 6 else text[:1500]))
+
+
+def same_in_parts(text, scope):
+    """True when the provision is in the amending text piece by piece: the page runs some
+    letters into the paragraph above them, so the whole is not one stretch of the act."""
+    parts = [key(p) for p in re.split(r"(?:^|\s)(?=[a-zșțăâî]{1,2}(?:\^\d+)?\)\s)", text) if key(p)]
+    hay = key(scope)
+    return len(parts) > 1 and all(p in hay for p in parts)
+
+
+def replaced_part(text, scope):
+    """True when the point gives new text for a part of the provision only (one sentence, the
+    introductory part) and that text is in the provision."""
+    m = re.search(r"cuprins\s*:\s*(.*)$", scope, re.S)
+    if not m or len(re.findall(r"cuprins\s*:", scope)) != 1:
+        return False
+    new = key(re.sub(r"^\W*(?:\(\d+(?:\^\d+)?\)|[a-zșț]{1,2}(?:\^\d+)?\)|\d+\.)\s*", "", m.group(1)))
+    return len(new) >= 20 and new in key(text)
+
+
 def scopes(root, where):
     """Texts of the amending act from the narrowest part `where` names to the whole act."""
     out = []
@@ -155,7 +305,12 @@ def scopes(root, where):
         out.append(("point", ph.clean(flat(node))))
     node = locate(root, where[:1])
     if node is not None:
-        out.append(("article", ph.clean(flat(node))))
+        text = ph.clean(flat(node))
+        if not out and len(where) > 1:
+            part = cut_point(text, where[-1])
+            if part:
+                out.append(("cut", part))
+        out.append(("article", text))
     out.append(("act", ph.clean(flat(root))))
     return out
 
@@ -214,7 +369,7 @@ def row_key(act, art, path, date, by):
     return hashlib.sha1("|".join((act, art, path, date, by)).encode("utf-8")).hexdigest()[:12]
 
 
-def attach_reviews(stats, rows):
+def attach_reviews(stats, rows, into="reviewed_as"):
     """Add the hand review of each difference (tools/amend_reviews.json) and count the classes."""
     path = ROOT / "tools" / "amend_reviews.json"
     reviews = json.loads(path.read_text(encoding="utf-8"))["reviews"] if path.exists() else {}
@@ -224,7 +379,7 @@ def attach_reviews(stats, rows):
         r["review"] = rev
         k = rev["class"] if rev else "not_reviewed"
         classes[k] = classes.get(k, 0) + 1
-    stats["reviewed_as"] = dict(sorted(classes.items()))
+    stats[into] = dict(sorted(classes.items()))
 
 
 def plan(acts):
@@ -266,7 +421,7 @@ def superseded(act_notes, n, unit):
 def compare(acts):
     need = plan(acts)
     stats = {"notes_planned": sum(len(v) for v in need.values()), "amending_acts": len(need)}
-    rows = []
+    rows, labels = [], []
     count = lambda k: stats.__setitem__(k, stats.get(k, 0) + 1)   # noqa: E731
     notes_by_act = {}
     for doc, items in sorted(need.items()):
@@ -279,8 +434,9 @@ def compare(acts):
             if base not in notes_by_act:
                 notes_by_act[base] = list(notes_of(act))
             art, path = n["target"]
-            cons = next((u for a in act["articles"] if not a["part"] and a["num"] == art
-                         for u in a["units"] if u["path"] == path), None)
+            cons, loose = n["unit"], False
+            if cons is None:
+                cons, loose = stands_in(act, n), True
             if cons is None:
                 count("target_not_in_consolidated_text")
                 continue
@@ -293,13 +449,41 @@ def compare(acts):
                 continue
             levels = scopes(root, n["where"])
             hit = next((how for how, text in levels if a in key(text)), None)
+            if not hit and same_in_parts(cons["text"], levels[0][1]):
+                hit = "parts"
+            if not hit and levels[0][0] in ("point", "cut") and replaced_part(cons["text"], levels[0][1]):
+                hit = "replaced_part"
+            if hit and loose:
+                count("same_but_note_names_another_place")
+                labels.append({"key": row_key(base, art, path, n["date"], doc), "act": base, "note_says": "/".join(x for x in (art, path) if x),
+                               "page_has": "/".join(x for x in n["holder"] if x), "by": doc, "where": n["where"],
+                               "found_in": hit, "text": cons["text"][:600],
+                               "amending": closest(norm(cons["text"][:600]), norm(levels[0][1]), 90), "note": n["note"]})
             if hit:
                 count("same")
                 count("same_found_in_" + hit)
                 continue
             how, text = levels[0]
-            if PHRASE.search(text[:1500] if how == "point" else ""):
-                count("phrase_replaced_throughout")     # the point swaps a phrase; it quotes no provision
+            if re.search(r"prin [îi]nlocuirea", n["note"]) or (how in ("point", "cut") and swaps_phrase(text)):
+                # the point swaps a phrase and quotes no provision: look for the phrases instead
+                # (a long article whose point could not be told apart holds other points' phrases too)
+                unclear = how == "article" and len(n["where"]) > 1 and len(text) > 3000
+                pairs = [] if unclear else quoted_pairs(text)
+                if not pairs:       # phrases not in quotes there: take them from the note, if the act has them
+                    pairs = [g for g in quoted_pairs(n["note"]) if any(key(q) in key(text) for q in g[1])]
+                state = replacement_state(cons["text"], pairs)
+                if loose and state != "applied":
+                    count("target_not_in_consolidated_text")
+                    continue
+                count("replacement_" + state)
+                if state in ("old_phrase_left", "doubled"):
+                    rows.append({"key": row_key(base, art, path, n["date"], doc), "act": base, "art": art, "path": path,
+                                 "date": n["date"], "by": doc, "by_label": n["by_label"], "where": n["where"],
+                                 "searched": how, "similarity": None, "replacement": state, "phrases": pairs,
+                                 "consolidated": cons["text"], "amending": text[:3000], "note": n["note"]})
+                continue
+            if loose:
+                count("target_not_in_consolidated_text")
                 continue
             near = closest(norm(cons["text"]), norm(text))
             ratio = similarity(norm(cons["text"]), near)
@@ -311,7 +495,7 @@ def compare(acts):
                          "by_label": n["by_label"], "where": n["where"], "searched": how,
                          "similarity": round(ratio, 3), "consolidated": cons["text"], "amending": near,
                          "note": n["note"]})
-    return stats, rows
+    return stats, rows, labels
 
 
 def main():
@@ -350,10 +534,11 @@ def main():
                 print("fetch: %d/%d" % (i, len(todo)), flush=True)
         print("fetch: done", flush=True)
     else:
-        stats, rows = compare(acts)
+        stats, rows, labels = compare(acts)
         attach_reviews(stats, rows)
+        attach_reviews(stats, labels, "labels_reviewed_as")
         RESULTS.mkdir(exist_ok=True)
-        (RESULTS / "amend_check.json").write_text(json.dumps({"stats": stats, "differences": rows},
+        (RESULTS / "amend_check.json").write_text(json.dumps({"stats": stats, "differences": rows, "label_mismatches": labels},
                                                              ensure_ascii=False, indent=1), encoding="utf-8")
         print(json.dumps(stats, indent=1))
 

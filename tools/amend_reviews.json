@@ -1,5 +1,5 @@
 {
- "note": "Review of the differences in results/amend_check.json (13 December 2026). Each was read twice by AI: 'first' is the first reader's class, 'second' the class of an independent reader who could not see it, 'class' the settled result. Classes: slip = the consolidated page is wrong (kind: wording; change_not_applied = an approval law or rectification was not carried over; renaming_misapplied = a renaming or act-wide replacement was applied twice, half or to the wrong form; stale_duplicate = a superseded copy of the provision is shown next to the new one); amending_act_error = the portal's copy of the amending act has the error and the consolidated text is right; later_change = a later change explains the difference; renamed = only an institution's name differs (the note says whether the renaming act was found); spelling; artifact = the tool compared the wrong passage.",
+ "note": "Review of the differences in results/amend_check.json (13 and 17 December 2026). Each was read twice by AI: 'first' is the first reader's class, 'second' the class of an independent reader who could not see it, 'class' the settled result. Classes: slip = the consolidated page is wrong (kind: wording; change_not_applied = an approval law or rectification was not carried over; renaming_misapplied = a renaming or act-wide replacement was applied twice, half or to the wrong form; stale_duplicate = a superseded copy of the provision is shown next to the new one); amending_act_error = the portal's copy of the amending act has the error and the consolidated text is right; later_change = a later change explains the difference; renamed = only an institution's name differs (the note says whether the renaming act was found); spelling; artifact = the tool compared the wrong passage. Added on 17 December 2026: kinds 'label' (a wrong or damaged number) and 'overwritten' (a provision lost under its new neighbour), and for the rows under label_mismatches the classes note_error (the portal's note names the wrong place, the text is right) and numbering_style (the same place described differently, or a limit of the parser).",
  "reviews": {
   "7b79de82a2f6": {
    "class": "slip",
@@ -2649,6 +2649,410 @@
    "path": "(2)",
    "first": "renamed",
    "second": "renamed",
+   "second_confidence": "high"
+  },
+  "5f8b1c52ab95": {
+   "class": "later_change",
+   "note": "Law 136/2011 wrote \"autorității publice centrale pentru protecția mediului și pădurilor\". The notes on the page record that OUG 50/2017 art. V replaced this phrase, and that OUG 1/2018 then replaced \"Secretariatului General al Guvernului\", giving today's \"Ministerului Mediului\". Letter c) of the same article carries the same two notes and the same wording.",
+   "act": "3259",
+   "art": "6",
+   "path": "ș)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "7d6d435965ec": {
+   "class": "artifact",
+   "note": "Two swaps of the same act apply here: pct. 39 (table 4 becomes table 2) and pct. 41 (table 6 becomes table 4). The remaining \"tabelul nr. 4\" is the former table 6, the aid instalments for engines, so the text is right.",
+   "act": "97575",
+   "art": "50",
+   "path": "a)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "aaf0ae43b0cc": {
+   "class": "artifact",
+   "note": "Same as letter a): \"tabelul nr. 2\" comes from pct. 39 and both \"tabelul nr. 4\" come from pct. 41 (former table 6). The new annex confirms it: table 2 is eligible costs for engines, table 4 is aid instalments for engines.",
+   "act": "97575",
+   "art": "50",
+   "path": "b)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "22fff5960f64": {
+   "class": "artifact",
+   "note": "The raw page of Law 136/1998 has the name between double angle brackets, \"<<Compania naţionala de transporturi aeriene române - TAROM>>\". The HTML reader dropped it as a tag and left \"<>\". The consolidated text agrees with it.",
+   "act": "11283",
+   "art": "5",
+   "path": "(2)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "fbb9d58665f2": {
+   "class": "slip",
+   "note": "OUG 113/2013 art. IX lit. j) replaces 'societate-mamă' with 'întreprindere-mamă', but letter c) reads 'întreprinderea-mamă sau societățile-mamă': only the singular was changed. Letters a) and d) of the same paragraph have 'întreprinderea-mamă sau întreprinderile-mamă'.",
+   "act": "78313",
+   "art": "54",
+   "path": "(1)/c)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
+  },
+  "f0ada508c41f": {
+   "class": "artifact",
+   "note": "The ordered singular form is there: \"al cărui autovehicul și tractor agricol sau forestier\". The tool compared only with the plural form \"autovehicule și tractoare agricole sau forestiere\".",
+   "act": "41006",
+   "art": "80",
+   "path": "(1)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "6925d731927c": {
+   "class": "artifact",
+   "note": "The replacement was made, in the definite form: \"autovehiculul și tractorul agricol sau forestier\". The amending point allows the forms \"după caz\".",
+   "act": "41006",
+   "art": "112",
+   "path": "(1)/m)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "f41483b9da10": {
+   "class": "artifact",
+   "note": "The replacement was made, in the definite form: \"autovehiculul și tractorul agricol sau forestier prezintă scurgeri\". The tool did not recognise the inflected form.",
+   "act": "41006",
+   "art": "112",
+   "path": "(1)/n)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "041f9c527535": {
+   "class": "artifact",
+   "note": "The replacement ordered by OUG 114/2020 art. III pct. 3 was made; what the tool flagged is the indefinite 'entitate contractantă', which that point does not cover. The second reader suspected (low confidence) that a formula ordered for other parts of the article was applied here too; the text before 2020 is not held, so this is open.",
+   "act": "178689",
+   "art": "36",
+   "path": "(1)/b)",
+   "first": "artifact",
+   "second": "slip",
+   "second_confidence": "low"
+  },
+  "d80e6f92ace5": {
+   "class": "slip",
+   "note": "OUG 114/2020 art. III pct. 3 names art. 70 alin. (6) and replaces 'entitatea contractantă' with 'autoritatea/entitatea contractantă'. The first mention was changed; the second still reads 'entitatea contractantă atașează documentele concesiunii'.",
+   "act": "178689",
+   "art": "70",
+   "path": "(6)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "renaming_misapplied"
+  },
+  "e4e2945045ee": {
+   "class": "artifact",
+   "note": "HG 830/2026 does not quote the paragraph; it only sets new limits, \"cele de la art. 90 alin. (2), de la 22.000 lei la 440.000 lei\". The page has exactly these amounts.",
+   "act": "37503",
+   "art": "90",
+   "path": "(1)/(2)",
+   "first": "artifact",
+   "second": "artifact",
+   "second_confidence": "high"
+  },
+  "eece064e5f08": {
+   "class": "later_change",
+   "note": "The local page of Law 328/2006 is the version updated to 12 December 2016, where pct. 6 already carries the art. 8 text of OUG 91/2016 (\"cu respectarea drepturilor prevăzute de Legea nr. 8/1996\"). Law 141/2017 rejected that ordinance, and a note on the consolidated page says art. 8 returned to its earlier form. The original 2006 wording is not in the local data.",
+   "act": "63969",
+   "art": "8",
+   "path": "(3)",
+   "first": "later_change",
+   "second": "later_change",
+   "second_confidence": "high"
+  },
+  "7a6dcb95bcbb": {
+   "class": "artifact",
+   "note": "Wrong passage: the held page of OG 41/2007 no longer shows art. 7, so the tool matched a sentence from an annex. The wording could not be checked.",
+   "act": "5663",
+   "art": "38",
+   "path": "(1)/c)",
+   "first": "artifact",
+   "second": "later_change",
+   "second_confidence": "medium"
+  },
+  "17928af4766c": {
+   "class": "numbering_style",
+   "note": "Letter e) belongs to art. 11 alin. (3), as Law 247/2009 pct. 16 says. Letter a) of that paragraph has points 1 to 10, and letters b) to k) after them are nested under point 10 in the parsed page. Text and letter are right.",
+   "act": "83244",
+   "art": "11",
+   "path": "10./e)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "de590334c119": {
+   "class": "numbering_style",
+   "note": "Letter g) belongs to art. 38 alin. (3), as the amending act says. Letter a) has points 1 and 2, and the following letters b) to h) are nested under point 2. No provision is missing.",
+   "act": "83244",
+   "art": "38",
+   "path": "2./g)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "3e1b5dc99fec": {
+   "class": "note_error",
+   "note": "OUG 71/2011 art. VII pct. 1 says \"La articolul 23, alineatul (3)\", and the text stands at art. 23 alin. (3). The note wrongly says art. 24, as do the notes on alin. (4) and (5); art. 24 is about dangerous substances.",
+   "act": "67634",
+   "art": "23",
+   "path": "(3)",
+   "first": "note_error",
+   "second": "note_error",
+   "second_confidence": "high"
+  },
+  "9f7c20da8de3": {
+   "class": "amending_act_error",
+   "note": "Legea 127/2014 pct. 89 adds alin. (2) to art. 171 'după alineatul (1)', but art. 171 has no numbered paragraph; art. 172 has an alin. (1) and no other alin. (2), and the page shows the new text there. The law probably named the wrong article, but by subject the text could belong to art. 171, so a misplacement by the portal cannot be ruled out.",
+   "act": "139677",
+   "art": "172",
+   "path": "(2)",
+   "first": "amending_act_error",
+   "second": "amending_act_error",
+   "second_confidence": "medium"
+  },
+  "3543289106d9": {
+   "class": "note_error",
+   "note": "Law 29/2015 pct. 9 says \"articolul 229 alineatul (2), după litera a)\", and the text stands at alin. (2) lit. a^1). Alin. (4) also cites \"alin. (2) lit. a) și a^1)\". The note wrongly says alin. (1).",
+   "act": "78313",
+   "art": "229",
+   "path": "(2)/a^1)",
+   "first": "note_error",
+   "second": "note_error",
+   "second_confidence": "high"
+  },
+  "d3c247502921": {
+   "class": "note_error",
+   "note": "Law 149/2015 pct. 61 says \"La articolul 58, alineatul (2)\", and the page has the text at alin. (2). The note wrongly says alin. (5); art. 58 has only four paragraphs.",
+   "act": "77053",
+   "art": "58",
+   "path": "(2)",
+   "first": "note_error",
+   "second": "note_error",
+   "second_confidence": "high"
+  },
+  "eeaee340cbb9": {
+   "class": "slip",
+   "note": "The paragraph is in the right place, but the page prints its number as '1^1)', without the opening bracket; the amending act has '(1^1)'. A typing error only.",
+   "act": "172581",
+   "art": "16",
+   "path": "",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium",
+   "kind": "label"
+  },
+  "708f8337faac": {
+   "class": "slip",
+   "note": "Legea 183/2017 pct. 3 inserts a new alin. (4^1) after alin. (4), but the portal recorded it as a change of alin. (4). On the page art. 4 goes from (3) to (4^1) to (5): alin. (4) is gone, although alin. (4^1) twice refers to the allowance in 'alin. (4)'.",
+   "act": "169245",
+   "art": "4",
+   "path": "(4^1)",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "high",
+   "kind": "overwritten"
+  },
+  "4c693075e366": {
+   "class": "numbering_style",
+   "note": "Letter a) is the one under point 1 (\"entitate teroristă\") of art. 4, as Law 58/2019 pct. 3 says. The parsed path gives alin. (1) lit. a) without the point. Nothing is wrong.",
+   "act": "57494",
+   "art": "4",
+   "path": "(1)/a)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "fcaf80371f8c": {
+   "class": "numbering_style",
+   "note": "Letter b) stands under point 1 (\"entitate teroristă\") of art. 4, as the amending act says. Only the parsed path leaves out the point.",
+   "act": "57494",
+   "art": "4",
+   "path": "(1)/b)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "e99c120dd3ef": {
+   "class": "numbering_style",
+   "note": "OUG 5/2020 pct. 2 amends letters a) and b) of point 6 of art. 2 alin. (1). On the page letter a) follows point 6 (\"introducere pe piață\"); the parsed path leaves out the point.",
+   "act": "83244",
+   "art": "2",
+   "path": "(1)/a)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "ea9300818f4b": {
+   "class": "numbering_style",
+   "note": "Same as letter a): letter b) stands under point 6 of art. 2 alin. (1), where the amending act puts it. Only the path is described differently.",
+   "act": "83244",
+   "art": "2",
+   "path": "(1)/b)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "1fbf5c1b1f8c": {
+   "class": "note_error",
+   "note": "OUG 114/2020 art. II pct. 27 says \"La articolul 245 alineatul (2), litera j)\", and the page has it at alin. (2) lit. j). The note wrongly says alin. (1), which has no letters.",
+   "act": "178661",
+   "art": "245",
+   "path": "(2)/j)",
+   "first": "note_error",
+   "second": "note_error",
+   "second_confidence": "high"
+  },
+  "ff4a8d9bcb11": {
+   "class": "note_error",
+   "note": "OUG 114/2020 art. V pct. 9 says \"La articolul 10 alineatul (1), partea introductivă și litera d)\", and the text stands at alin. (1) lit. d). The note wrongly says alin. (2), which has no letters.",
+   "act": "195762",
+   "art": "10",
+   "path": "(1)/d)",
+   "first": "note_error",
+   "second": "note_error",
+   "second_confidence": "high"
+  },
+  "f60e5a5dcd7e": {
+   "class": "numbering_style",
+   "note": "The letter is in its right place, between h^11) and i^1), but is printed \"(i)\", exactly as in OUG 143/2021 pct. 100. The parser did not read \"(i)\" as a letter and ran it into the introductory text.",
+   "act": "139677",
+   "art": "62",
+   "path": "(1)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "4d3412b40219": {
+   "class": "numbering_style",
+   "note": "Point 5 stands under letter b) of art. 5, between points 4 and 6, as Law 11/2022 pct. 2 orders. The parser ran it into the paragraph of letter b).",
+   "act": "246652",
+   "art": "5",
+   "path": "b)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "0e44c9e42967": {
+   "class": "numbering_style",
+   "note": "Letter d) stands under point 9 of art. 2 (\"transport care face obiectul monitorizării\"), as OUG 132/2022 pct. 2 says. The parsed path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "d)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "87d3a9288b14": {
+   "class": "numbering_style",
+   "note": "Letter g) stands under point 9 of art. 2, as the amending act says. Letters a) to j) are all present; only the path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "g)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "c40b22912280": {
+   "class": "numbering_style",
+   "note": "Letter h) stands under point 9 of art. 2, as the amending act says. Only the parsed path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "h)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "4d08242a14f6": {
+   "class": "numbering_style",
+   "note": "OUG 115/2023 art. LXXIV pct. 9 amends \"articolul 2 punctul 9, literele e), f) și i)\", and letter e) stands under point 9 on the page. Only the parsed path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "e)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "c24ea88aa35e": {
+   "class": "numbering_style",
+   "note": "Letter f) stands under point 9 of art. 2, with the 2023 wording \"bunurilor cu risc fiscal ridicat\". Only the parsed path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "f)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "d6a21d7c471a": {
+   "class": "numbering_style",
+   "note": "Letter i) stands under point 9 of art. 2, with the 2023 wording. Only the parsed path leaves out the point.",
+   "act": "253801",
+   "art": "2",
+   "path": "i)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "8fd3208d506a": {
+   "class": "numbering_style",
+   "note": "Art. 10 has an unnumbered first paragraph with letters a) to g), followed by another unnumbered paragraph that itself cites \"alin. 1 lit. a), c), e) și f)\". The note's \"Alineatul (1)\" is that first paragraph.",
+   "act": "4303",
+   "art": "10",
+   "path": "a)",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "3b7dbd8c1459": {
+   "class": "numbering_style",
+   "note": "In the raw page letter ț) stands in art. 10 alin. (1), after t) and before u), as Law 154/2026 pct. 7 orders. The parser does not place the letters ș) and ț) and ran them into the article's opening text.",
+   "act": "88568",
+   "art": "10",
+   "path": "",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "f9c1328bf9df": {
+   "class": "numbering_style",
+   "note": "Law 256/2002 pct. 2 says \"Articolul 1 devine articol unic\". The page correctly shows \"unic\" and the note uses the old number; arts. 2 and 3 are shown as repealed, as ordered.",
+   "act": "18399",
+   "art": "unic",
+   "path": "",
+   "first": "numbering_style",
+   "second": "numbering_style",
+   "second_confidence": "high"
+  },
+  "0da426cb21e9": {
+   "class": "amending_act_error",
+   "note": "The article between 234^2 and 234^4 is headed 'Art. 243^3' in the portal's copy of OUG 119/2006 itself, although the same point announces 'articolele 234^1-234^9'. The consolidated page repeats the wrong number; the portal's own note says 234^3.",
+   "act": "43323",
+   "art": "243^3",
+   "path": "",
+   "first": "slip",
+   "second": "slip",
+   "second_confidence": "medium"
+  },
+  "4ba1648a146c": {
+   "class": "note_error",
+   "note": "Law 180/2008 art. I says \"La articolul 26, litera b) a alineatului (6)\", and the text stands there, between letters a) and c). The note wrongly says art. 6, which has only three paragraphs.",
+   "act": "49511",
+   "art": "26",
+   "path": "(6)/b)",
+   "first": "note_error",
+   "second": "note_error",
    "second_confidence": "high"
   }
  }

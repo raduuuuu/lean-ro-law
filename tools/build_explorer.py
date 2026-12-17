@@ -6,6 +6,7 @@ GitHub Pages or straight from disk, with no build step and no network requests.
 The page is in English and Romanian; the reader switches with a button.
 """
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -113,9 +114,9 @@ en: {
  sev: "Severity", groups: {substantive:"Substantive",minor:"Minor",typo:"Typos"},
  kinds: {danglingRef:"Citation of a missing provision",refToInactive:"Citation of a repealed provision",duplicateNum:"Duplicate designation",numberingGap:"Skipped number"},
  amend_h: "Consolidated text against the amending acts",
- amend_lede: (s) => `Each amended provision on the portal carries a note naming the amending act. ${s.checked} such provisions were compared with the amending act: ${s.same} match word for word and ${s.differs} differ. After two AI readings, ${s.slips} of the differences are slips in the consolidated page and ${s.amending} are errors in the amending act as the portal shows it. Most of the rest are institutions renamed afterwards, later changes, or passages the tool compared wrongly.`,
+ amend_lede: (s) => `Each amended provision on the portal carries a note naming the amending act. ${s.checked} such provisions were compared with the amending act: ${s.same} match it, ${s.applied} show the phrase replacement it ordered, and ${s.differs} differ. After two AI readings of the differences, and of the places where the portal's note and the page disagree on a number, ${s.slips} are slips in the consolidated page and ${s.amending} are errors in the amending act as the portal shows it. Most of the rest are institutions renamed afterwards, later changes, or passages the tool compared wrongly.`,
  aclass: {slip:"Slip in the consolidated page", amending_act_error:"Error in the amending act"},
- akind: {wording:"wording", change_not_applied:"a change not carried over", renaming_misapplied:"a renaming applied wrongly", stale_duplicate:"a superseded copy left in place"},
+ akind: {wording:"wording", change_not_applied:"a change not carried over", renaming_misapplied:"a renaming applied wrongly", stale_duplicate:"a superseded copy left in place", overwritten:"a provision lost", label:"a wrong number"},
  consolidated: "Consolidated text", amending: "Amending act", act_page: "consolidated act", amending_page: "amending act",
  footer: `Source: Portal Legislativ (Ministerul Justiției). Data snapshot: ${SNAPSHOT}. Code and data: Apache License 2.0. Not legal advice.`,
  locale: "en"
@@ -140,9 +141,9 @@ ro: {
  sev: "Gravitate", groups: {substantive:"De fond",minor:"Minore",typo:"Erori de redactare"},
  kinds: {danglingRef:"Trimitere la o normă inexistentă",refToInactive:"Trimitere la o normă abrogată",duplicateNum:"Marcaj repetat",numberingGap:"Număr sărit"},
  amend_h: "Forma consolidată față de actele modificatoare",
- amend_lede: (s) => `Fiecare normă modificată poartă pe portal o notă care indică actul modificator. ${s.checked} asemenea norme au fost comparate cu actul modificator: ${s.same} coincid cuvânt cu cuvânt, iar ${s.differs} diferă. După două lecturi AI, ${s.slips} dintre diferențe sunt scăpări în pagina consolidată, iar ${s.amending} sunt erori în actul modificator, așa cum îl afișează portalul. Cele mai multe dintre celelalte sunt instituții redenumite ulterior, modificări ulterioare sau pasaje pe care instrumentul le-a comparat greșit.`,
+ amend_lede: (s) => `Fiecare normă modificată poartă pe portal o notă care indică actul modificator. ${s.checked} asemenea norme au fost comparate cu actul modificator: ${s.same} coincid cu acesta, ${s.applied} arată înlocuirea de sintagmă pe care a dispus-o, iar ${s.differs} diferă. După două lecturi AI ale diferențelor și ale locurilor în care nota portalului și pagina nu se potrivesc asupra unui număr, ${s.slips} sunt scăpări în pagina consolidată, iar ${s.amending} sunt erori în actul modificator, așa cum îl afișează portalul. Cele mai multe dintre celelalte sunt instituții redenumite ulterior, modificări ulterioare sau pasaje pe care instrumentul le-a comparat greșit.`,
  aclass: {slip:"Scăpare în pagina consolidată", amending_act_error:"Eroare în actul modificator"},
- akind: {wording:"formulare", change_not_applied:"o modificare nepreluată", renaming_misapplied:"o redenumire aplicată greșit", stale_duplicate:"o variantă depășită lăsată în pagină"},
+ akind: {wording:"formulare", change_not_applied:"o modificare nepreluată", renaming_misapplied:"o redenumire aplicată greșit", stale_duplicate:"o variantă depășită lăsată în pagină", overwritten:"o normă pierdută", label:"un număr greșit"},
  consolidated: "Forma consolidată", amending: "Actul modificator", act_page: "actul consolidat", amending_page: "actul modificator",
  footer: `Sursa: Portalul Legislativ (Ministerul Justiției). Instantaneu al datelor: ${SNAPSHOT}. Cod și date: Apache License 2.0. Nu constituie consultanță juridică.`,
  locale: "ro"
@@ -256,7 +257,14 @@ def amendment_rows(table):
     check = json.loads((RESULTS / "amend_check.json").read_text(encoding="utf-8"))
     catalog = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
     rows = []
-    for r in check["differences"]:
+    labels = []
+    for r in check["label_mismatches"]:
+        art, _, path = r["page_has"].partition("/")
+        by = r["note"].split(" din ")[-1] if " din " in r["note"] else r["note"]
+        m = re.search(r"\bdin\s+([A-ZĂÂÎȘȚ][A-ZĂÂÎȘȚ -]{2,}\s*nr\..*)$", r["note"])
+        labels.append(dict(r, art=art, path=path, by_label=m.group(1) if m else by,
+                           consolidated="[%s] %s" % (" ".join(["art. " + art] + path.split("/")).strip(), r["text"])))
+    for r in check["differences"] + labels:
         rev = r.get("review") or {}
         if rev.get("class") not in ("slip", "amending_act_error"):
             continue
@@ -271,11 +279,13 @@ def amendment_rows(table):
                      "by_label": by,
                      "note": rev["note"], "note_ro": i18n_ro.note_ro(rev["note"], table),
                      "url": PORTAL % r["act"], "by_url": PORTAL % r["by"]})
-    order = {"wording": 0, "change_not_applied": 1, "renaming_misapplied": 2, "stale_duplicate": 3, "": 4}
+    order = {"wording": 0, "change_not_applied": 1, "renaming_misapplied": 2, "stale_duplicate": 3,
+             "overwritten": 4, "label": 5, "": 6}
     rows.sort(key=lambda x: (x["cls"] != "slip", order[x["kind"]], x["site"]))
     st = check["stats"]
-    stats = {"checked": st["notes_planned"], "same": st["same"], "differs": st["differs"],
-             "slips": st["reviewed_as"].get("slip", 0), "amending": st["reviewed_as"].get("amending_act_error", 0)}
+    stats = {"checked": st["notes_planned"], "same": st["same"], "applied": st["replacement_applied"],
+             "differs": len(check["differences"]),
+             "slips": sum(r["cls"] == "slip" for r in rows), "amending": sum(r["cls"] == "amending_act_error" for r in rows)}
     return {"stats": stats, "rows": rows}
 
 
