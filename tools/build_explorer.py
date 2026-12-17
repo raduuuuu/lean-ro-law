@@ -48,7 +48,9 @@ a{color:var(--accent)}
 .chip{font-size:13px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:5px 12px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 18px;margin:10px 0}
-.card h3{font-size:17px;margin:0 0 4px}
+.card h3,.card h4{font-size:17px;margin:0 0 4px}
+.group{font-size:18px;margin:28px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.group span{color:var(--mute);font-size:14px;font-weight:400}
 .meta{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:8px}
 .badge{font-size:12px;font-weight:600;border-radius:4px;padding:2px 8px;border:1px solid currentColor}
 .v-confirmed{color:var(--ok)}.v-already_known{color:var(--warn)}.v-not_an_error{color:var(--no)}
@@ -76,6 +78,7 @@ footer{margin-top:48px;color:var(--mute);font-size:13px}
 <select id="kind"></select>
 <select id="act"></select>
 <span id="chips"></span>
+<span id="schips" role="group"></span>
 </div>
 <div class="count ui" id="count"></div>
 <div id="list"></div>
@@ -107,6 +110,7 @@ en: {
  citing: "citing act", cited: "cited act", review: "Review:",
  verdicts: {confirmed:"Confirmed",already_known:"Already known",not_an_error:"Not an error",false_positive:"False positive",unreviewed:"Unreviewed"},
  sig: {substantive:"substantive",minor:"minor",typo:"typo"},
+ sev: "Severity", groups: {substantive:"Substantive",minor:"Minor",typo:"Typos"},
  kinds: {danglingRef:"Citation of a missing provision",refToInactive:"Citation of a repealed provision",duplicateNum:"Duplicate designation",numberingGap:"Skipped number"},
  amend_h: "Consolidated text against the amending acts",
  amend_lede: (s) => `Each amended provision on the portal carries a note naming the amending act. ${s.checked} such provisions were compared with the amending act: ${s.same} match word for word and ${s.differs} differ. After two AI readings, ${s.slips} of the differences are slips in the consolidated page and ${s.amending} are errors in the amending act as the portal shows it. Most of the rest are institutions renamed afterwards, later changes, or passages the tool compared wrongly.`,
@@ -133,6 +137,7 @@ ro: {
  verdicts: {confirmed:"Confirmată",already_known:"Deja cunoscută",not_an_error:"Erori infirmate",false_positive:"Fals pozitiv",unreviewed:"Neverificată"},
  badge: {not_an_error:"Eroare infirmată"},
  sig: {substantive:"de fond",minor:"minoră",typo:"eroare de redactare"},
+ sev: "Gravitate", groups: {substantive:"De fond",minor:"Minore",typo:"Erori de redactare"},
  kinds: {danglingRef:"Trimitere la o normă inexistentă",refToInactive:"Trimitere la o normă abrogată",duplicateNum:"Marcaj repetat",numberingGap:"Număr sărit"},
  amend_h: "Forma consolidată față de actele modificatoare",
  amend_lede: (s) => `Fiecare normă modificată poartă pe portal o notă care indică actul modificator. ${s.checked} asemenea norme au fost comparate cu actul modificator: ${s.same} coincid cuvânt cu cuvânt, iar ${s.differs} diferă. După două lecturi AI, ${s.slips} dintre diferențe sunt scăpări în pagina consolidată, iar ${s.amending} sunt erori în actul modificator, așa cum îl afișează portalul. Cele mai multe dintre celelalte sunt instituții redenumite ulterior, modificări ulterioare sau pasaje pe care instrumentul le-a comparat greșit.`,
@@ -144,6 +149,7 @@ ro: {
 }};
 const ORDER = ["confirmed","unreviewed","already_known","not_an_error","false_positive"];
 const SIG = {substantive:0,minor:1,typo:2,"":3};
+const SORDER = ["substantive","minor","typo"];
 const AORDER = ["slip","amending_act_error"];
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -156,6 +162,7 @@ function startLang() {
 }
 let lang = startLang();
 let active = new Set(bv.confirmed ? ["confirmed"] : ORDER.filter(v => bv[v]));
+let sactive = new Set(SORDER);
 let aactive = new Set(AORDER);
 const loc = (f, k) => (lang === "ro" && f[k + "_ro"]) || f[k];
 function chrome() {
@@ -176,18 +183,25 @@ function chrome() {
   $("kind").value = kind; $("act").value = act;
   $("chips").innerHTML = ORDER.filter(v => bv[v]).map(v =>
     `<button class="chip" data-v="${v}" aria-pressed="${active.has(v)}">${t.verdicts[v]} (${bv[v]})</button>`).join(" ");
+  $("schips").setAttribute("aria-label", t.sev);
+  $("schips").innerHTML = `<span class="count">${t.sev}:</span> ` + SORDER.map(v =>
+    `<button class="chip" data-v="${v}" aria-pressed="${sactive.has(v)}">${t.groups[v]} (${FINDINGS.filter(f => f.significance === v).length})</button>`).join(" ");
   $("achips").innerHTML = AORDER.map(v =>
     `<button class="chip" data-v="${v}" aria-pressed="${aactive.has(v)}">${t.aclass[v]} (${AMEND.rows.filter(r => r.cls === v).length})</button>`).join(" ");
 }
 function render() {
   const t = T[lang];
   const q = $("q").value.trim().toLowerCase(), kind = $("kind").value, act = $("act").value;
-  const rows = FINDINGS.filter(f => active.has(f.verdict) && (!kind || f.kind === kind) && (!act || f.act_label === act) &&
+  const rows = FINDINGS.filter(f => active.has(f.verdict) && (!f.significance || sactive.has(f.significance)) && (!kind || f.kind === kind) && (!act || f.act_label === act) &&
     (!q || (f.site + " " + f.quote + " " + loc(f, "detail") + " " + loc(f, "note") + " " + f.id).toLowerCase().includes(q)))
     .sort((a, b) => ORDER.indexOf(a.verdict) - ORDER.indexOf(b.verdict) || SIG[a.significance] - SIG[b.significance] || a.id.localeCompare(b.id));
   $("count").textContent = t.shown(rows.length, FINDINGS.length);
-  $("list").innerHTML = rows.map(f => `<article class="card">
-    <h3>${esc(f.site)}</h3>
+  // One heading per severity; findings without one are grouped by verdict.
+  const group = f => f.verdict + "/" + f.significance, sizes = {};
+  for (const f of rows) sizes[group(f)] = (sizes[group(f)] || 0) + 1;
+  const heading = f => `<h3 class="group ui">${[f.verdict !== "confirmed" || !f.significance ? t.verdicts[f.verdict] : "", t.groups[f.significance]].filter(Boolean).join(" · ")} <span>(${sizes[group(f)].toLocaleString(t.locale)})</span></h3>`;
+  $("list").innerHTML = rows.map((f, i) => `${i && group(rows[i - 1]) === group(f) ? "" : heading(f)}<article class="card">
+    <h4>${esc(f.site)}</h4>
     <div class="meta ui"><span class="badge v-${f.verdict}">${(t.badge || {})[f.verdict] || t.verdicts[f.verdict]}${f.significance ? " · " + t.sig[f.significance] : ""}</span>
       <span>${t.kinds[f.kind] || f.kind}</span><span>${esc(f.id)}</span>
       <a href="${esc(f.url)}" rel="noopener">${t.citing}</a>${f.dst_act !== f.act ? `<a href="${esc(f.dst_url)}" rel="noopener">${t.cited}</a>` : ""}</div>
@@ -211,7 +225,7 @@ function chips(id, set) {
     b.setAttribute("aria-pressed", set.has(v)); render();
   });
 }
-chips("chips", active); chips("achips", aactive);
+chips("chips", active); chips("schips", sactive); chips("achips", aactive);
 document.querySelector(".lang").addEventListener("click", e => {
   const b = e.target.closest("[data-lang]"); if (!b) return;
   lang = b.dataset.lang; try { localStorage.setItem("lang", lang); } catch (err) {}
